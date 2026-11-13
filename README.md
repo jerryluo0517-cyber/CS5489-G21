@@ -8,15 +8,22 @@
 
 ## 当前状态
 
-- [x] 选题与方案
-- [x] 课程要求整理
-- [x] 正式 PDF
-- [x] 最小 CLIP 双向检索 smoke test
-- [ ] Flickr30K 子集基线
+当前完成到 **方案第 4 步的本地 smoke test**：
+
+- [x] 项目方向、研究问题和实验方案
+- [x] 课程要求与正式 PDF
+- [x] Python 包结构、环境脚本和 YAML 配置
+- [x] CLIP 双向检索、Recall@1/5/10、Median Rank 和 mAP
+- [x] 10 个单元测试、Ruff 检查和格式检查
+- [ ] Flickr30K 正式数据管线
+- [ ] 特征缓存
+- [ ] Flickr30K E1 正式基线
 - [ ] InfoNCE Adapter
-- [ ] LanCE 概念分支
-- [ ] 交叉验证与最终评估
-- [ ] 报告、代码 ZIP 和演示视频
+- [ ] LanCE 概念词表与概念分支
+- [ ] 交叉验证、Winoground 和降维聚类分析
+- [ ] 最终报告、代码 ZIP、视频和贡献声明
+
+完整说明见 [项目当前进度](PROJECT_STATUS.md)。
 
 ## 最小可运行流程
 
@@ -91,6 +98,7 @@ tests/
 - [完整项目方案](PROJECT_PROPOSAL_LANCE_RETRIEVAL.md)
 - [课程提交要求](COURSE_REQUIREMENTS.md)
 - [最小 CLIP 运行结果](MINIMAL_CLIP_RESULTS.md)
+- [当前已完成与未完成](PROJECT_STATUS.md)
 - [正式方案 PDF](output/pdf/CS5489_LanCE_Retrieval_Project_Proposal_CN.pdf)
 - [PDF 生成脚本](tools/build_project_proposal_pdf.py)
 
