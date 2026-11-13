@@ -1,0 +1,15 @@
+.venv/
+.venv-clip/
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+
+output/*
+!output/minimal_clip/
+!output/minimal_clip/metrics.json
+!output/minimal_clip/retrieval_grid.jpg
+!output/pdf/
+!output/pdf/CS5489_LanCE_Retrieval_Project_Proposal_CN.pdf

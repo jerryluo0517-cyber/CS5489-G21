@@ -9,7 +9,6 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import (
     BaseDocTemplate,
-    CondPageBreak,
     Frame,
     HRFlowable,
     KeepTogether,
@@ -21,7 +20,6 @@ from reportlab.platypus import (
     Table,
     TableStyle,
 )
-
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "output" / "pdf" / "CS5489_LanCE_Retrieval_Project_Proposal_CN.pdf"
@@ -144,10 +142,9 @@ def section(number, title, subtitle=None):
     items = [
         Spacer(1, 5),
         Paragraph(
-            f'<font name="Helvetica-Bold" color="#20A39E">{number:02d}</font>'
-            f"&nbsp;&nbsp;{title}",
+            f'<font name="Helvetica-Bold" color="#20A39E">{number:02d}</font>&nbsp;&nbsp;{title}',
             H1,
-        )
+        ),
     ]
     if subtitle:
         items.append(P(subtitle, SMALL))
@@ -306,7 +303,9 @@ def draw_cover(canvas, doc):
     canvas.roundRect(18 * mm, 18 * mm, PAGE_W - 36 * mm, 44 * mm, 4 * mm, fill=1, stroke=0)
     canvas.setFillColor(colors.HexColor("#D9E2EC"))
     canvas.setFont("CJK", 8)
-    canvas.drawString(24 * mm, 49 * mm, "课程项目提案  |  2026/27 Semester A  |  City University of Hong Kong")
+    canvas.drawString(
+        24 * mm, 49 * mm, "课程项目提案  |  2026/27 Semester A  |  City University of Hong Kong"
+    )
     canvas.setFont("CJK", 7.5)
     canvas.drawString(24 * mm, 30 * mm, "最终截止：2026-12-01 23:59 HKT")
     canvas.drawRightString(PAGE_W - 24 * mm, 30 * mm, "Google Colab + CLIP + LanCE")
@@ -322,7 +321,9 @@ def draw_page(canvas, doc):
     canvas.line(18 * mm, PAGE_H - 13 * mm, PAGE_W - 18 * mm, PAGE_H - 13 * mm)
     canvas.setFillColor(MUTED)
     canvas.setFont("CJK", 7.2)
-    canvas.drawString(18 * mm, PAGE_H - 10.5 * mm, "CS5489 | LanCE Concept-Enhanced Image Retrieval")
+    canvas.drawString(
+        18 * mm, PAGE_H - 10.5 * mm, "CS5489 | LanCE Concept-Enhanced Image Retrieval"
+    )
     canvas.drawRightString(PAGE_W - 18 * mm, PAGE_H - 10.5 * mm, "项目提案")
     canvas.line(18 * mm, 14 * mm, PAGE_W - 18 * mm, 14 * mm)
     canvas.setFont("CJK", 7.2)
@@ -519,8 +520,7 @@ story += section(2, "研究问题与假设", "让项目从“跑模型”提升�
 story += [
     callout(
         "主研究问题",
-        "LanCE 的概念表示能否改善 CLIP 的自然语言图像检索，"
-        "尤其是属性、关系和组合性理解？",
+        "LanCE 的概念表示能否改善 CLIP 的自然语言图像检索，尤其是属性、关系和组合性理解？",
         DEEP_BLUE,
         SKY,
     ),
@@ -655,7 +655,10 @@ story += [
         [
             [
                 P("↓", style("Arrow", font="Helvetica-Bold", size=18, color=TEAL, align=TA_CENTER)),
-                P("↓", style("Arrow2", font="Helvetica-Bold", size=18, color=TEAL, align=TA_CENTER)),
+                P(
+                    "↓",
+                    style("Arrow2", font="Helvetica-Bold", size=18, color=TEAL, align=TA_CENTER),
+                ),
             ],
             [
                 P("概念激活 c_i = v_i E.T", TABLE_TIGHT := TABLE),
@@ -678,8 +681,14 @@ story += [
     Table(
         [
             [
-                P("↓", style("Arrow3", font="Helvetica-Bold", size=18, color=TEAL, align=TA_CENTER)),
-                P("↓", style("Arrow4", font="Helvetica-Bold", size=18, color=TEAL, align=TA_CENTER)),
+                P(
+                    "↓",
+                    style("Arrow3", font="Helvetica-Bold", size=18, color=TEAL, align=TA_CENTER),
+                ),
+                P(
+                    "↓",
+                    style("Arrow4", font="Helvetica-Bold", size=18, color=TEAL, align=TA_CENTER),
+                ),
             ],
             [
                 P("v'_i = normalize(v_i + lambda * A(c_i))", TABLE),
@@ -700,7 +709,10 @@ story += [
         ),
     ),
     Spacer(1, 4),
-    P("双向余弦匹配  →  InfoNCE 训练  →  Top-K 检索与评价", style("FlowEnd", size=10, leading=15, color=NAVY, align=TA_CENTER, before=5, after=10)),
+    P(
+        "双向余弦匹配  →  InfoNCE 训练  →  Top-K 检索与评价",
+        style("FlowEnd", size=10, leading=15, color=NAVY, align=TA_CENTER, before=5, after=10),
+    ),
     h2("4.2 方法版本"),
     make_table(
         [
@@ -737,9 +749,24 @@ story += [
     make_table(
         [
             ["数据用途", "数据集", "使用方式", "关键输出"],
-            ["主训练与检索", "Flickr30K", "官方 train / val / test；训练子集用于 3-fold", "双向 Recall@K、mAP"],
-            ["泛化验证", "MSCOCO retrieval subset", "固定样本子集；不参与调测试参数", "跨数据集性能"],
-            ["组合性测试", "Winoground", "仅作 held-out 测试；不用于超参数搜索", "Text/Image/Group Score"],
+            [
+                "主训练与检索",
+                "Flickr30K",
+                "官方 train / val / test；训练子集用于 3-fold",
+                "双向 Recall@K、mAP",
+            ],
+            [
+                "泛化验证",
+                "MSCOCO retrieval subset",
+                "固定样本子集；不参与调测试参数",
+                "跨数据集性能",
+            ],
+            [
+                "组合性测试",
+                "Winoground",
+                "仅作 held-out 测试；不用于超参数搜索",
+                "Text/Image/Group Score",
+            ],
             ["课程可视化", "上述数据子集", "样本、caption、聚类与失败案例", "PCA/t-SNE/KMeans 图"],
         ],
         [27 * mm, 37 * mm, 67 * mm, 43 * mm],

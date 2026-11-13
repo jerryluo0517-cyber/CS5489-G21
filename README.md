@@ -20,18 +20,67 @@
 
 ## 最小可运行流程
 
-```bash
-python3 -m venv --system-site-packages .venv-clip
-.venv-clip/bin/python -m pip install -r requirements-clip.txt
+项目采用 Python 包结构，实验参数集中在 YAML，入口脚本只负责调用模块。
 
-PYTHONPATH=. TORCH_HOME=/tmp/cs5489-torch-cache \
-  .venv-clip/bin/python src/minimal_clip_retrieval.py \
-  --images-root ../Lecture7/Lecture7/data/dessert \
-  --output-dir output/minimal_clip \
-  --device cpu
+```bash
+./scripts/setup_environment.sh
+./scripts/run_minimal.sh
 ```
 
-如果运行环境支持 Apple Metal，可将 `--device cpu` 改为 `--device mps`。如果在 Colab 上运行，可改为 `--device cuda`。
+默认使用 CPU，因为当前本机 PyTorch 环境暂时无法启用 Apple MPS。支持 GPU 的环境可以修改
+[`configs/minimal.yaml`](configs/minimal.yaml) 中的 `model.device`，或运行：
+
+```bash
+./scripts/run_minimal.sh --device cuda
+```
+
+在 Colab 中不需要创建虚拟环境，可以直接安装到当前运行时：
+
+```bash
+./scripts/setup_environment.sh --inplace
+./scripts/run_minimal.sh \
+  --device cuda \
+  --images-root /content/data/dessert
+```
+
+运行测试：
+
+```bash
+.venv/bin/pytest -q
+.venv/bin/ruff check .
+.venv/bin/ruff format --check .
+```
+
+## 代码结构
+
+```text
+configs/
+├── minimal.yaml
+└── minimal_pairs.yaml
+src/clip_retrieval/
+├── config.py
+├── data.py
+├── device.py
+├── encoder.py
+├── metrics.py
+├── retrieval.py
+├── visualization.py
+└── minimal.py
+scripts/
+├── setup_environment.sh
+└── run_minimal.sh
+tests/
+├── test_metrics.py
+└── test_retrieval.py
+```
+
+代码规范：
+
+- Python 变量、函数和文件名使用英文 `snake_case`；
+- 公开函数提供类型标注和简短英文 docstring；
+- 数据路径、模型、设备与 batch size 不写死在代码中；
+- Notebook 用于探索和展示，可复用的逻辑放在 `src/` 中；
+- 输出以小体积 JSON、图片和日志为主，不提交大型数据与权重。
 
 ## 项目文档
 

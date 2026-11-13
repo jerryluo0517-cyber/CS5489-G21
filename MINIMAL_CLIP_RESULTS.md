@@ -17,12 +17,13 @@ A minimal bidirectional image-text retrieval pipeline using:
 From the `Project` directory:
 
 ```bash
-PYTHONPATH=. TORCH_HOME=/tmp/cs5489-torch-cache \
-  .venv-clip/bin/python src/minimal_clip_retrieval.py \
-  --images-root ../Lecture7/Lecture7/data/dessert \
-  --output-dir output/minimal_clip \
-  --device cpu
+./scripts/setup_environment.sh
+./scripts/run_minimal.sh
 ```
+
+The sample image list and captions are defined in
+`configs/minimal_pairs.yaml`; model, device, batch size and output settings are in
+`configs/minimal.yaml`.
 
 ## Results
 
