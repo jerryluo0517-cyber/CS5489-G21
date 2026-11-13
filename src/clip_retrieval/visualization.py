@@ -85,9 +85,7 @@ def save_retrieval_grid(
     caption_width = width - 2 * margin
     for row in range(queries):
         y = header_height + row * (thumbnail_size + label_height + margin)
-        query_line = _fit_text(
-            draw, f"Query {row + 1}: {captions[row]}", body_font, caption_width
-        )
+        query_line = _fit_text(draw, f"Query {row + 1}: {captions[row]}", body_font, caption_width)
         draw.text((margin, y - 3), query_line, font=body_font, fill="#1b4965")
         image_y = y + 19
         for col, image_index in enumerate(text_to_image_order[row, :top_k]):
