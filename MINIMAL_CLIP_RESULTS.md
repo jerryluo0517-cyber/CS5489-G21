@@ -1,0 +1,74 @@
+# Minimal CLIP Retrieval Baseline
+
+## What was run
+
+A minimal bidirectional image-text retrieval pipeline using:
+
+- **Model:** `ViT-B-32-quickgelu`
+- **Pretrained weights:** OpenAI CLIP
+- **Device:** CPU
+- **Images:** 8 local dessert images
+- **Captions:** 8 manually written image-specific descriptions
+- **Feature normalization:** L2 normalization
+- **Similarity:** cosine similarity
+
+## Command
+
+From the `Project` directory:
+
+```bash
+PYTHONPATH=. TORCH_HOME=/tmp/cs5489-torch-cache \
+  .venv-clip/bin/python src/minimal_clip_retrieval.py \
+  --images-root ../Lecture7/Lecture7/data/dessert \
+  --output-dir output/minimal_clip \
+  --device cpu
+```
+
+## Results
+
+| Direction | Recall@1 | Recall@3 | MRR |
+|---|---:|---:|---:|
+| Text to image | 0.375 | 0.625 | 0.515 |
+| Image to text | 0.125 | 0.375 | 0.319 |
+
+The first three text queries returned the correct image at rank 1:
+
+1. Mixed ice cream bowls decorated with pineapple and fruit.
+2. Strawberry sundae with whipped cream in a glass.
+3. Pink ice cream scoop in a white cup.
+
+## Interpretation
+
+The pipeline is working end to end, but these values are only a smoke-test result:
+
+- The sample has only 8 images.
+- All images belong to two highly similar dessert classes.
+- Several captions overlap in semantics.
+- A single image may reasonably match multiple captions.
+- Results are not a CLIP benchmark and must not be reported as the final project result.
+
+The important signals are:
+
+- the model loaded successfully;
+- image and text features were encoded;
+- bidirectional similarity ranking worked;
+- metrics were computed without an indexing bug;
+- a visual Top-3 result grid was produced.
+
+## Output files
+
+- `output/minimal_clip/metrics.json`
+- `output/minimal_clip/retrieval_grid.jpg`
+
+## Next step
+
+Replace the 8-image smoke test with a fixed Flickr30K subset and evaluate:
+
+- text-to-image Recall@1/5/10;
+- image-to-text Recall@1/5/10;
+- median rank;
+- mAP;
+- CLIP ViT-B/32 versus the selected final backbone.
+
+After the baseline protocol is fixed, train the lightweight InfoNCE projection head.
+
