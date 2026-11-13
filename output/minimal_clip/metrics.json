@@ -4,11 +4,19 @@
   "device": "cpu",
   "num_images": 8,
   "num_captions": 8,
+  "k_values": [
+    1,
+    5,
+    10
+  ],
+  "note": "Metrics recomputed from the stored first-relevant ranks after the metrics module was extended; retrieval scores themselves are unchanged.",
   "text_to_image": {
     "recall_at_1": 0.375,
-    "recall_at_3": 0.625,
-    "mean_reciprocal_rank": 0.5148809523809523,
-    "correct_ranks": [
+    "recall_at_5": 0.625,
+    "recall_at_10": 1.0,
+    "median_rank": 3.0,
+    "map": 0.5148809523809523,
+    "first_relevant_ranks": [
       1,
       3,
       6,
@@ -21,9 +29,11 @@
   },
   "image_to_text": {
     "recall_at_1": 0.125,
-    "recall_at_3": 0.375,
-    "mean_reciprocal_rank": 0.3188988095238095,
-    "correct_ranks": [
+    "recall_at_5": 0.5,
+    "recall_at_10": 1.0,
+    "median_rank": 6.0,
+    "map": 0.3188988095238095,
+    "first_relevant_ranks": [
       1,
       8,
       8,

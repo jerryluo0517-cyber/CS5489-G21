@@ -51,6 +51,10 @@
 .venv/bin/ruff format --check .
 ```
 
+评估指标由 `src/clip_retrieval/metrics.py` 计算，默认报告 Recall@1/5/10、Median Rank 和
+mAP。`compute_retrieval_metrics` 也接受相关性矩阵，可直接处理 Flickr30K 一张图对应多条
+caption 的 ground truth；`configs/minimal.yaml` 中的 `retrieval.k_values` 控制召回截断值。
+
 ## 代码结构
 
 ```text

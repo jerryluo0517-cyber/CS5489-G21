@@ -27,10 +27,15 @@ The sample image list and captions are defined in
 
 ## Results
 
-| Direction | Recall@1 | Recall@3 | MRR |
-|---|---:|---:|---:|
-| Text to image | 0.375 | 0.625 | 0.515 |
-| Image to text | 0.125 | 0.375 | 0.319 |
+| Direction | Recall@1 | Recall@5 | Recall@10 | Median Rank | mAP |
+|---|---:|---:|---:|---:|---:|
+| Text to image | 0.375 | 0.625 | 1.000 | 3.0 | 0.515 |
+| Image to text | 0.125 | 0.500 | 1.000 | 6.0 | 0.319 |
+
+With only 8 candidates, Recall@10 is trivially 1.0; the informative numbers here are
+Recall@1, median rank and mAP. The metrics module now takes a relevance matrix, so the
+same code will score Flickr30K's five-captions-per-image ground truth without changes;
+these values were recomputed from the recorded first-relevant ranks with that module.
 
 The first three text queries returned the correct image at rank 1:
 
