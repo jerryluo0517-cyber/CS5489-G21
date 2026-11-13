@@ -12,7 +12,7 @@
 - 使用对称 InfoNCE 训练轻量投影头或 Adapter。
 - 将 LanCE 概念表示融入图像检索特征。
 - 比较概念擦除、概念融合和原始表示。
-- 使用 Recall@K、mAP、Winograd/Winoground 和降维聚类分析评价方法。
+- 使用 Recall@K、mAP、Winoground 和降维聚类分析评价方法。
 
 ## 项目文档
 
