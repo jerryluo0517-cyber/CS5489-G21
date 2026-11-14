@@ -22,6 +22,8 @@ class ClipEncoder:
         image_batch_size: int,
         text_batch_size: int,
     ) -> None:
+        if image_batch_size < 1 or text_batch_size < 1:
+            raise ValueError("Image and text batch sizes must be positive")
         self.device = choose_device(device)
         self.image_batch_size = image_batch_size
         self.text_batch_size = text_batch_size
@@ -32,6 +34,7 @@ class ClipEncoder:
         )
         self.tokenizer = open_clip.get_tokenizer(model_name)
         self.model.eval()
+        self.model.requires_grad_(False)
 
     def _load_image(self, path: Path) -> torch.Tensor:
         with Image.open(path) as image:
@@ -40,6 +43,8 @@ class ClipEncoder:
     def encode_images(self, paths: list[Path]) -> torch.Tensor:
         """Return L2-normalized image features as [N, D] CPU tensors."""
 
+        if not paths:
+            raise ValueError("At least one image is required")
         features: list[torch.Tensor] = []
         with torch.inference_mode():
             for start in range(0, len(paths), self.image_batch_size):
@@ -53,6 +58,8 @@ class ClipEncoder:
     def encode_texts(self, captions: list[str]) -> torch.Tensor:
         """Return L2-normalized text features as [N, D] CPU tensors."""
 
+        if not captions:
+            raise ValueError("At least one caption is required")
         features: list[torch.Tensor] = []
         with torch.inference_mode():
             for start in range(0, len(captions), self.text_batch_size):

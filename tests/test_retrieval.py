@@ -22,6 +22,21 @@ class RetrievalTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             compute_similarity(torch.zeros(2, 3), torch.zeros(2, 4))
 
+    def test_similarity_is_cosine_even_with_unnormalized_gradients(self) -> None:
+        images = torch.tensor([[3.0, 4.0]], requires_grad=True)
+        texts = torch.tensor([[30.0, 40.0], [-3.0, -4.0]], requires_grad=True)
+        np.testing.assert_allclose(compute_similarity(images, texts), [[1.0, -1.0]])
+
+    def test_ties_keep_candidate_order(self) -> None:
+        result = rank_retrieval(np.ones((2, 3)))
+        np.testing.assert_array_equal(result.image_to_text_order[0], [0, 1, 2])
+        np.testing.assert_array_equal(result.text_to_image_order[0], [0, 1])
+
+    def test_invalid_features_raise(self) -> None:
+        for images in (torch.zeros(1, 2), torch.empty(0, 2), torch.tensor([[float("nan"), 1]])):
+            with self.assertRaises(ValueError):
+                compute_similarity(images, torch.ones(1, 2))
+
 
 if __name__ == "__main__":
     unittest.main()

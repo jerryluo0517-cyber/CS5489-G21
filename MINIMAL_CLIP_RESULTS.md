@@ -35,10 +35,10 @@ The sample image list and captions are defined in
 With only 8 candidates, Recall@10 is trivially 1.0; the informative numbers here are
 Recall@1, median rank and mAP. The metrics module now takes a relevance matrix, so the
 same code will score Flickr30K's five-captions-per-image ground truth without changes;
-these values match the existing `output/minimal_clip/metrics.json`, checked on
-2026-11-15. Model inference was not rerun during that check. Multiple-caption support
-exists in the metrics module; the minimal CLI still uses one caption per image and
-diagonal ground truth, so the full Flickr30K data/evaluation pipeline remains pending.
+these values also match a CPU rerun on 2026-11-15 after updating the basic CLIP code.
+The updated CLI supports multiple captions per image through an explicit relevance
+matrix and encodes each distinct image once. The sample remains 8 images with one
+caption each; formal Flickr30K data splits and benchmark evaluation remain pending.
 
 The first three text queries returned the correct image at rank 1:
 
@@ -68,6 +68,13 @@ The important signals are:
 
 - `output/minimal_clip/metrics.json`
 - `output/minimal_clip/retrieval_grid.jpg`
+
+Each new run also writes `rankings.json` for both retrieval directions. Pass `--query`
+to generate an additional text search (`query_results.json` and `query_grid.jpg`),
+without including that unlabelled query in the evaluation metrics.
+
+The 2026-11-15 verification run used `output/basic_clip_check/`, leaving the existing
+tracked smoke-test artifacts untouched. All 20 tests and Ruff checks passed.
 
 ## Next step
 

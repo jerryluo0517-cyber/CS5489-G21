@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "cs5489-lance-retrieval"
 version = "0.1.0"
-description = "Minimal CLIP retrieval baseline for the CS5489 LanCE project"
+description = "Readable frozen-CLIP baseline for bidirectional image-text retrieval"
 requires-python = ">=3.11"
 dependencies = [
   "open_clip_torch>=4.2,<5",

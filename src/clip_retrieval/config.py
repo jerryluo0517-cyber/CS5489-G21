@@ -39,6 +39,10 @@ class RetrievalConfig:
     visualization_queries: int
     k_values: tuple[int, ...] = DEFAULT_K_VALUES
 
+    def __post_init__(self) -> None:
+        if self.top_k < 1 or self.visualization_queries < 1:
+            raise ValueError("top_k and visualization_queries must be positive")
+
 
 @dataclass(frozen=True)
 class ProjectConfig:
