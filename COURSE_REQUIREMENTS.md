@@ -1,273 +1,52 @@
-# CS5489 课程项目要求
+# CS5489 项目主题与已确认要求
 
-> 项目方向：第五方向 **Multimodal Image Retrieval with Natural Language**  
-> 课程：CS5489 Machine Learning: Algorithms and Applications，2026/27 Semester A  
-> 说明：本文件只保留第五方向及通用课程提交要求
+> 更新：2026-11-15；来源：用户在本聊天中提供的老师主题原文与 Course Project Rubric (1)。
+>
+> 本文件区分主题核心任务、评分要求、本组方法设计和尚未核实的提交规则。评分表另见 `COURSE_RUBRIC.md`。
 
-## 1. 项目任务
+## 1. 老师主题原文
 
-构建一个基于自然语言描述搜索图像的系统，同时支持：
+**[Multi-Modal] Image Retrieval with Natural Language**
 
-- 文本检索图像；
-- 图像检索文本；
-- 利用预训练视觉语言模型的公共表示空间，而不是从零训练基础模型；
-- 分析对比预训练和 InfoNCE 的工作原理；
-- 在具有挑战性的数据集上训练、微调或评估；
-- 比较不同方法和特征表示，并解释结果。
+> Build a system that searches for images based on natural language descriptions. You main task is to utilize a pre-trained vision-language common representation (feature) space for cross-modal retrieval, i.e., using language to retrieve image or use image to retrieve language. Note, you are not asked to train a foundation model from scratch by yourself. Instead, you should analyze the concept of contrastive pre-training and explain how it works. Then, you can choose to finetune your model on some specific or challenging datasets such as winoground to improve the performance.
 
-本组采用：
+原文链接：[CLIP](https://arxiv.org/pdf/2103.00020)、[Winoground](https://arxiv.org/pdf/2204.03162)。页面尾注为 “This topic is closed for comments.”，不涉及实验要求。
 
-> **CLIP 双向检索 + LanCE 概念表示与概念擦除模块**
+## 2. 原文明示的核心任务
 
-LanCE 不直接提供检索系统，因此检索、双向排序、Recall@K 和 Winoground 评价需要自行实现。
+- 构建基于自然语言描述的图像检索系统。
+- 使用预训练视觉语言模型的公共特征空间进行跨模态检索。
+- 主题说明涵盖文本检索图像和图像检索文本；本组已实现双向流程并计划保留，原文使用的是 “or”，不据此断言两向都是独立硬性条款。
+- 分析并解释对比预训练如何工作；本组用 CLIP 的图文双编码器、正负样本、归一化相似度、温度和对称对比损失展开说明。
+- 不要求从头训练基础模型。
 
-## 2. 截止时间
+## 3. 老师明确允许的可选扩展
 
-| 项目 | 要求 |
-|---|---|
-| 正式截止时间 | **2026-12-01 23:59 HKT** |
-| 视频上传截止时间 | **2026-12-01 23:59 HKT** |
-| Canvas 开放至 12 月 6 日 | 仅是页面开放窗口，不是延期截止时间 |
+- 可在特定或有挑战性的数据集上微调模型以改善性能。
+- Winoground 是原文明确举出的例子，因此可以用于微调；它不是必须只作测试集。
+- 原文未要求必须微调、保证提升，或使用 LanCE。
 
-必须在截止前完成：
+## 4. 评分表补充与本组设计
 
-1. 提交最终报告 PDF。
-2. 提交代码 ZIP，并在 Canvas 中嵌入 Panopto 视频。
-3. 提交小组贡献声明。
+- 沿用 CLIP 双向检索代码，归档伙伴实验，展示自然语言查询和 Top-K 图片结果。
+- 为充分覆盖评分项，建议比较 E1 原始 CLIP、E2 InfoNCE Adapter、E3 关系难负样本适配、E4 概念特征融合；实验数量及具体方法是本组选择。
+- 评分表明确评价方法多样性、不同特征、新方法和新特征；新方法满档要求超过一种，其“新”的范围未定义，不能保证这些设计自动取得满分。
+- 实验设置满分档要求训练/验证与交叉验证调参。本组计划在训练数据内按 image ID 进行 3-fold，另保留独立最终测试；3-fold 的折数是本组选定。
+- 降维/聚类、数据探索、方法理由、深入报告、结果讨论、图表、展示及代码均有独立分值。计划 PCA + KMeans 与数据探索；t-SNE 不作为必做。
+- 默认建议在独立检索训练集微调、用 Winoground 做外部组合性评估；老师也允许 Winoground 微调，但需要独立组级划分。
+- LanCE/DDO、额外数据集和多个 backbone 不是指定要求。
+- R@1/5/10、Median Rank、mAP 和 Winoground 三项分数为本组建议指标。
 
-## 3. 最终报告
+## 5. Winoground 微调的评估边界
 
-- 只提交一个 PDF。
-- 没有强制报告模板，但内容必须对应 Canvas 评分标准。
-- 课程更重视分析、比较和实验设计，而不是单纯追求最高指标。
+若使用完整 Winoground 作外部评估，不用其中样本训练或调参。
 
-建议结构：
+若选择在 Winoground 上微调：先按完整组固定 train/validation/test manifest，一组两张图片、两条 caption 不拆开；检查跨划分重复样本。使用 train 训练、validation 调参，只在 held-out test 比较原始 CLIP 与微调模型，报告组数、样本清单及随机种子。不能把训练组混入最终测试得分，也不能把该子集分数直接视作原论文完整 400 组的同协议结果。若伙伴已在全部 400 组上训练，必须披露这一点，不能把从这些训练组中抽出的样本称为该模型的独立测试集。
 
-1. 研究背景与任务定义；
-2. CLIP 对比预训练原理；
-3. LanCE 概念瓶颈、DDO 和概念擦除；
-4. 检索系统架构；
-5. 数据集、预处理和数据划分；
-6. 损失函数与实验设置；
-7. 多种方法和特征比较；
-8. 主结果与消融；
-9. Winoground 组合性分析；
-10. PCA、t-SNE、KMeans 和数据可视化；
-11. 失败案例、局限和结论。
+## 6. 尚未由已提供材料确认的事项
 
-必须重点说明：
+用户已经提供详细评分表，已整理到 [COURSE_RUBRIC.md](COURSE_RUBRIC.md)，原先“没有评分依据”的状态已更新。
 
-- 为什么选择这些方法和特征；
-- 训练集、验证集和测试集如何划分；
-- 交叉验证如何用于参数选择；
-- LanCE 概念分支具体改变了什么；
-- 概念增强是否提高检索性能，以及它改善了哪些样本；
-- 如果结果没有提升，为什么没有提升；
-- 所有主要结论能否由提交代码复现。
+截止日期、报告格式、视频时长/平台、代码包命名和贡献声明细则仍未由本次主题原文及评分表确认。旧记录中的 2026-12-01 23:59 HKT、5 分钟 Panopto 等信息保留在 `COURSE_REQUIREMENTS_LEGACY.md`，待原始提交说明核验。旧评分表的总分分布与本次提供的一致，但旧文档将具体方法写入评分项的部分仍是原方案映射，不是教师指定方法。
 
-## 4. 第五方向实验要求
-
-### 4.1 检索任务
-
-- 文本检索图像；
-- 图像检索文本；
-- 图文特征 L2 归一化；
-- 余弦相似度排序；
-- 使用独立 held-out test 报告最终结果。
-
-### 4.2 建议数据
-
-| 数据用途 | 数据集 |
-|---|---|
-| 主训练与检索 | Flickr30K |
-| 跨数据集验证 | MSCOCO retrieval subset |
-| 组合性测试 | Winoground |
-
-Winoground 不作为常规调参集。超参数由训练集内部的验证 fold 决定。
-
-### 4.3 指标
-
-- Recall@1、Recall@5、Recall@10；
-- Median Rank；
-- mAP；
-- Winoground Text Score；
-- Winoground Image Score；
-- Winoground Group Score；
-- 训练时间、推理延迟、额外参数量和显存占用。
-
-### 4.4 方法比较
-
-至少比较三种方法：
-
-1. 原始 CLIP zero-shot；
-2. CLIP + 轻量 InfoNCE Adapter；
-3. CLIP + LanCE 概念增强。
-
-建议增加：
-
-4. LanCE 概念擦除或 DDO 变体；
-5. 不同融合权重、概念维度或 backbone。
-
-### 4.5 特征比较
-
-至少比较两类：
-
-- 原始 CLIP 图文特征；
-- LanCE 概念激活或概念增强特征。
-
-建议增加：
-
-- 微调后的双端投影特征；
-- 不同 CLIP backbone 的特征；
-- PCA 白化前后的特征。
-
-### 4.6 降维与聚类
-
-必须实际执行：
-
-- PCA；
-- t-SNE；
-- KMeans 或其他聚类方法。
-
-分析时结合：
-
-- 检索正确/错误；
-- caption 长度；
-- 对象数量和关系复杂度；
-- Winoground 成功/失败；
-- 概念类别和语义差异。
-
-## 5. 代码提交
-
-### 5.1 命名
-
-```text
-ProjectGroup_[组号]_Code.zip
-```
-
-### 5.2 内容
-
-- 运行时需要的全部代码；
-- `README.md` 或 `README.txt`；
-- 依赖和配置；
-- 数据预处理脚本；
-- 特征提取、训练、检索、评估和可视化脚本；
-- 小型结果表和图片。
-
-### 5.3 README 必须包含
-
-- 数据集准确 URL 和版本；
-- 图像、标注及 Winoground 数据放置方式；
-- 数据预处理命令；
-- CLIP、LanCE 和预训练权重的获取方式；
-- 训练、评估和可视化命令；
-- 准确目录结构；
-- 报告中每个主要结果对应的脚本和配置。
-
-### 5.4 数据要求
-
-- 不要将大型公开数据集打包进 ZIP；
-- 不要提交不必要的模型权重；
-- 大型数据使用下载链接或预处理说明。
-
-## 6. 演示视频
-
-- 使用 Panopto；
-- 上传到指定课程作业文件夹；
-- 标题格式为 `X组：Y`；
-- 视频中显示小组编号；
-- **不超过 5 分钟**；
-- 在 Code + Video 作业中嵌入视频；
-- 截止后每位学生至少观看 3 个其他小组视频并评论或提问。
-
-### 5 分钟内容建议
-
-| 时间 | 内容 |
-|---|---|
-| 0:00-0:30 | 组号、题目和研究问题 |
-| 0:30-1:15 | CLIP 公共表示与检索系统 |
-| 1:15-2:15 | LanCE 概念分支与 InfoNCE |
-| 2:15-3:15 | 方法比较和检索结果 |
-| 3:15-4:05 | PCA、聚类和组合性分析 |
-| 4:05-4:40 | 失败案例与结论 |
-| 4:40-5:00 | 局限、贡献和结束 |
-
-## 7. 小组贡献声明
-
-格式：
-
-```text
-组成员姓名，EID，贡献百分比
-```
-
-- 所有成员比例之和必须为 100%；
-- 贡献不均等时按比例调整成绩；
-- 提交前由组员共同确认。
-
-## 8. 100 分评分标准
-
-| 评分项 | 分值 | 对应工作 |
-|---|---:|---|
-| 多种方法 | 15 | CLIP、Adapter、LanCE、概念擦除 |
-| 实验设置 | 10 | 训练、验证、3-fold 和独立测试 |
-| 特征表示 | 10 | 原始、适配和概念特征 |
-| 降维/聚类 | 5 | PCA、t-SNE、KMeans |
-| 数据探索 | 5 | 数据分布和图文可视化 |
-| 新方法 | 10 | LanCE 概念增强和概念擦除 |
-| 新特征 | 5 | 概念激活或概念融合表示 |
-| 方法理由 | 5 | 解释为何适合检索 |
-| 报告描述 | 9 | 完整说明做什么、为什么 |
-| 结果讨论 | 3 | 正负结果、失败模式和局限 |
-| 图表质量 | 3 | 图表清晰且支持分析 |
-| 演示质量 | 15 | 结构清晰、有洞见 |
-| 代码质量 | 5 | 可运行、可读、可复现 |
-| **合计** | **100** |  |
-
-## 9. 最终检查表
-
-### 方案与实验
-
-- [ ] 研究问题明确；
-- [ ] 已确认采用第五方向；
-- [ ] 已完成原始 CLIP 双向检索；
-- [ ] 已完成轻量 InfoNCE 微调；
-- [ ] 已完成 LanCE 概念增强；
-- [ ] 已完成至少一种概念擦除或融合消融；
-- [ ] 已使用训练、验证和独立测试数据；
-- [ ] 已报告 Winoground 结果；
-- [ ] 已完成 PCA、t-SNE 和 KMeans。
-
-### 报告
-
-- [ ] 只提交一个最终 PDF；
-- [ ] 包含 CLIP 对比预训练分析；
-- [ ] 包含 LanCE 原理解释；
-- [ ] 包含方法、特征和指标比较；
-- [ ] 图表清晰且均有解释；
-- [ ] 结论能由代码复现。
-
-### 代码
-
-- [ ] ZIP 命名符合要求；
-- [ ] README 包含数据 URL、预处理命令和目录结构；
-- [ ] 未打包大型数据；
-- [ ] 可重新运行主要结果。
-
-### 视频
-
-- [ ] Panopto 标题和位置正确；
-- [ ] 视频中显示组号；
-- [ ] 时长不超过 5 分钟；
-- [ ] 已在 Canvas 中嵌入。
-
-### 贡献声明
-
-- [ ] 每人按姓名、EID、百分比填写；
-- [ ] 比例总和为 100%。
-
-## 10. 项目当前文件
-
-- `PROJECT_PROPOSAL_LANCE_RETRIEVAL.md`：完整 Markdown 方案；
-- `output/pdf/CS5489_LanCE_Retrieval_Project_Proposal_CN.pdf`：正式 PDF；
-- `tools/build_project_proposal_pdf.py`：PDF 生成脚本。
-
+当前调整建议见 [PROJECT_PLAN_CLIP_WINOGROUND.md](PROJECT_PLAN_CLIP_WINOGROUND.md)。

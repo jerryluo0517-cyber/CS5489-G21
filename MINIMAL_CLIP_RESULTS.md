@@ -29,13 +29,16 @@ The sample image list and captions are defined in
 
 | Direction | Recall@1 | Recall@5 | Recall@10 | Median Rank | mAP |
 |---|---:|---:|---:|---:|---:|
-| Text to image | 0.375 | 0.625 | 1.000 | 3.0 | 0.515 |
-| Image to text | 0.125 | 0.500 | 1.000 | 6.0 | 0.319 |
+| Text to image | 0.875 | 1.000 | 1.000 | 1.0 | 0.917 |
+| Image to text | 0.875 | 1.000 | 1.000 | 1.0 | 0.938 |
 
 With only 8 candidates, Recall@10 is trivially 1.0; the informative numbers here are
 Recall@1, median rank and mAP. The metrics module now takes a relevance matrix, so the
 same code will score Flickr30K's five-captions-per-image ground truth without changes;
-these values were recomputed from the recorded first-relevant ranks with that module.
+these values match the existing `output/minimal_clip/metrics.json`, checked on
+2026-11-15. Model inference was not rerun during that check. Multiple-caption support
+exists in the metrics module; the minimal CLI still uses one caption per image and
+diagonal ground truth, so the full Flickr30K data/evaluation pipeline remains pending.
 
 The first three text queries returned the correct image at rank 1:
 
