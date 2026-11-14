@@ -6,6 +6,60 @@
 
 本项目属于 CS5489 第五方向 **Multimodal Image Retrieval with Natural Language**。系统以 CLIP 的图文公共表示作为检索主干，并研究 LanCE 的概念激活、概念瓶颈和概念擦除能否改善双向图像-文本检索。
 
+## 项目流程示意
+
+```mermaid
+flowchart LR
+    subgraph READY["已完成"]
+        A["项目方向与方案"]
+        B["Python 环境与配置"]
+        C["冻结 CLIP<br/>图像/文本编码"]
+        D["L2 归一化<br/>图文公共表示"]
+        E["双向余弦检索<br/>Top-K 与可视化"]
+        F["Recall@1/5/10<br/>Median Rank 与 mAP"]
+        A --> B --> C --> D --> E --> F
+    end
+
+    subgraph CURRENT["当前阶段"]
+        G["Flickr30K<br/>数据加载与固定划分"]
+        H["图像/文本<br/>特征缓存"]
+        I["E1：正式 CLIP 基线"]
+        G --> H --> I
+    end
+
+    subgraph NEXT["后续研究"]
+        J["E2：轻量投影/Adapter<br/>对称 InfoNCE"]
+        K["LanCE 概念词表<br/>与概念激活"]
+        L["E3：概念残差增强检索"]
+        M["E4：DDO / 概念擦除"]
+        N["3-fold 交叉验证<br/>与独立测试"]
+        O["Winoground<br/>组合性评估"]
+        P["PCA / t-SNE / KMeans<br/>数据与错误分析"]
+        Q["报告、代码 ZIP<br/>与 5 分钟视频"]
+        K --> L
+        K --> M
+        J --> N
+        L --> N
+        M --> N
+        N --> O --> P --> Q
+    end
+
+    D --> G
+    F --> J
+    I --> N
+    E --> P
+
+    classDef done fill:#e7f5f3,stroke:#20a39e,stroke-width:2px,color:#102a43
+    classDef current fill:#fff8e6,stroke:#f0b429,stroke-width:2px,color:#102a43
+    classDef pending fill:#f6f8fa,stroke:#9fb3c8,stroke-width:1px,color:#243b53
+    class A,B,C,D,E,F done
+    class G,H,I current
+    class J,K,L,M,N,O,P,Q pending
+```
+
+绿色为已完成，黄色为当前阶段，灰色为后续任务。完整判断见
+[项目当前进度](PROJECT_STATUS.md)。
+
 ## 当前状态
 
 当前完成到 **方案第 4 步的本地 smoke test**：
