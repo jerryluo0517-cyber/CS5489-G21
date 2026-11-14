@@ -1,56 +1,29 @@
 # CS5489：基于 CLIP 的自然语言图像检索
 
-> 依据主题 Image Retrieval with Natural Language 与 Course Project Rubric (1)，2026-11-15 更新方案。
+本项目使用预训练 CLIP 将图像和自然语言描述映射到公共特征空间，通过余弦相似度实现文本检索图像和图像检索文本。图像与文本编码器保持冻结，检索结果以 Top-K 排序、JSON 和图片网格展示。
 
-系统以预训练 CLIP 公共表示实现图文双向检索，解释对比预训练，并比较轻量适配、关系难负样本和概念特征融合。研究检索性能变化是否伴随组合性评估变化；不预设方法必然提升。
+## 功能
 
-当前代码只实现基础冻结 CLIP：数据读取、图文编码、双向检索、指标与结果展示。Adapter、关系难负样本、概念融合及 Winoground 均为后续计划。
+- 支持自定义英文描述搜索图片。
+- 支持图像与文本双向检索。
+- 支持一张图片对应多条 caption，每张图片只编码一次。
+- 计算 Recall@1/5/10、Median Rank 和 mAP。
+- 导出检索排名、相似度分数和结果可视化。
+- 使用 YAML 配置模型、数据路径、设备和检索参数。
 
-当前实施路线见[项目方案](PROJECT_PLAN_CLIP_WINOGROUND.md)，已确认要求与评分分别见[课程要求](COURSE_REQUIREMENTS.md)和[评分表](COURSE_RUBRIC.md)。原 LanCE 方案及 PDF 保留为历史资料，完整 LanCE/DDO 不是当前主线。
-
-已确认范围：仅以“概念特征融合（受 LanCE 启发）”作为 E4 对照，不完整复现 LanCE；概念融合为本项目设计。
-
-## 项目流程示意
+## 检索流程
 
 ```mermaid
 flowchart LR
-    A[统一基线与数据协议] --> B[固定划分与特征缓存]
-    B --> C[E1 原始 CLIP]
-    B --> D[E2 InfoNCE Adapter]
-    D --> E[E3 关系难负样本适配]
-    B --> F[E4 概念特征融合]
-    D --> G[训练集内 3-fold 调参]
-    E --> G
-    F --> G
-    C --> H[统一独立检索测试与 Winoground]
-    G --> H
-    H --> I[数据探索与 PCA/KMeans]
-    I --> J[结果讨论、系统展示与可复现代码]
+    A[图片与描述清单] --> B[图片去重与 caption 对应关系]
+    B --> C[冻结 CLIP 图像编码器]
+    B --> D[冻结 CLIP 文本编码器]
+    C --> E[L2 归一化与余弦相似度]
+    D --> E
+    E --> F[双向 Top-K 排序]
+    F --> G[检索指标]
+    F --> H[JSON 与图片结果]
 ```
-
-图示为计划；各项实际完成情况见[项目当前进度](PROJECT_STATUS.md)。
-
-## 当前状态
-
-本地已完成 **CLIP 双向检索 smoke test**，正式数据集和新方法尚待接入：
-
-- [x] 项目方向、研究问题和实验方案
-- [x] 主题与评分要求整理；历史 LanCE 方案 PDF
-- [x] Python 包结构、环境脚本和 YAML 配置
-- [x] CLIP 双向检索、Recall@1/5/10、Median Rank 和 mAP
-- [x] 一图多 caption 数据读取与双向正例评估
-- [x] 自定义英文文本查询、双向 Top-K JSON 与图片展示
-- [x] 20 个测试、Ruff 检查和格式检查；本地 CPU 实际推理通过
-- [ ] Flickr30K 正式数据管线
-- [ ] 特征缓存
-- [ ] Flickr30K E1 正式基线
-- [ ] InfoNCE Adapter
-- [ ] E3 关系难负样本适配
-- [ ] E4 概念特征融合
-- [ ] 交叉验证、Winoground 和降维聚类分析
-- [ ] 最终报告、代码 ZIP、视频和贡献声明
-
-完整说明见 [项目当前进度](PROJECT_STATUS.md)。
 
 ## 最小可运行流程
 
@@ -80,7 +53,7 @@ flowchart LR
 
 可以用 `--output-dir output/my_run` 保存到独立目录。
 
-数据清单继续使用简单的 YAML；同一路径出现多次表示一图多 caption：
+数据清单使用 YAML；同一路径出现多次表示一图多 caption：
 
 ```yaml
 pairs:
@@ -95,9 +68,9 @@ pairs:
 路径相对于 `data.images_root`。每张图片只编码一次，所有 caption 按清单顺序保留，
 评估时同图 caption 都是正例。自定义数据可用
 `./scripts/run_minimal.sh --images-root /path/to/images --manifest /path/to/pairs.yaml`。
-本项目尚未提供 Flickr30K 下载及固定 split 工具。
+默认示例读取课程目录中的 8 张甜点图片，图片路径配置见 `configs/minimal.yaml`。使用自定义数据时，准备图片目录和对应的 YAML 清单。
 
-默认使用 CPU，因为当前本机 PyTorch 环境暂时无法启用 Apple MPS。支持 GPU 的环境可以修改
+默认使用 CPU。支持 GPU 的环境可以修改
 [`configs/minimal.yaml`](configs/minimal.yaml) 中的 `model.device`，或运行：
 
 ```bash
@@ -113,9 +86,9 @@ pairs:
   --images-root /content/data/dessert
 ```
 
-运行测试：
+## 测试
 
-当前本地已有环境为 `.venv-clip`，可直接使用：
+使用 `.venv-clip` 环境：
 
 ```bash
 .venv-clip/bin/python -m pytest -q
@@ -133,8 +106,7 @@ pairs:
 ```
 
 评估指标由 `src/clip_retrieval/metrics.py` 计算，默认报告 Recall@1/5/10、Median Rank 和
-mAP。主流程通过图片索引生成相关性矩阵，支持一图多 caption；这不代表已接入正式
-Flickr30K 数据划分。`configs/minimal.yaml` 中的 `retrieval.k_values` 控制召回截断值。
+mAP。主流程通过图片索引生成相关性矩阵，同一图片对应的多条 caption 均为正例。`configs/minimal.yaml` 中的 `retrieval.k_values` 控制召回截断值。
 
 ## 代码结构
 
@@ -174,29 +146,11 @@ tests/
 - Notebook 用于探索和展示，可复用的逻辑放在 `src/` 中；
 - 输出以小体积 JSON、图片和日志为主，不提交大型数据与权重。
 
-## 项目文档
+## 实验结果
 
-- [当前项目方案与评分映射](PROJECT_PLAN_CLIP_WINOGROUND.md)
-- [历史 LanCE 项目方案](PROJECT_PROPOSAL_LANCE_RETRIEVAL.md)
-- [课程提交要求](COURSE_REQUIREMENTS.md)
-- [课程评分表](COURSE_RUBRIC.md)
-- [最小 CLIP 运行结果](MINIMAL_CLIP_RESULTS.md)
-- [当前已完成与未完成](PROJECT_STATUS.md)
-- [历史 LanCE 方案 PDF](output/pdf/CS5489_LanCE_Retrieval_Project_Proposal_CN.pdf)
-- [PDF 生成脚本](tools/build_project_proposal_pdf.py)
+本地示例包含 8 张图片和 8 条描述，CLIP 模型为 `ViT-B-32-quickgelu`，使用 OpenAI 预训练权重。双向 Recall@1 均为 0.875；该小样本结果用于验证检索流程，不能代表正式数据集表现。详细指标见 [CLIP 运行结果](MINIMAL_CLIP_RESULTS.md)。
 
-## 实验路线
+## 参考资料
 
-1. 原始 CLIP zero-shot 双向检索。
-2. CLIP + InfoNCE Adapter。
-3. CLIP + 关系难负样本 Adapter（同结构损失对照）。
-4. CLIP + 概念空间相似度融合（新特征与评分对照）。
-5. 训练集内 3-fold 调参、独立测试、PCA/KMeans、数据探索与组合性分析。
-
-## 数据与提交说明
-
-- 大型数据集和模型权重不提交到本仓库。
-- 数据和特征通过 README 中的链接或预处理脚本获取。
-- Colab 中的代码放在 `/content`，数据和结果缓存写入 Google Drive。
-- 评分表明确评价展示与代码；具体截止日期、提交格式及视频时长/平台待原始提交说明核验。
-
+- [CLIP：Learning Transferable Visual Models From Natural Language Supervision](https://arxiv.org/pdf/2103.00020)
+- [OpenCLIP](https://github.com/mlfoundations/open_clip)
