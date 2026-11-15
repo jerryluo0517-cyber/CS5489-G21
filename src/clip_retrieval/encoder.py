@@ -4,11 +4,12 @@ from __future__ import annotations
 
 from pathlib import Path
 
-import open_clip
 import torch
 from PIL import Image
 
+from clip_retrieval.config import ModelConfig
 from clip_retrieval.device import choose_device
+from clip_retrieval.model_loader import load_model
 
 
 class ClipEncoder:
@@ -17,24 +18,39 @@ class ClipEncoder:
     def __init__(
         self,
         model_name: str,
-        pretrained: str,
+        pretrained: str | None,
         device: str,
         image_batch_size: int,
         text_batch_size: int,
+        *,
+        backend: str = "open_clip",
+        tokenizer_backend: str = "open_clip",
+        tokenizer_name: str | None = None,
+        checkpoint: Path | None = None,
     ) -> None:
         if image_batch_size < 1 or text_batch_size < 1:
             raise ValueError("Image and text batch sizes must be positive")
         self.device = choose_device(device)
         self.image_batch_size = image_batch_size
         self.text_batch_size = text_batch_size
-        self.model, _, self.preprocess = open_clip.create_model_and_transforms(
-            model_name,
-            pretrained=pretrained,
-            device=self.device,
+        loaded = load_model(
+            ModelConfig(
+                name=model_name,
+                pretrained=pretrained,
+                device=device,
+                image_batch_size=image_batch_size,
+                text_batch_size=text_batch_size,
+                backend=backend,
+                tokenizer_backend=tokenizer_backend,
+                tokenizer_name=tokenizer_name,
+                checkpoint=checkpoint,
+            ),
+            self.device,
         )
-        self.tokenizer = open_clip.get_tokenizer(model_name)
-        self.model.eval()
-        self.model.requires_grad_(False)
+        self.model = loaded.model
+        self.preprocess = loaded.preprocess
+        self.tokenizer = loaded.tokenizer
+        self.metadata = loaded.metadata
 
     def _load_image(self, path: Path) -> torch.Tensor:
         with Image.open(path) as image:

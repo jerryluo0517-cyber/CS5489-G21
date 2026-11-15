@@ -1,6 +1,6 @@
 # CS5489：基于 CLIP 的自然语言图像检索
 
-本项目使用预训练 CLIP 将图像和自然语言描述映射到公共特征空间，通过余弦相似度实现文本检索图像和图像检索文本。图像与文本编码器保持冻结，检索结果以 Top-K 排序、JSON 和图片网格展示。
+本项目使用预训练视觉语言模型将图像和自然语言描述映射到公共特征空间，通过余弦相似度实现文本检索图像和图像检索文本。模型编码器保持冻结，支持检索与 Winoground 组合性评估，结果以指标、JSON 和图片网格展示。
 
 ## 功能
 
@@ -9,7 +9,10 @@
 - 支持一张图片对应多条 caption，每张图片只编码一次。
 - 计算 Recall@1/5/10、Median Rank 和 mAP。
 - 导出检索排名、相似度分数和结果可视化。
-- 使用 YAML 配置模型、数据路径、设备和检索参数。
+- 使用 YAML 配置模型、数据路径、设备和评估参数。
+- 支持 OpenCLIP、HF 模型和严格加载本地 checkpoint；CLIPS 使用官方分词器。
+- 统一计算 Winoground Text、Image、Group，保存逐组四个相似度。
+- 为每次评估保存配置、manifest 指纹、权重信息和运行环境。
 
 ## 检索流程
 
@@ -46,6 +49,7 @@ flowchart LR
 默认结果保存在 `output/minimal_clip/`：
 
 - `metrics.json`：清单中已标注图文对的双向指标。
+- `run.json`：模型、配置、数据清单指纹、设备与代码版本。
 - `rankings.json`：双向 Top-K 图片路径、caption 和余弦分数。
 - `retrieval_grid.jpg`：清单中前几条 caption 的检索结果。
 - `query_results.json` 和 `query_grid.jpg`：指定 `--query` 时生成。额外查询没有标注，
@@ -86,6 +90,19 @@ pairs:
   --images-root /content/data/dessert
 ```
 
+## 统一评估与模型切换
+
+```bash
+./scripts/run_minimal.sh --config configs/evaluate.yaml --task retrieval
+./scripts/run_minimal.sh --config configs/evaluate.yaml --task winoground
+./scripts/run_minimal.sh --config configs/evaluate.yaml --task all
+```
+
+Winoground 使用本地图片与 JSONL 清单。`--task all` 共享一个模型实例，两项任务分别保存
+`run.json`。模型及数据准备、CLIPS tokenizer、本地 checkpoint 和输出格式见
+[统一评估说明](docs/EVALUATION.md)。`configs/clips.yaml` 和 `configs/clic_clips.yaml`
+提供外部模型配置示例。
+
 ## 测试
 
 使用 `.venv-clip` 环境：
@@ -113,13 +130,21 @@ mAP。主流程通过图片索引生成相关性矩阵，同一图片对应的�
 ```text
 configs/
 ├── minimal.yaml
-└── minimal_pairs.yaml
+├── minimal_pairs.yaml
+├── evaluate.yaml
+├── clips.yaml
+└── clic_clips.yaml
 src/clip_retrieval/
 ├── config.py
 ├── data.py
 ├── device.py
 ├── encoder.py
 ├── metrics.py
+├── model_loader.py
+├── evaluation.py
+├── experiment.py
+├── winoground.py
+├── export_winoground.py
 ├── retrieval.py
 ├── results.py
 ├── visualization.py
@@ -131,10 +156,14 @@ tests/
 ├── test_data.py
 ├── test_metrics.py
 ├── test_pipeline.py
+├── test_model_loader.py
+├── test_winoground.py
+├── test_config.py
 └── test_retrieval.py
 ```
 
-阅读顺序建议：`data.py`（图片与 caption 对应关系）→ `encoder.py`（冻结 CLIP 编码）→
+阅读顺序建议：`data.py`（图片与 caption 对应关系）→ `model_loader.py`（模型与分词器）→
+`encoder.py`（冻结图文编码）→
 `retrieval.py`（余弦相似度与排序）→ `metrics.py`（指标）→ `results.py`（导出）。
 `minimal.py` 按“读取 → 编码 → 排序 → 评估 → 保存”的顺序串联这些模块。
 

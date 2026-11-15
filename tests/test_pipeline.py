@@ -41,6 +41,7 @@ def test_multicaption_pipeline_and_unlabelled_query(tmp_path: Path, monkeypatch)
     class FakeEncoder:
         def __init__(self, **kwargs):
             self.device = "cpu"
+            self.metadata = {"test_encoder": True}
 
         def encode_images(self, paths):
             assert len(paths) == 2  # Multiple captions must not duplicate image candidates.
@@ -49,6 +50,8 @@ def test_multicaption_pipeline_and_unlabelled_query(tmp_path: Path, monkeypatch)
         def encode_texts(self, captions):
             if captions == ["custom query"]:
                 return torch.tensor([[0.0, 1.0]])
+            if len(captions) == 2:
+                return torch.tensor([[1.0, 0.0], [0.0, 1.0]])
             assert len(captions) == 3
             return torch.tensor([[1.0, 0.0], [0.0, 1.0], [2.0, 0.0]])
 
@@ -71,3 +74,47 @@ def test_multicaption_pipeline_and_unlabelled_query(tmp_path: Path, monkeypatch)
 
     with pytest.raises(ValueError, match="blank"):
         minimal.run_retrieval(load_config(config_path), query=" ")
+
+    # Both tasks must share one model instance and save separate run metadata.
+    group_manifest = tmp_path / "groups.jsonl"
+    group_manifest.write_text(
+        json.dumps(
+            {
+                "id": 0,
+                "image_0": "a.png",
+                "image_1": "b.png",
+                "caption_0": "first image",
+                "caption_1": "second image",
+            }
+        )
+    )
+    raw = yaml.safe_load(config_path.read_text())
+    raw["winoground"] = {"images_root": ".", "manifest": "groups.jsonl", "output_dir": "wg"}
+    config_path.write_text(yaml.safe_dump(raw))
+    builds = []
+
+    def build(config, device):
+        builds.append(config.model.name)
+        return FakeEncoder()
+
+    monkeypatch.setattr(minimal, "build_encoder", build)
+    monkeypatch.setattr(
+        "sys.argv",
+        [
+            "clip_retrieval",
+            "--config",
+            str(config_path),
+            "--task",
+            "all",
+            "--output-dir",
+            str(tmp_path / "all"),
+        ],
+    )
+    minimal.main()
+    assert builds == ["test"]
+    for task in ("retrieval", "winoground"):
+        info = json.loads((tmp_path / "all" / task / "run.json").read_text())
+        assert info["task"] == task
+        assert info["resolved_inputs"]["output_dir"] == str(tmp_path / "all" / task)
+    wg = json.loads((tmp_path / "all/winoground/winoground_metrics.json").read_text())
+    assert wg["num_groups"] == 1 and wg["group_score"] == 1.0

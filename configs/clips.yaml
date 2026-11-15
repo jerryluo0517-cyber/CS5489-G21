@@ -1,0 +1,29 @@
+project_root: ..
+seed: 42
+
+# Requires the official clips module. See docs/EVALUATION.md.
+model:
+  name: hf-hub:UCSC-VLAA/ViT-L-14-CLIPS-224-Recap-DataComp-1B
+  pretrained: null
+  backend: clips
+  tokenizer_backend: clips
+  tokenizer_name: hf-hub:UCSC-VLAA/ViT-L-14-CLIPS-224-Recap-DataComp-1B
+  device: cpu
+  image_batch_size: 4
+  text_batch_size: 32
+
+data:
+  images_root: ../Lecture7/Lecture7/data/dessert
+  manifest: configs/minimal_pairs.yaml
+
+retrieval:
+  output_dir: output/evaluation/clips/retrieval
+  top_k: 3
+  visualization_queries: 3
+  k_values: [1, 5, 10]
+
+winoground:
+  images_root: data/winoground
+  manifest: data/winoground/examples.jsonl
+  output_dir: output/evaluation/clips/winoground
+  group_batch_size: 8

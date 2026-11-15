@@ -74,7 +74,7 @@ to generate an additional text search (`query_results.json` and `query_grid.jpg`
 without including that unlabelled query in the evaluation metrics.
 
 The 2026-11-15 verification run used `output/basic_clip_check/`, leaving the existing
-tracked smoke-test artifacts untouched. All 20 tests and Ruff checks passed.
+tracked smoke-test artifacts untouched. The basic-CLIP update passed 20 tests. The later unified model/evaluation update passed 42 tests and Ruff checks; its CPU retrieval rerun in `output/unified_eval_fixture/retrieval/` reproduced these metrics. The synthetic grouped examples used alongside it were pipeline checks, not official Winoground results.
 
 ## Next step
 

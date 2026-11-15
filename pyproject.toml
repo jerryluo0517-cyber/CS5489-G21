@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "cs5489-lance-retrieval"
 version = "0.1.0"
-description = "Readable frozen-CLIP baseline for bidirectional image-text retrieval"
+description = "Readable frozen CLIP-family retrieval and Winoground evaluation"
 requires-python = ">=3.11"
 dependencies = [
   "open_clip_torch>=4.2,<5",
@@ -18,6 +18,10 @@ dependencies = [
 
 [project.scripts]
 clip-retrieval-minimal = "clip_retrieval.minimal:main"
+clip-retrieval-evaluate = "clip_retrieval.minimal:main"
+
+[project.optional-dependencies]
+data = ["datasets>=3,<5"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

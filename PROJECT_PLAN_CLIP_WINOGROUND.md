@@ -2,9 +2,7 @@
 
 > 更新：2026-11-15；依据用户提供的主题原文及 Course Project Rubric (1)。
 >
-> 本文为后续实验方案。用户最新限定本轮代码仅完成基础 CLIP，E2–E4 暂不实施，尚无新增训练结果。本地仍以 smoke test 为验证依据；原 LanCE 方案与 PDF 保留为历史记录。
->
-> 范围已确认：用户同意不完整复现 LanCE，仅保留受概念表示思想启发的 E4 对照。E4 的概念融合公式是本项目设计，不声称是官方 LanCE 检索算法。
+> 冻结模型的统一加载与检索／Winoground 评估接口已实现，模型保持冻结。下一阶段开展正式数据与外部权重评估，再增加训练；训练实验及概念融合尚未实现。当前验证范围见 `PROJECT_STATUS.md`。
 
 ## 1. 目标与范围
 
@@ -164,4 +162,4 @@ E4 对照验收范围：
 - [CLIP 论文](https://arxiv.org/pdf/2103.00020)：模型与对比学习、附录 E.1 检索实验。
 - [Winoground 论文](https://arxiv.org/html/2204.03162)：组合性任务、指标与 CLIP 基线。
 - [Winoground 官方数据与评估示例](https://huggingface.co/datasets/facebook/winoground/blob/main/README.md)。
-- 当前本地完成基础 CLIP 代码更新与 8 图 CPU smoke test，支持多 caption 与自定义文本查询。本文的训练、交叉验证、概念融合与分析均为计划，不能记为已完成。
+- 当前本地已完成统一模型加载、检索与 Winoground 评估接口，以及 8 图 CPU smoke test 和人工分组管线验证。完整官方数据及大型外部权重尚未实测。本文的训练、交叉验证、概念融合与分析均为计划。

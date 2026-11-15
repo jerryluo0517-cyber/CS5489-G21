@@ -1,4 +1,4 @@
-"""Command-line entry point for the minimal CLIP retrieval demo."""
+"""Shared inference entry point for retrieval and Winoground evaluation."""
 
 from __future__ import annotations
 
@@ -15,10 +15,13 @@ import torch
 from clip_retrieval.config import ProjectConfig, load_config
 from clip_retrieval.data import RetrievalDataset, load_retrieval_dataset
 from clip_retrieval.encoder import ClipEncoder
-from clip_retrieval.metrics import RetrievalMetrics, compute_retrieval_metrics
+from clip_retrieval.evaluation import evaluate_retrieval
+from clip_retrieval.experiment import save_run_info
+from clip_retrieval.metrics import RetrievalMetrics
 from clip_retrieval.results import save_rankings, save_text_search
 from clip_retrieval.retrieval import RetrievalResult, compute_similarity, rank_retrieval
 from clip_retrieval.visualization import save_retrieval_grid
+from clip_retrieval.winoground import load_winoground, run_winoground
 
 LOGGER = logging.getLogger(__name__)
 
@@ -36,7 +39,7 @@ def set_seed(seed: int) -> None:
 def parse_args() -> argparse.Namespace:
     """Parse command-line overrides for the YAML configuration."""
 
-    parser = argparse.ArgumentParser(description="Run the minimal CLIP retrieval baseline")
+    parser = argparse.ArgumentParser(description="Evaluate frozen CLIP-family models")
     parser.add_argument(
         "--config",
         type=Path,
@@ -47,6 +50,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--output-dir", type=Path, help="Override the output directory.")
     parser.add_argument("--images-root", type=Path, help="Override the image directory.")
     parser.add_argument("--manifest", type=Path, help="Override the pair manifest.")
+    parser.add_argument("--task", choices=("retrieval", "winoground", "all"), default="retrieval")
     parser.add_argument("--query", help="Search images with an additional English description.")
     return parser.parse_args()
 
@@ -55,19 +59,20 @@ def _override_path(value: Path | None, default: Path) -> Path:
     return value.expanduser().resolve() if value else default
 
 
-def evaluate_retrieval(
-    result: RetrievalResult,
-    k_values: tuple[int, ...],
-    relevance: np.ndarray | None = None,
-) -> dict[str, RetrievalMetrics]:
-    """Score both directions using [num_images, num_captions] ground truth."""
+def build_encoder(config: ProjectConfig, device: str | None = None) -> ClipEncoder:
+    """Use the same model/tokenizer settings for every evaluation task."""
 
-    return {
-        "text_to_image": compute_retrieval_metrics(
-            result.similarity.T, None if relevance is None else relevance.T, k_values=k_values
-        ),
-        "image_to_text": compute_retrieval_metrics(result.similarity, relevance, k_values=k_values),
-    }
+    return ClipEncoder(
+        model_name=config.model.name,
+        pretrained=config.model.pretrained,
+        device=device or config.model.device,
+        image_batch_size=config.model.image_batch_size,
+        text_batch_size=config.model.text_batch_size,
+        backend=config.model.backend,
+        tokenizer_backend=config.model.tokenizer_backend,
+        tokenizer_name=config.model.tokenizer_name,
+        checkpoint=config.model.checkpoint,
+    )
 
 
 def log_top_matches(
@@ -132,25 +137,20 @@ def run_retrieval(
     images_root: Path | None = None,
     manifest: Path | None = None,
     query: str | None = None,
+    encoder: ClipEncoder | None = None,
 ) -> MetricsPayload:
     """Run encoding, ranking, evaluation and result saving for one configuration."""
 
+    if config.data is None or config.retrieval is None:
+        raise ValueError("Retrieval needs data and retrieval config sections")
     if query is not None and not query.strip():
         raise ValueError("Query must not be blank")
     set_seed(config.seed)
     resolved_output = _override_path(output_dir, config.retrieval.output_dir)
-    dataset = load_retrieval_dataset(
-        _override_path(images_root, config.data.images_root),
-        _override_path(manifest, config.data.manifest),
-    )
-
-    encoder = ClipEncoder(
-        model_name=config.model.name,
-        pretrained=config.model.pretrained,
-        device=device or config.model.device,
-        image_batch_size=config.model.image_batch_size,
-        text_batch_size=config.model.text_batch_size,
-    )
+    resolved_images = _override_path(images_root, config.data.images_root)
+    resolved_manifest = _override_path(manifest, config.data.manifest)
+    dataset = load_retrieval_dataset(resolved_images, resolved_manifest)
+    encoder = encoder if encoder is not None else build_encoder(config, device)
     LOGGER.info(
         "Encoding %d unique images and %d captions on %s",
         len(dataset.image_paths),
@@ -193,25 +193,77 @@ def run_retrieval(
             resolved_output,
             top_k=config.retrieval.top_k,
         )
+    save_run_info(
+        resolved_output,
+        config,
+        task="retrieval",
+        model_metadata=encoder.metadata,
+        manifest=resolved_manifest,
+        images_root=resolved_images,
+        protocol={
+            "num_images": len(dataset.image_paths),
+            "num_captions": len(dataset.captions),
+            "ground_truth": "caption_image_indices",
+            "query": query,
+            "image_paths": dataset.image_paths,
+            "caption_image_indices": dataset.caption_image_indices,
+            "k_values": k_values,
+            "top_k": config.retrieval.top_k,
+        },
+    )
     LOGGER.info("Results saved to %s", resolved_output)
     return payload
 
 
 def main() -> None:
-    """Run the complete retrieval smoke test."""
+    """Load one frozen model and evaluate the requested tasks."""
 
     logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
     args = parse_args()
     config = load_config(args.config)
-    payload = run_retrieval(
-        config,
-        device=args.device,
-        output_dir=args.output_dir,
-        images_root=args.images_root,
-        manifest=args.manifest,
-        query=args.query,
-    )
-    LOGGER.info("Metrics:\n%s", json.dumps(payload, indent=2, ensure_ascii=False))
+    if args.task in {"retrieval", "all"} and (config.data is None or config.retrieval is None):
+        raise ValueError("Retrieval needs data and retrieval config sections")
+    if args.task in {"winoground", "all"} and config.winoground is None:
+        raise ValueError("Winoground needs a winoground config section")
+    if args.task == "winoground" and any((args.images_root, args.manifest, args.query)):
+        raise ValueError(
+            "Use the winoground section for image paths and manifests; --query is retrieval-only"
+        )
+    if args.task == "all" and args.output_dir is None:
+        if config.retrieval.output_dir.resolve() == config.winoground.output_dir.resolve():
+            raise ValueError("Retrieval and Winoground need separate output directories")
+    # Validate local inputs before loading/downloading a potentially large model.
+    if args.task in {"retrieval", "all"}:
+        load_retrieval_dataset(
+            _override_path(args.images_root, config.data.images_root),
+            _override_path(args.manifest, config.data.manifest),
+        )
+        if args.query is not None and not args.query.strip():
+            raise ValueError("Query must not be blank")
+    if args.task in {"winoground", "all"}:
+        load_winoground(config.winoground.images_root, config.winoground.manifest)
+    set_seed(config.seed)
+    encoder = build_encoder(config, args.device)
+    if args.task in {"retrieval", "all"}:
+        destination = args.output_dir
+        if destination is not None and args.task == "all":
+            destination = destination / "retrieval"
+        payload = run_retrieval(
+            config,
+            device=args.device,
+            output_dir=destination,
+            images_root=args.images_root,
+            manifest=args.manifest,
+            query=args.query,
+            encoder=encoder,
+        )
+        LOGGER.info("Retrieval metrics:\n%s", json.dumps(payload, indent=2, ensure_ascii=False))
+    if args.task in {"winoground", "all"}:
+        destination = args.output_dir
+        if destination is not None and args.task == "all":
+            destination = destination / "winoground"
+        payload = run_winoground(config, encoder, output_dir=destination)
+        LOGGER.info("Winoground metrics:\n%s", json.dumps(payload, indent=2, ensure_ascii=False))
 
 
 if __name__ == "__main__":

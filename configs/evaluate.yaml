@@ -1,0 +1,29 @@
+project_root: ..
+seed: 42
+
+# OpenAI CLIP. Change only model settings to compare other checkpoints.
+model:
+  name: ViT-B-32-quickgelu
+  pretrained: openai
+  backend: open_clip
+  tokenizer_backend: open_clip
+  device: cpu
+  image_batch_size: 8
+  text_batch_size: 64
+  checkpoint: null
+
+data:
+  images_root: ../Lecture7/Lecture7/data/dessert
+  manifest: configs/minimal_pairs.yaml
+
+retrieval:
+  output_dir: output/evaluation/clip/retrieval
+  top_k: 3
+  visualization_queries: 3
+  k_values: [1, 5, 10]
+
+winoground:
+  images_root: data/winoground
+  manifest: data/winoground/examples.jsonl
+  output_dir: output/evaluation/clip/winoground
+  group_batch_size: 16
