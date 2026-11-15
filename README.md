@@ -28,26 +28,67 @@ flowchart LR
     F --> H[JSON 与图片结果]
 ```
 
-## 最小可运行流程
+## 一键配置
 
-项目采用 Python 包结构，实验参数集中在 YAML。首次使用需准备 Python 3.11+、依赖、模型权重及图片／描述清单，完整步骤见[新环境安装与数据准备](docs/QUICKSTART.md)。默认示例的课程图片不在仓库中，运行前需准备对应图片或覆盖数据路径。
+支持在个人电脑或 Colab 上运行。
+
+**个人电脑**：先安装 Python 3.11+（建议 3.12）与 Git，然后执行：
 
 ```bash
-./scripts/setup_environment.sh
-# 按实际数据路径运行
-./scripts/run_minimal.sh --images-root /path/to/images --manifest /path/to/pairs.yaml
+git clone https://github.com/jerryluo0517-cyber/CS5489-LanCE-Retrieval.git
+cd CS5489-LanCE-Retrieval
+python3 scripts/setup_project.py
 ```
 
-已有环境无需重新安装。脚本依次选择 `.venv`、`.venv-clip`，否则使用当前 PATH 中的
-`python3`（适用于安装到运行时的 Colab）；也可用 `PYTHON_BIN` 指定解释器。
+Windows 在项目目录使用 `py -3.12 scripts/setup_project.py`。
+
+**Colab**：在笔记本单元格执行：
+
+```python
+!git clone https://github.com/jerryluo0517-cyber/CS5489-LanCE-Retrieval.git
+%cd /content/CS5489-LanCE-Retrieval
+!python scripts/setup_project.py --inplace
+```
+
+本机模式创建 `.venv`；`--inplace` 安装到 Colab 当前运行时。两种模式生成相同格式的
+本地配置并执行相同检查，后续使用相同的评估参数。
+
+
+脚本安装依赖与测试工具、生成 `configs/local.yaml`，并执行测试、
+依赖检查及设备检测。设备默认自动选择 CUDA、Apple MPS 或 CPU。
+本地配置和 `.local/setup.json` 环境报告不纳入 Git；重复运行保留已编辑的配置。
+
+已有图片与 YAML 清单时，可在第一次配置时一起指定：
+
+```bash
+python3 scripts/setup_project.py \
+  --images-root /path/to/images \
+  --manifest /path/to/pairs.yaml
+```
+
+没有提供数据时，脚本创建数据目录并提示补齐路径，不生成虚假测试样本。环境配置完成不等于
+正式数据集已经下载。模型权重在首次评估时下载，也可加 `--download-model` 提前准备。
+
+配置好真实数据后，使用本地配置运行：
+
+```bash
+.venv/bin/python -m clip_retrieval --config configs/local.yaml --task retrieval
+```
+
+Windows 使用 `.venv\Scripts\python.exe`；Colab 使用 `!python -m clip_retrieval --config configs/local.yaml --task retrieval`。也可使用
+`./scripts/run_minimal.sh --config configs/local.yaml`。
+更换数据路径或设备并重新生成配置时加 `--overwrite-config`；使用
+`python3 scripts/setup_project.py --check` 仅检查已有环境与数据，不安装或改动配置。
+完整参数与数据准备步骤见[安装与数据准备](docs/QUICKSTART.md)。
 
 输入额外的英文描述搜索图片：
 
 ```bash
-./scripts/run_minimal.sh --query "a strawberry sundae with whipped cream in a glass"
+.venv/bin/python -m clip_retrieval --config configs/local.yaml \
+  --query "a strawberry sundae with whipped cream in a glass"
 ```
 
-默认结果保存在 `output/minimal_clip/`：
+本地配置的结果保存在 `output/local/retrieval/`（原始示例配置为 `output/minimal_clip/`）：
 
 - `metrics.json`：清单中已标注图文对的双向指标。
 - `run.json`：模型、配置、数据清单指纹、设备与代码版本。
@@ -75,28 +116,21 @@ pairs:
 `./scripts/run_minimal.sh --images-root /path/to/images --manifest /path/to/pairs.yaml`。
 默认示例读取课程目录中的 8 张甜点图片，图片路径配置见 `configs/minimal.yaml`。使用自定义数据时，准备图片目录和对应的 YAML 清单。
 
-默认使用 CPU。支持 GPU 的环境可以修改
-[`configs/minimal.yaml`](configs/minimal.yaml) 中的 `model.device`，或运行：
+本地配置默认自动选择设备，可修改 `configs/local.yaml` 中的 `model.device`，或在运行时指定：
 
 ```bash
-./scripts/run_minimal.sh --device cuda
+.venv/bin/python -m clip_retrieval --config configs/local.yaml --device cuda
 ```
 
-在 Colab 中不需要创建虚拟环境，可以直接安装到当前运行时：
-
-```bash
-./scripts/setup_environment.sh --inplace
-./scripts/run_minimal.sh \
-  --device cuda \
-  --images-root /content/data/dessert
-```
+已有线上实验室或已激活的专用环境可使用 `python scripts/setup_project.py --inplace`，
+在当前解释器中安装依赖，不再创建虚拟环境。
 
 ## 统一评估与模型切换
 
 ```bash
-./scripts/run_minimal.sh --config configs/evaluate.yaml --task retrieval
-./scripts/run_minimal.sh --config configs/evaluate.yaml --task winoground
-./scripts/run_minimal.sh --config configs/evaluate.yaml --task all
+./scripts/run_minimal.sh --config configs/local.yaml --task retrieval
+./scripts/run_minimal.sh --config configs/local.yaml --task winoground
+./scripts/run_minimal.sh --config configs/local.yaml --task all
 ```
 
 Winoground 使用本地图片与 JSONL 清单。`--task all` 共享一个模型实例，两项任务分别保存
@@ -106,22 +140,15 @@ Winoground 使用本地图片与 JSONL 清单。`--task all` 共享一个模型�
 
 ## 测试
 
-使用 `.venv-clip` 环境：
+一键配置会自动安装测试工具并运行测试。之后可手动复核：
 
 ```bash
-.venv-clip/bin/python -m pytest -q
-.venv-clip/bin/ruff check .
-.venv-clip/bin/ruff format --check .
-```
-
-如果按默认安装脚本新建 `.venv`，使用 `./scripts/setup_environment.sh --dev`
-安装测试工具后运行：
-
-```bash
-.venv/bin/pytest -q
+.venv/bin/python -m pytest -q
 .venv/bin/ruff check .
 .venv/bin/ruff format --check .
 ```
+
+Windows 使用 `.venv\Scripts\python.exe` 和 `.venv\Scripts\ruff.exe`。
 
 评估指标由 `src/clip_retrieval/metrics.py` 计算，默认报告 Recall@1/5/10、Median Rank 和
 mAP。主流程通过图片索引生成相关性矩阵，同一图片对应的多条 caption 均为正例。`configs/minimal.yaml` 中的 `retrieval.k_values` 控制召回截断值。
@@ -151,6 +178,7 @@ src/clip_retrieval/
 ├── visualization.py
 └── minimal.py
 scripts/
+├── setup_project.py
 ├── setup_environment.sh
 └── run_minimal.sh
 tests/

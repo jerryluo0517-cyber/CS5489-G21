@@ -22,6 +22,7 @@ clip-retrieval-evaluate = "clip_retrieval.minimal:main"
 
 [project.optional-dependencies]
 data = ["datasets>=3,<5"]
+dev = ["pytest>=8", "ruff>=0.8"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

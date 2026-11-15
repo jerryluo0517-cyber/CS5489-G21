@@ -8,6 +8,8 @@ __pycache__/
 .DS_Store
 data/
 checkpoints/
+.local/
+configs/local.yaml
 
 output/*
 !output/minimal_clip/

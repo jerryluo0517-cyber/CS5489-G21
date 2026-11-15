@@ -2,34 +2,64 @@
 
 项目提供冻结模型的加载、检索、Winoground 评分和实验记录。图片、数据集与大型权重不随 Git 仓库分发。
 
-## 1. 安装
+## 1. 本机一键配置
 
-本地 Linux/macOS 使用 Python 3.11 或更新版本，建议 Python 3.12。首次模型加载需要联网获取预训练权重；也可以配置已有的本地完整编码器 checkpoint。
+使用 Python 3.11 或更新版本，建议 3.12。系统 Python 和 Git 需要预先安装；脚本不会安装系统软件或修改 GPU 驱动。
 
 ```bash
 git clone https://github.com/jerryluo0517-cyber/CS5489-LanCE-Retrieval.git
 cd CS5489-LanCE-Retrieval
-./scripts/setup_environment.sh --dev
-.venv/bin/python -m pytest -q
+python3 scripts/setup_project.py
 ```
 
-安装脚本创建 `.venv` 并安装依赖、可编辑项目及测试工具。自动测试不下载大型模型，也不要求本机有课程图片或官方 Winoground；使用的替身模型和合成数据仅检查实现。
-
-Windows 可在 WSL 中执行 Bash 脚本，或按以下方式使用 Python 虚拟环境，在激活环境后运行 Python 模块入口：
+Windows 在项目目录运行：
 
 ```powershell
-py -3.12 -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements-dev.txt
-python -m pip install -e . --no-deps
-python -m pytest -q
+py -3.12 scripts/setup_project.py
 ```
 
-Windows/WSL/CUDA 未在本仓库当前机器上逐一验证，具体环境问题应根据报错排查。本地实际验证使用 macOS、Python 3.12 与 CPU。
+脚本负责：
+
+1. 检查 Python 版本，创建或复用项目 `.venv`。
+2. 安装项目、基本依赖和 pytest/Ruff。
+3. 创建 `data/retrieval/images/`、`data/winoground/`、`output/local/`。
+4. 生成 `configs/local.yaml`；存在时默认保留，避免覆盖已配置路径。
+5. 执行测试、导入检查、`pip check` 和设备检测。
+6. 报告数据是否就绪及下一条评估命令，将环境信息保存在 `.local/setup.json`。
+
+默认不下载大型权重或数据，也不生成示例图片。测试使用小型替身和合成数据检查实现，与正式性能评估分开。
+
+| 参数 | 用途 |
+|---|---|
+| `--python /path/to/python` | 指定创建环境所用的 Python；也用于 inplace 模式 |
+| `--venv /path/to/env` | 使用指定的虚拟环境目录 |
+| `--device cpu` / `mps` / `cuda` | 配置设备，默认 auto；不可用设备会报错 |
+| `--images-root ... --manifest ...` | 第一次配置时指定现有图片目录和 YAML 清单 |
+| `--overwrite-config` | 明确重新生成本地配置；更换路径／设备时使用 |
+| `--with-data` | 额外安装 Hugging Face datasets 导出依赖 |
+| `--download-model` | 按本地配置提前加载模型权重 |
+| `--download-winoground` | 使用已有 HF 授权导出数据，同时安装 datasets |
+| `--no-tests` | 跳过安装后的自动测试，保留环境检查 |
+| `--check` | 只检查现有环境与配置，不安装或改动配置 |
+| `--inplace` | 在现有专用环境安装，不创建 `.venv` |
+
+只检查已有环境：
+
+```bash
+python3 scripts/setup_project.py --check
+```
+
+使用指定环境与配置检查：
+
+```bash
+python3 scripts/setup_project.py --check --venv .venv-clip --config configs/minimal.yaml
+```
+
+脚本保留已满足版本要求的依赖，不主动替换为特定 CPU/CUDA 发行版。GPU 需要机器上有兼容驱动与 PyTorch；检测到的实际设备、软件版本会写入报告。Windows/线上实验室环境尚未逐一实机验证。本地检查已在 macOS、Python 3.12、CPU 完成；安装流程与保护规则有离线测试。
 
 ## 2. 准备检索图片与描述
 
-默认 `configs/minimal.yaml` 的图片路径是课程目录 `../Lecture7/Lecture7/data/dessert`，不包含在仓库中。新机器不能仅凭克隆仓库就运行这个默认示例。
+一键配置生成的 `configs/local.yaml` 默认指向 `data/retrieval/images/` 与 `data/retrieval/pairs.yaml`。需要准备真实图片与清单。旧的 `configs/minimal.yaml` 指向本机课程目录，不适合作为新机器的默认入口。
 
 使用自己的图片时，准备图片目录与 YAML 清单：
 
@@ -67,28 +97,36 @@ pairs:
 
 默认设备为 CPU，GPU 不是运行基础检索的必要条件。具备兼容的 NVIDIA 驱动及 CUDA 版 PyTorch 时可增加 `--device cuda`；大型模型和正式批量评估更适合 GPU。
 
-## 3. Colab
+## 3. Colab 或已有线上实验室
 
-先选择所需的运行时，再在 Colab 单元中执行：
+Colab 可以使用与本机相同的代码，在单元格中执行：
 
 ```python
 !git clone https://github.com/jerryluo0517-cyber/CS5489-LanCE-Retrieval.git
 %cd /content/CS5489-LanCE-Retrieval
-!./scripts/setup_environment.sh --inplace --dev
-!python -m pytest -q
+!python scripts/setup_project.py --inplace
 ```
 
-将自己的图片与清单放在 Colab 或挂载的 Drive，随后覆盖真实路径。例如：
+已有专用线上实验室则在已激活的 Python 3.11+ 环境中执行：
+
+```bash
+python scripts/setup_project.py --inplace
+```
+
+`--inplace` 直接安装到当前解释器，不再创建虚拟环境；检查项目和生成的配置与本机模式相同。
+需要 GPU 时，先在运行时设置中选择 GPU，再执行配置脚本，设备会自动检测。
+
+准备好图片和 YAML 清单后，在 `configs/local.yaml` 中配置真实路径。Colab 运行示例：
 
 ```python
-!python -m clip_retrieval --images-root /content/data/images --manifest /content/data/pairs.yaml --output-dir /content/output/clip --device cuda
+!python -m clip_retrieval --config configs/local.yaml --task retrieval
 ```
 
-`/content/data/images` 和 `pairs.yaml` 必须先准备好；不由以上命令自动创建。首次下载模型需要网络，长任务应将结果另存至持久存储。
+Colab 的 `/content` 是临时存储，需要持久保存的数据与结果应放在挂载的 Drive 或其他持久目录，并修改本地配置。无论本机还是 Colab，正式实验都应使用同一数据清单、权重、预处理和指标规则；`run.json` 记录实际设备和软件版本。
 
 ## 4. Winoground 与外部模型
 
-- Winoground：需要自己的 Hugging Face 数据访问授权，导出图片及本地 JSONL 后评估。支持完整 400 组或明确报告的子集。
+- Winoground：需要自己的 Hugging Face 数据访问授权。完成数据条款确认和登录后，可运行 `python3 scripts/setup_project.py --download-winoground`；导出图片及本地 JSONL 后再评估。支持完整 400 组或明确报告的子集。
 - CLIPS/CLIC-CLIPS：除权重外还需要官方 `clips` tokenizer 模块；不静默回退为普通 CLIP tokenizer。
 - 本地 checkpoint：模型架构、预处理与 tokenizer 必须与训练设置匹配，加载时严格检查权重。
 
