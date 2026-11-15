@@ -213,6 +213,52 @@ CLIC 使用多正例对比损失、单独的难负例损失和文本一致性损
 
 项目最有价值的研究结论可以是：哪些训练信号改善了检索，哪些改变了关系判断，以及两者是否存在权衡。即使没有超过官方 CLIPS + CLIC，完成公平、可复现且能解释原因的实验仍然有意义。
 
+## 11. 可选择的训练数据与挑战性评估集
+
+训练数据用于改变模型；独立评估数据用于检验是否改善。增加评估集本身不会提高性能，使用新训练数据也不保证提升，关键是数据质量、训练目标与最终任务是否匹配。
+
+### 适合微调的数据
+
+| 数据集 | 可利用的监督 | 建议用途与优先级 | 获取和处理要点 |
+|---|---|---|---|
+| [Flickr30K](https://shannon.cs.illinois.edu/DenotationGraph/) | 每图五条人工描述，包含人物及日常活动 | 第一优先级：普通检索微调、多正例对比学习、正式检索对照 | 按作者页面取得图片；固定公开划分来源和 image ID，转换为本项目清单 |
+| [COCO Captions](https://cocodataset.org/#download) | 多对象场景与多条图像描述 | 可替代 Flickr30K 作主训练集，或用于跨数据集验证；适合筛选动作、对象和属性负例 | 下载图像及 caption 标注，明确年份、split 和检索协议；不能混用不同候选池的成绩 |
+| [PixelProse：RedCaps 子集](https://huggingface.co/datasets/tomg-group-umd/pixelprose) | 模型生成的密集描述，提供更细致的语义信息 | 进阶选择：多句正例、组合图文及 CLIC-inspired 训练 | 数据较大，先用固定小子集；标注和图像需分别准备，检查下载有效性及描述与图片是否匹配 |
+| [Visual Genome](https://homes.cs.washington.edu/~ranjay/visualgenome/api.html) | 对象、属性、关系与区域描述 | 针对性扩展：构造经核验的关系／属性训练样本 | 需将结构化标注整理成图文监督，区分整图与区域，并排除与评估图片的重叠；处理成本较高 |
+
+Flickr30K 包含 31,783 张图片和 158,915 条 caption；它适合先建立可管理的正式训练与检索流程。[数据集作者页面](https://shannon.cs.illinois.edu/DenotationGraph/)
+
+PixelProse 的描述是合成标注，不应当作人工金标准。官方 CLIC 使用过 PixelProse 的 RedCaps 子集，因此它与 CLIC 的密集描述流程更接近；自行缩小训练规模或改用其他数据时，应标明是简化实验。[PixelProse 数据卡](https://huggingface.co/datasets/tomg-group-umd/pixelprose)、[CLIC 训练数据说明](https://github.com/AmitPeleg/CLIC#training-datasets)
+
+Flickr30K/COCO 的多条短 caption 可以用于多正例训练，但不自动等于完整 CLIC 中的多句密集描述及组合图生成流程。
+
+### 优先保留为独立评估的数据
+
+| 数据集 | 主要检验什么 | 本项目建议角色 |
+|---|---|---|
+| [Winoground](https://huggingface.co/datasets/facebook/winoground) | 相同词语、不同关系或词序的图文配对；完整数据为 400 组 | 继续报告 Text/Image/Group，保留完整组及逐组分数 |
+| [SugarCrepe / SugarCrepe++](https://github.com/Sri-Harsha/scpp) | 对象、属性和关系变化；++ 还加入词汇不同但语义相同的正确描述 | 与 Winoground 互补，检查模型是否只学会拒绝词面扰动，是否也能接受正确改写 |
+| [ARO](https://github.com/mertyg/vision-language-models-are-bows) | VG-Relation、VG-Attribution，以及 COCO/Flickr30K 的顺序扰动 | 分析到底是关系、属性绑定还是顺序敏感性发生变化 |
+
+SugarCrepe 的官方实现使用 COCO 2017 validation 图片；SugarCrepe++ 扩展其语义与词汇对照，因此不能将这些图片或其改写混入训练后再当作独立评估。[SugarCrepe 官方仓库](https://github.com/RAIVNLab/sugar-crepe)、[SugarCrepe++ 论文](https://arxiv.org/abs/2406.11171)
+
+ARO 的 VG 子集与 Visual Genome 来源相关，顺序评估也需要 COCO/Flickr30K 数据。若同时使用这些训练源，必须按实际图片 ID 和必要的图像去重检查排除评估重叠，不仅比较文件名。[ARO 官方仓库](https://github.com/mertyg/vision-language-models-are-bows)
+
+教师允许在 Winoground 上微调；若采取这条路线，需预先按完整组划分训练、验证和测试，并报告子集结果。本文优先推荐将它保留为外部评估，避免同时在小规模挑战集上训练、调参与比较。
+
+### 推荐组合与实施规模
+
+优先采用 **一个主训练源 + 一个正式检索测试集 + 两个组合性评估集**，不必同时下载全部数据：
+
+1. 从 Flickr30K 的训练划分固定约 2,000–5,000 张图作为第一轮微调开发子集；资源允许后再扩大。COCO 可替代这个主训练源。
+2. 使用训练数据内部的固定 fold 调参；保留独立检索验证／测试清单，不按模型成绩挑选测试图片。
+3. 在相同正式检索候选池上比较模型，使用完整 400 组 Winoground，并按时间选择 SugarCrepe++ 或 ARO 作补充。
+4. 若研究 CLIC-inspired 训练，再引入固定的 PixelProse-RedCaps 子集，控制训练预算并抽查 caption；不要直接下载千万级全量数据作为第一步。
+
+以上样本规模是本项目的起步建议，不是数据集的官方划分或论文复现标准。冻结模型评估可以先进行；微调训练需要下一阶段的训练模块。本机或 Colab 都可使用整理后的数据，但应先测量吞吐量，再确定训练规模。
+
+当前代码可评估 YAML 图文清单和 Winoground JSONL。Flickr30K、COCO、PixelProse、Visual Genome 原始标注需要转换；SugarCrepe++、ARO 需要新增对应的评估适配，不能直接套用 Winoground 的 2×2 Group 评分。本轮仅列出数据选择，没有下载数据或实现新的训练流程。
+
 ## 参考资料
 
 1. [CLIP 原论文](https://arxiv.org/pdf/2103.00020)：公共图文空间与对比学习。

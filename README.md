@@ -208,6 +208,19 @@ tests/
 
 本地示例包含 8 张图片和 8 条描述，CLIP 模型为 `ViT-B-32-quickgelu`，使用 OpenAI 预训练权重。双向 Recall@1 均为 0.875；该小样本结果用于验证检索流程，不能代表正式数据集表现。8 个候选下 R@10 必然为 100%，R@1 每错一条变化 12.5 个百分点，正式比较应使用固定检索测试集及完整 Winoground。详细指标见 [CLIP 运行结果](MINIMAL_CLIP_RESULTS.md)。
 
+## 数据集选择
+
+| 用途 | 数据集 | 适合研究的能力 |
+|---|---|---|
+| 主训练与检索评估 | [Flickr30K](https://shannon.cs.illinois.edu/DenotationGraph/)、[COCO Captions](https://cocodataset.org/#download) | 通用图文匹配、多 caption 对齐与检索适配 |
+| 密集描述训练扩展 | [PixelProse-RedCaps](https://huggingface.co/datasets/tomg-group-umd/pixelprose) | 多正例、细粒度描述及 CLIC-inspired 训练 |
+| 关系／属性训练扩展 | [Visual Genome](https://homes.cs.washington.edu/~ranjay/visualgenome/api.html) | 关系、属性绑定与区域语义 |
+| 组合性评估 | [Winoground](https://huggingface.co/datasets/facebook/winoground)、[SugarCrepe++](https://github.com/Sri-Harsha/scpp)、[ARO](https://github.com/mertyg/vision-language-models-are-bows) | 词序、关系交换、属性与语义改写 |
+
+优先使用一个主训练源并固定独立测试集；挑战性评估集用于检验泛化，不能混入训练后仍当作独立测试。
+当前支持整理后的 YAML 图文清单和 Winoground JSONL，其他原始标注／评估协议需适配。
+数据获取、处理成本与建议规模见[优化说明的数据集章节](CLIP_OPTIMIZATION_GUIDE.md#11-可选择的训练数据与挑战性评估集)。
+
 ## 参考资料
 
 - [CLIP 图文检索与组合性优化说明](CLIP_OPTIMIZATION_GUIDE.md)
