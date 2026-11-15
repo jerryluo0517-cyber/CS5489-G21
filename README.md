@@ -152,5 +152,6 @@ tests/
 
 ## 参考资料
 
+- [CLIP 图文检索与组合性优化说明](CLIP_OPTIMIZATION_GUIDE.md)
 - [CLIP：Learning Transferable Visual Models From Natural Language Supervision](https://arxiv.org/pdf/2103.00020)
 - [OpenCLIP](https://github.com/mlfoundations/open_clip)
