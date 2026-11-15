@@ -30,11 +30,12 @@ flowchart LR
 
 ## 最小可运行流程
 
-项目采用 Python 包结构，实验参数集中在 YAML，入口脚本只负责调用模块。
+项目采用 Python 包结构，实验参数集中在 YAML。首次使用需准备 Python 3.11+、依赖、模型权重及图片／描述清单，完整步骤见[新环境安装与数据准备](docs/QUICKSTART.md)。默认示例的课程图片不在仓库中，运行前需准备对应图片或覆盖数据路径。
 
 ```bash
 ./scripts/setup_environment.sh
-./scripts/run_minimal.sh
+# 按实际数据路径运行
+./scripts/run_minimal.sh --images-root /path/to/images --manifest /path/to/pairs.yaml
 ```
 
 已有环境无需重新安装。脚本依次选择 `.venv`、`.venv-clip`，否则使用当前 PATH 中的
@@ -177,7 +178,7 @@ tests/
 
 ## 实验结果
 
-本地示例包含 8 张图片和 8 条描述，CLIP 模型为 `ViT-B-32-quickgelu`，使用 OpenAI 预训练权重。双向 Recall@1 均为 0.875；该小样本结果用于验证检索流程，不能代表正式数据集表现。详细指标见 [CLIP 运行结果](MINIMAL_CLIP_RESULTS.md)。
+本地示例包含 8 张图片和 8 条描述，CLIP 模型为 `ViT-B-32-quickgelu`，使用 OpenAI 预训练权重。双向 Recall@1 均为 0.875；该小样本结果用于验证检索流程，不能代表正式数据集表现。8 个候选下 R@10 必然为 100%，R@1 每错一条变化 12.5 个百分点，正式比较应使用固定检索测试集及完整 Winoground。详细指标见 [CLIP 运行结果](MINIMAL_CLIP_RESULTS.md)。
 
 ## 参考资料
 
