@@ -1,0 +1,368 @@
+{
+  "generated_at": "2026-11-16T10:03:41.263049+08:00",
+  "protocol": "Same saved Flickr30k test manifest: 1000 images/5000 captions; baseline.py Recall@1/5/10. Winoground strict inequalities on 400 groups. Model-specific preprocessing and tokenizer retained.",
+  "models": [
+    {
+      "label": "E0",
+      "architecture": "OpenAI CLIP ViT-B/32 QuickGELU",
+      "flickr": {
+        "dataset": "AnyModal/flickr30k",
+        "split": "test",
+        "model": "ViT-B-32-quickgelu",
+        "pretrained": "openai",
+        "checkpoint": null,
+        "device": "cuda",
+        "images": 1000,
+        "captions": 5000,
+        "encoding_seconds_including_cache_load": 27.157276272773743,
+        "ranking_seconds": 1.5612022206187248,
+        "text_to_image": {
+          "R@1": 0.5932,
+          "R@5": 0.8408,
+          "R@10": 0.9028
+        },
+        "image_to_text": {
+          "R@1": 0.785,
+          "R@5": 0.95,
+          "R@10": 0.983
+        }
+      },
+      "winoground": {
+        "dataset": "facebook/winoground",
+        "split": "test",
+        "model": "ViT-B-32-quickgelu",
+        "pretrained": "openai",
+        "checkpoint": null,
+        "device": "cuda",
+        "groups": 400,
+        "seconds": 28.913959935307503,
+        "text": 0.3125,
+        "image": 0.11,
+        "group": 0.0875
+      },
+      "sources": {
+        "train": null,
+        "flickr": "runs/baseline_20261114_234831_208987/results/flickr30k_baseline.json",
+        "winoground": "runs/winoground_20261114_233815_207235/results/winoground_baseline.json"
+      },
+      "training_config": null
+    },
+    {
+      "label": "E1",
+      "architecture": "OpenAI CLIP ViT-B/32 QuickGELU",
+      "flickr": {
+        "dataset": "AnyModal/flickr30k",
+        "split": "test",
+        "model": "ViT-B-32-quickgelu",
+        "pretrained": "openai",
+        "checkpoint": "runs/plain_20261114_224953_199723/checkpoints/plain_text_tower_best.pt",
+        "device": "cuda",
+        "images": 1000,
+        "captions": 5000,
+        "encoding_seconds_including_cache_load": 25.899072974920273,
+        "ranking_seconds": 1.539993442595005,
+        "text_to_image": {
+          "R@1": 0.6866,
+          "R@5": 0.9018,
+          "R@10": 0.9486
+        },
+        "image_to_text": {
+          "R@1": 0.867,
+          "R@5": 0.968,
+          "R@10": 0.989
+        }
+      },
+      "winoground": {
+        "dataset": "facebook/winoground",
+        "split": "test",
+        "model": "ViT-B-32-quickgelu",
+        "pretrained": "openai",
+        "checkpoint": "runs/plain_20261114_224953_199723/checkpoints/plain_text_tower_best.pt",
+        "device": "cuda",
+        "groups": 400,
+        "seconds": 28.77803748846054,
+        "text": 0.32,
+        "image": 0.0925,
+        "group": 0.0675
+      },
+      "sources": {
+        "train": "runs/plain_20261114_224953_199723/results/plain_train.json",
+        "flickr": "runs/baseline_20261114_231413_202976/results/flickr30k_plain_text_tower_best.json",
+        "winoground": "runs/winoground_20261114_233530_206759/results/winoground_plain_text_tower_best.json"
+      },
+      "training_config": {
+        "device": "cuda",
+        "train_limit": 0,
+        "val_limit": 0,
+        "epochs": 3,
+        "batch_size": 64,
+        "lr": 1e-05,
+        "seed": 5489,
+        "hard": false,
+        "hard_weight": 0.5,
+        "margin": 0.1
+      }
+    },
+    {
+      "label": "E2",
+      "architecture": "OpenAI CLIP ViT-B/32 QuickGELU",
+      "flickr": {
+        "dataset": "AnyModal/flickr30k",
+        "split": "test",
+        "model": "ViT-B-32-quickgelu",
+        "pretrained": "openai",
+        "checkpoint": "runs/hard_20261114_234636_208593/checkpoints/hard_text_tower_best.pt",
+        "device": "cuda",
+        "images": 1000,
+        "captions": 5000,
+        "encoding_seconds_including_cache_load": 28.034928493201733,
+        "ranking_seconds": 1.4988902434706688,
+        "text_to_image": {
+          "R@1": 0.686,
+          "R@5": 0.9034,
+          "R@10": 0.9516
+        },
+        "image_to_text": {
+          "R@1": 0.857,
+          "R@5": 0.97,
+          "R@10": 0.99
+        }
+      },
+      "winoground": {
+        "dataset": "facebook/winoground",
+        "split": "test",
+        "model": "ViT-B-32-quickgelu",
+        "pretrained": "openai",
+        "checkpoint": "runs/hard_20261114_234636_208593/checkpoints/hard_text_tower_best.pt",
+        "device": "cuda",
+        "groups": 400,
+        "seconds": 29.760666601359844,
+        "text": 0.3275,
+        "image": 0.1075,
+        "group": 0.065
+      },
+      "sources": {
+        "train": "runs/hard_20261114_234636_208593/results/hard_train.json",
+        "flickr": "runs/baseline_20261115_003231_214532/results/flickr30k_hard_text_tower_best.json",
+        "winoground": "runs/winoground_20261115_003255_214603/results/winoground_hard_text_tower_best.json"
+      },
+      "training_config": {
+        "device": "cuda",
+        "train_limit": 0,
+        "val_limit": 0,
+        "epochs": 3,
+        "batch_size": 64,
+        "lr": 1e-05,
+        "seed": 5489,
+        "hard": true,
+        "hard_weight": 0.5,
+        "margin": 0.1
+      }
+    },
+    {
+      "label": "E3",
+      "architecture": "OpenAI CLIP ViT-B/32 QuickGELU",
+      "flickr": {
+        "dataset": "AnyModal/flickr30k",
+        "split": "test",
+        "model": "ViT-B-32-quickgelu",
+        "pretrained": "openai",
+        "checkpoint": "runs/clic_20261114_234721_208712/checkpoints/clic_local_best.pt",
+        "device": "cuda",
+        "images": 1000,
+        "captions": 5000,
+        "encoding_seconds_including_cache_load": 26.87969211116433,
+        "ranking_seconds": 1.5323122218251228,
+        "text_to_image": {
+          "R@1": 0.6326,
+          "R@5": 0.8682,
+          "R@10": 0.9248
+        },
+        "image_to_text": {
+          "R@1": 0.794,
+          "R@5": 0.964,
+          "R@10": 0.985
+        }
+      },
+      "winoground": {
+        "dataset": "facebook/winoground",
+        "split": "test",
+        "model": "ViT-B-32-quickgelu",
+        "pretrained": "openai",
+        "checkpoint": "runs/clic_20261114_234721_208712/checkpoints/clic_local_best.pt",
+        "device": "cuda",
+        "groups": 400,
+        "seconds": 28.39655712246895,
+        "text": 0.31,
+        "image": 0.095,
+        "group": 0.0725
+      },
+      "sources": {
+        "train": "runs/clic_20261114_234721_208712/results/clic_local_train.json",
+        "flickr": "runs/baseline_20261115_003316_214672/results/flickr30k_clic_local_best.json",
+        "winoground": "runs/winoground_20261115_003336_214748/results/winoground_clic_local_best.json"
+      },
+      "training_config": {
+        "device": "cuda",
+        "train_limit": 0,
+        "val_limit": 0,
+        "pairs": 3000,
+        "epochs": 2,
+        "batch_size": 16,
+        "lr": 1e-06,
+        "seed": 5489
+      }
+    },
+    {
+      "label": "E3_2",
+      "architecture": "OpenAI CLIP ViT-B/32 QuickGELU",
+      "flickr": {
+        "dataset": "AnyModal/flickr30k",
+        "split": "test",
+        "model": "ViT-B-32-quickgelu",
+        "pretrained": "openai",
+        "checkpoint": "runs/e3_2_1000pairs_seed5489/checkpoints/clic_local_best.pt",
+        "device": "cuda",
+        "images": 1000,
+        "captions": 5000,
+        "encoding_seconds_including_cache_load": 26.683077722787857,
+        "ranking_seconds": 1.608949102461338,
+        "text_to_image": {
+          "R@1": 0.6098,
+          "R@5": 0.8518,
+          "R@10": 0.915
+        },
+        "image_to_text": {
+          "R@1": 0.803,
+          "R@5": 0.963,
+          "R@10": 0.987
+        }
+      },
+      "winoground": {
+        "dataset": "facebook/winoground",
+        "split": "test",
+        "model": "ViT-B-32-quickgelu",
+        "pretrained": "openai",
+        "checkpoint": "runs/e3_2_1000pairs_seed5489/checkpoints/clic_local_best.pt",
+        "device": "cuda",
+        "groups": 400,
+        "seconds": 28.294265054166317,
+        "text": 0.3125,
+        "image": 0.1025,
+        "group": 0.08
+      },
+      "sources": {
+        "train": "runs/e3_2_1000pairs_seed5489/results/clic_local_train.json",
+        "flickr": "runs/baseline_20261115_124445_287132/results/flickr30k_clic_local_best.json",
+        "winoground": "runs/winoground_20261115_124512_287220/results/winoground_clic_local_best.json"
+      },
+      "training_config": {
+        "device": "cuda",
+        "train_limit": 0,
+        "val_limit": 0,
+        "pairs": 1000,
+        "epochs": 2,
+        "batch_size": 16,
+        "lr": 1e-06,
+        "seed": 5489
+      }
+    },
+    {
+      "label": "官方 CLIPS+CLIC",
+      "architecture": "CLIPS ViT-L/14",
+      "flickr": {
+        "model": "nmndeep/CLIC-CLIPS-ViT-L-14-224-PixPr-RedCaps",
+        "architecture": "CLIPS ViT-L/14",
+        "model_revision": "5a786dbb170cd1e66d42f6cfb48b8ff4a3f8096c",
+        "checkpoint": "../CLIC-weights/CLIC-CLIPS-ViT-L-14-224-PixPr-RedCaps/open_clip_model.safetensors",
+        "code_commit": "3afb945fd3e88162b73c2febc313c58904e4f611",
+        "dataset": "AnyModal/flickr30k",
+        "split": "test",
+        "images": 1000,
+        "captions": 5000,
+        "manifest": "data/flickr30k/test.json",
+        "manifest_sha256": "b0b1c667fce3c1c1c01bb67bb524ebcd8389f7500b318d20d353d257a85f17a2",
+        "device": "cuda",
+        "precision": "fp32",
+        "batch_size": 16,
+        "torch_version": "2.6.0+cu118",
+        "cuda_runtime": "11.8",
+        "gpu": "NVIDIA L40S",
+        "preprocess_cfg": {
+          "mean": [
+            0.485,
+            0.456,
+            0.406
+          ],
+          "std": [
+            0.229,
+            0.224,
+            0.225
+          ],
+          "interpolation": "bilinear",
+          "resize_mode": "squash"
+        },
+        "tokenizer": "Official CLIPS_Tokenizer, context=80",
+        "metric_implementation": "baseline.py:recall",
+        "metric_source_sha256": "8d5d7601cdd92827104c5d176b98c42e35260bfe1b5fe8c04567915b05320fc7",
+        "encoding_seconds": 14.571343161165714,
+        "ranking_seconds": 0.7256265729665756,
+        "text_to_image": {
+          "R@1": 0.837,
+          "R@5": 0.9672,
+          "R@10": 0.9844
+        },
+        "image_to_text": {
+          "R@1": 0.922,
+          "R@5": 0.994,
+          "R@10": 1.0
+        }
+      },
+      "winoground": {
+        "model": "nmndeep/CLIC-CLIPS-ViT-L-14-224-PixPr-RedCaps",
+        "architecture": "CLIPS ViT-L/14",
+        "model_revision": "5a786dbb170cd1e66d42f6cfb48b8ff4a3f8096c",
+        "code_commit": "3afb945fd3e88162b73c2febc313c58904e4f611",
+        "checkpoint": "../CLIC-weights/CLIC-CLIPS-ViT-L-14-224-PixPr-RedCaps/open_clip_model.safetensors",
+        "dataset": "facebook/winoground",
+        "split": "test",
+        "groups": 400,
+        "device": "cuda",
+        "precision": "fp32",
+        "torch_version": "2.6.0+cu118",
+        "cuda_runtime": "11.8",
+        "gpu": "NVIDIA L40S",
+        "tokenizer": "Authors CLIPS_Tokenizer: WordPiece, BOS=1 EOS=2 final-CLS=101 PAD=0, context=80",
+        "preprocess_cfg": {
+          "mean": [
+            0.485,
+            0.456,
+            0.406
+          ],
+          "std": [
+            0.229,
+            0.224,
+            0.225
+          ],
+          "interpolation": "bilinear",
+          "resize_mode": "squash"
+        },
+        "seconds": 26.601370625197887,
+        "correct_counts": {
+          "text": 167,
+          "image": 70,
+          "group": 61
+        },
+        "text": 0.4175,
+        "image": 0.175,
+        "group": 0.1525
+      },
+      "sources": {
+        "train": null,
+        "flickr": "runs/official_clic_flickr_20261115_150322_303106/results/flickr30k_official_clips_clic_redcaps.json",
+        "winoground": "runs/official_clic_winoground_20261115_145557_301821/results/winoground_official_clips_clic_redcaps.json"
+      },
+      "training_config": null
+    }
+  ]
+}

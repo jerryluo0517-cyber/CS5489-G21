@@ -1,0 +1,14 @@
+2.6.0+cu118 11.8 NVIDIA L40S
+{
+  "dataset": "facebook/winoground",
+  "split": "test",
+  "model": "ViT-B-32-quickgelu",
+  "pretrained": "openai",
+  "checkpoint": "runs/plain_20261114_224953_199723/checkpoints/plain_text_tower_best.pt",
+  "device": "cuda",
+  "groups": 400,
+  "seconds": 28.77803748846054,
+  "text": 0.32,
+  "image": 0.0925,
+  "group": 0.0675
+}

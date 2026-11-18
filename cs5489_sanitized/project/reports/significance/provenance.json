@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-16",
+  "prediction_job": "pt-w0xdqff3",
+  "scc_state": "SUCCEEDED",
+  "predictions_dir": "runs/significance_predictions_20261116_095035_432153/predictions",
+  "excluded_precision_probe_job": "pt-rob2cwt1",
+  "excluded_probe_reason": "Different cuDNN TF32 setting changed E3 Text by one group; excluded from paired inference.",
+  "bootstrap_resamples": 50000,
+  "seed": 5489,
+  "global_holm_family_size": 135,
+  "score_CIs": 54,
+  "scripts_sha256": {
+    "analyze_significance.py": "9968637d96a189fa2856ef6c7cadfce8350375158b4d605a677b931f511f1cff",
+    "collect_winoground_predictions.py": "9986a89b07d4781198612b7f383d7c60c15bde58ba0076b754f7c4e3f8821d52",
+    "report_significance.py": "33172220343b44c01fc4d2e3d692c38a6bab7b22b0658b78e0ad408d67034e29"
+  }
+}

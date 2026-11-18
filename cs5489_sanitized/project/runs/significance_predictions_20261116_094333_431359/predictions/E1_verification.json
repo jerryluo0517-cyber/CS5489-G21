@@ -1,0 +1,9 @@
+{
+  "checkpoint": "runs/plain_20261114_224953_199723/checkpoints/plain_text_tower_best.pt",
+  "metrics": {
+    "text": 0.32,
+    "image": 0.0925,
+    "group": 0.0675
+  },
+  "matches_original_metrics": true
+}

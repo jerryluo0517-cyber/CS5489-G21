@@ -1,0 +1,16 @@
+{
+  "checkpoint": "runs/e3_2_1000pairs_seed5489/checkpoints/clic_local_best.pt",
+  "metrics": {
+    "text": 0.3125,
+    "image": 0.1025,
+    "group": 0.08
+  },
+  "matches_original_metrics": true,
+  "reference_metrics": {
+    "text": 0.3125,
+    "image": 0.1025,
+    "group": 0.08
+  },
+  "cudnn_tf32": true,
+  "matmul_tf32": false
+}

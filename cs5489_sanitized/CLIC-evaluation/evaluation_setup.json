@@ -1,0 +1,20 @@
+{
+  "code_commit": "3afb945fd3e88162b73c2febc313c58904e4f611",
+  "model_revision": "5a786dbb170cd1e66d42f6cfb48b8ff4a3f8096c",
+  "device": "cuda",
+  "precision": "fp32",
+  "tf32": false,
+  "scoring": "strict inequalities; cosine similarity; 400 official groups",
+  "model_load": "official clips.CLIP + clips.load_checkpoint(strict=True), all keys matched",
+  "tokenizer": "official CLIPS_Tokenizer, 80 positions, BOS 1 / EOS 2 / final CLS 101",
+  "vocab_order_matches_model_repository": true,
+  "dependencies": "tokenizers 0.21.4 installed in isolated CLIC-evaluation/deps; existing project environment unchanged",
+  "cpu_smoke": "passed for first group",
+  "source_worktree_clean": true,
+  "job_id": "pt-uk049cnt",
+  "run_dir": "runs/official_clic_winoground_20261115_145557_301821",
+  "result": "runs/official_clic_winoground_20261115_145557_301821/results/winoground_official_clips_clic_redcaps.json",
+  "predictions": "runs/official_clic_winoground_20261115_145557_301821/results/predictions.json",
+  "verification": "400 unique IDs; all scores finite; independent vectorized strict scoring matches saved metrics",
+  "scc_state": "SUCCEEDED"
+}

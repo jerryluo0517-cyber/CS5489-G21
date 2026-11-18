@@ -1,0 +1,60 @@
+{
+  "requested_repo": "nmndeep/CLIC-CLIPS-ViT-L-14-224-PixPr-RedCaps",
+  "canonical_repo": "nmndeep/CLIC-CLIPS-ViT-L-14-224-PixPr-RedCaps",
+  "revision": "5a786dbb170cd1e66d42f6cfb48b8ff4a3f8096c",
+  "downloaded_at": "2026-11-15T14:49:44.404505+08:00",
+  "local_dir": "../CLIC-weights/CLIC-CLIPS-ViT-L-14-224-PixPr-RedCaps",
+  "selection": "Paper Table 5 best CLIPS+CLIC RedCaps/PixelProse, ViT-L/14; not the ViT-B/32 used by local E3.",
+  "source_paper": "https://arxiv.org/abs/2505.24424",
+  "source_code": "https://github.com/AmitPeleg/CLIC",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1335,
+      "sha256": "8febf48aac577ab4250e6075b67fb32c1e968dceb4ea74dd7f5e19c07e890d3f",
+      "hf_lfs_sha256": null
+    },
+    {
+      "path": "merges.txt",
+      "bytes": 524619,
+      "sha256": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a",
+      "hf_lfs_sha256": null
+    },
+    {
+      "path": "open_clip_config.json",
+      "bytes": 943,
+      "sha256": "7ed2dce72ce20e17e4cc7256f94d279c396c5217bbe257c9dac3022e175c03de",
+      "hf_lfs_sha256": null
+    },
+    {
+      "path": "open_clip_model.safetensors",
+      "bytes": 1657041164,
+      "sha256": "2957f55254e8bccc550182921978879149a371f061d1235bfe57be011a9c63e1",
+      "hf_lfs_sha256": "2957f55254e8bccc550182921978879149a371f061d1235bfe57be011a9c63e1"
+    },
+    {
+      "path": "special_tokens_map.json",
+      "bytes": 125,
+      "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "hf_lfs_sha256": null
+    },
+    {
+      "path": "tokenizer.json",
+      "bytes": 711396,
+      "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+      "hf_lfs_sha256": null
+    },
+    {
+      "path": "tokenizer_config.json",
+      "bytes": 1221,
+      "sha256": "1f92c93d2e31974acffab86d48e80a9357acb18c68346c5472ef1d12c72d5d77",
+      "hf_lfs_sha256": null
+    },
+    {
+      "path": "vocab.txt",
+      "bytes": 231508,
+      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "hf_lfs_sha256": null
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+clic --train-limit 0 --val-limit 0 --pairs 3000 --epochs 2 --batch-size 16 --lr 1e-6 --seed 5489 

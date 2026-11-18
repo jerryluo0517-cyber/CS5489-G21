@@ -1,0 +1,10 @@
+# Linux Python 3.11; CUDA runtime included by PyTorch wheels.
+torch==2.6.0+cu118
+torchvision==0.21.0+cu118
+open_clip_torch==2.30.0
+datasets==3.6.0
+gradio==5.49.1
+numpy>=1.26,<3
+pillow>=10,<12
+# Datasets 3.x / Gradio 5.x APIs predate Hub 1.x removals.
+huggingface_hub>=0.33.2,<1

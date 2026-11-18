@@ -1,0 +1,91 @@
+{
+  "model": "ViT-B-32-quickgelu/openai",
+  "train_images": 29000,
+  "validation_images": 1014,
+  "train_method": "frozen image tower; text tower symmetric contrastive loss",
+  "config": {
+    "device": "cuda",
+    "train_limit": 0,
+    "val_limit": 0,
+    "epochs": 3,
+    "batch_size": 64,
+    "lr": 1e-05,
+    "seed": 5489,
+    "hard": false,
+    "hard_weight": 0.5,
+    "margin": 0.1
+  },
+  "device": "cuda",
+  "seconds": 108.89058578759432,
+  "best_epoch": 3,
+  "checkpoint": "runs/plain_20261114_224953_199723/checkpoints/plain_text_tower_best.pt",
+  "history": [
+    {
+      "epoch": 0,
+      "metrics": {
+        "text_to_image": {
+          "R@1": 0.6134122287968442,
+          "R@5": 0.855818540433925,
+          "R@10": 0.9120315581854044
+        },
+        "image_to_text": {
+          "R@1": 0.7988165680473372,
+          "R@5": 0.9625246548323472,
+          "R@10": 0.9792899408284024
+        }
+      },
+      "selection_score": 1.4122287968441816
+    },
+    {
+      "epoch": 1,
+      "loss": 0.24509291180475135,
+      "metrics": {
+        "text_to_image": {
+          "R@1": 0.6857988165680473,
+          "R@5": 0.9001972386587771,
+          "R@10": 0.9449704142011834
+        },
+        "image_to_text": {
+          "R@1": 0.8481262327416174,
+          "R@5": 0.9674556213017751,
+          "R@10": 0.9812623274161736
+        }
+      },
+      "selection_score": 1.5339250493096648
+    },
+    {
+      "epoch": 2,
+      "loss": 0.19544649194507543,
+      "metrics": {
+        "text_to_image": {
+          "R@1": 0.7013806706114398,
+          "R@5": 0.908284023668639,
+          "R@10": 0.9467455621301775
+        },
+        "image_to_text": {
+          "R@1": 0.8599605522682445,
+          "R@5": 0.97534516765286,
+          "R@10": 0.9871794871794872
+        }
+      },
+      "selection_score": 1.5613412228796844
+    },
+    {
+      "epoch": 3,
+      "loss": 0.1788813006921337,
+      "metrics": {
+        "text_to_image": {
+          "R@1": 0.7067061143984221,
+          "R@5": 0.9090729783037476,
+          "R@10": 0.9469428007889547
+        },
+        "image_to_text": {
+          "R@1": 0.8648915187376726,
+          "R@5": 0.9714003944773175,
+          "R@10": 0.9881656804733728
+        }
+      },
+      "selection_score": 1.5715976331360948
+    }
+  ]
+}

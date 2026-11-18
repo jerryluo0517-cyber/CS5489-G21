@@ -1,0 +1,13 @@
+{
+  "dataset": "facebook/winoground",
+  "split": "test",
+  "model": "ViT-B-32-quickgelu",
+  "pretrained": "openai",
+  "checkpoint": "runs/clic_20261114_234721_208712/checkpoints/clic_local_best.pt",
+  "device": "cuda",
+  "groups": 400,
+  "seconds": 28.39655712246895,
+  "text": 0.31,
+  "image": 0.095,
+  "group": 0.0725
+}

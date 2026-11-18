@@ -1,0 +1,22 @@
+{
+  "dataset": "AnyModal/flickr30k",
+  "split": "test",
+  "model": "ViT-B-32-quickgelu",
+  "pretrained": "openai",
+  "checkpoint": "runs/plain_20261114_224953_199723/checkpoints/plain_text_tower_best.pt",
+  "device": "cuda",
+  "images": 1000,
+  "captions": 5000,
+  "encoding_seconds_including_cache_load": 25.899072974920273,
+  "ranking_seconds": 1.539993442595005,
+  "text_to_image": {
+    "R@1": 0.6866,
+    "R@5": 0.9018,
+    "R@10": 0.9486
+  },
+  "image_to_text": {
+    "R@1": 0.867,
+    "R@5": 0.968,
+    "R@10": 0.989
+  }
+}

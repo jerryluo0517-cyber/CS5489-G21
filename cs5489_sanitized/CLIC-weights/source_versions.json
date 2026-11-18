@@ -1,0 +1,11 @@
+{
+  "paper": "https://arxiv.org/abs/2505.24424",
+  "code_repository": "https://github.com/AmitPeleg/CLIC",
+  "local_code": "../CLIC",
+  "code_commit": "3afb945fd3e88162b73c2febc313c58904e4f611",
+  "code_integrity": "Original checkout verified before export; Git metadata omitted from sanitized copy",
+  "model_repository": "nmndeep/CLIC-CLIPS-ViT-L-14-224-PixPr-RedCaps",
+  "model_revision": "5a786dbb170cd1e66d42f6cfb48b8ff4a3f8096c",
+  "selection": "Authors call CLIPS+CLIC RedCaps the best model in paper Table 5; this does not mean best in every metric.",
+  "architecture": "CLIPS ViT-L/14, image resolution 224; not ViT-B/32 used by project E3"
+}

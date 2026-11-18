@@ -1,0 +1,11 @@
+envs/
+data/
+cache/
+results/
+__pycache__/
+.DS_Store
+
+.venv/
+runs/
+.hf-cache/
+checkpoints/

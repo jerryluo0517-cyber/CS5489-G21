@@ -1,0 +1,12 @@
+Loading E0 None
+E0 400 groups verified: {'text': 0.3125, 'image': 0.11, 'group': 0.0875}
+Loading E1 runs/plain_20261114_224953_199723/checkpoints/plain_text_tower_best.pt
+E1 400 groups verified: {'text': 0.32, 'image': 0.0925, 'group': 0.0675}
+Loading E2 runs/hard_20261114_234636_208593/checkpoints/hard_text_tower_best.pt
+E2 400 groups verified: {'text': 0.3275, 'image': 0.1075, 'group': 0.065}
+Loading E3 runs/clic_20261114_234721_208712/checkpoints/clic_local_best.pt
+Traceback (most recent call last):
+  File "scripts/collect_winoground_predictions.py", line 33, in <module>
+    for key,value in metrics.items():assert value==entry['winoground'][key],(label,key,value,entry['winoground'][key])
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('E3', 'text', 0.3075, 0.31)

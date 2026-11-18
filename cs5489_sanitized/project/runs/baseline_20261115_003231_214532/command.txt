@@ -1,0 +1,1 @@
+baseline --checkpoint runs/hard_20261114_234636_208593/checkpoints/hard_text_tower_best.pt 

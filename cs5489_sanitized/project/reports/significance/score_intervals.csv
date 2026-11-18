@@ -1,0 +1,55 @@
+﻿model,metric,score_pct,ci95_low_pct,ci95_high_pct,ci_method
+E0,t2i_R1,59.32000000000001,57.199999999999996,61.440000000000005,image-cluster percentile bootstrap
+E1,t2i_R1,68.66,66.7,70.6,image-cluster percentile bootstrap
+E2,t2i_R1,68.60000000000001,66.66000000000001,70.52,image-cluster percentile bootstrap
+E3,t2i_R1,63.25999999999999,61.15999999999999,65.34,image-cluster percentile bootstrap
+E3_2,t2i_R1,60.980000000000004,58.86,63.1,image-cluster percentile bootstrap
+官方 CLIPS+CLIC,t2i_R1,83.7,82.3795,85.02000000000001,image-cluster percentile bootstrap
+E0,t2i_R5,84.08,82.57999999999998,85.54,image-cluster percentile bootstrap
+E1,t2i_R5,90.18,89.01999999999998,91.3,image-cluster percentile bootstrap
+E2,t2i_R5,90.34,89.17999999999999,91.46000000000001,image-cluster percentile bootstrap
+E3,t2i_R5,86.82000000000001,85.44,88.16000000000001,image-cluster percentile bootstrap
+E3_2,t2i_R5,85.18,83.7,86.64,image-cluster percentile bootstrap
+官方 CLIPS+CLIC,t2i_R5,96.72,96.16,97.26000000000002,image-cluster percentile bootstrap
+E0,t2i_R10,90.28,89.08,91.41999999999999,image-cluster percentile bootstrap
+E1,t2i_R10,94.86000000000001,94.02,95.64,image-cluster percentile bootstrap
+E2,t2i_R10,95.16,94.36,95.92,image-cluster percentile bootstrap
+E3,t2i_R10,92.47999999999999,91.44,93.48,image-cluster percentile bootstrap
+E3_2,t2i_R10,91.5,90.36,92.6,image-cluster percentile bootstrap
+官方 CLIPS+CLIC,t2i_R10,98.44,98.08,98.78,image-cluster percentile bootstrap
+E0,i2t_R1,78.5,75.84721839546134,80.93465637086203,Wilson score interval
+E1,i2t_R1,86.7,84.45423199288764,88.66488393427261,Wilson score interval
+E2,i2t_R1,85.7,83.39350119390161,87.73326825022974,Wilson score interval
+E3,i2t_R1,79.4,76.78312571433845,81.79186088671091,Wilson score interval
+E3_2,i2t_R1,80.30000000000001,77.72091460935388,82.64718382642148,Wilson score interval
+官方 CLIPS+CLIC,i2t_R1,92.2,90.37173834289277,93.70528324092639,Wilson score interval
+E0,i2t_R5,95.0,93.46861797557492,96.18697376072512,Wilson score interval
+E1,i2t_R5,96.8,95.51752619162313,97.72428921412892,Wilson score interval
+E2,i2t_R5,97.0,95.74965858524128,97.89062611711653,Wilson score interval
+E3,i2t_R5,96.39999999999999,95.05643395327921,97.38844285926127,Wilson score interval
+E3_2,i2t_R5,96.3,94.94176025179306,97.30388191244452,Wilson score interval
+官方 CLIPS+CLIC,i2t_R5,99.4,98.69718317581479,99.72473308581236,Wilson score interval
+E0,i2t_R10,98.3,97.294404115977,98.93593101431837,Wilson score interval
+E1,i2t_R10,98.9,98.04106042992137,99.38468259019135,Wilson score interval
+E2,i2t_R10,99.0,98.16905311296853,99.45592455544707,Wilson score interval
+E3,i2t_R10,98.5,97.53990230730932,99.08890211959184,Wilson score interval
+E3_2,i2t_R10,98.7,97.78855576244203,99.23871796106489,Wilson score interval
+官方 CLIPS+CLIC,i2t_R10,100.0,99.61732415144449,100.0,Wilson score interval
+E0,wino_text,31.25,26.90415608130786,35.952554956228255,Wilson score interval
+E1,wino_text,32.0,27.61841236239046,36.724030233644214,Wilson score interval
+E2,wino_text,32.75,28.334004291790134,37.49416986274311,Wilson score interval
+E3,wino_text,31.0,26.666371819911973,35.6950953647913,Wilson score interval
+E3_2,wino_text,31.25,26.90415608130786,35.952554956228255,Wilson score interval
+官方 CLIPS+CLIC,wino_text,41.75,37.0181267681599,46.638826088355984,Wilson score interval
+E0,wino_image,11.0,8.296867911910685,14.44509104616444,Wilson score interval
+E1,wino_image,9.25,6.785393449857382,12.489858538387784,Wilson score interval
+E2,wino_image,10.75,8.079372047159449,14.167343058082826,Wilson score interval
+E3,wino_image,9.5,6.999661149327467,12.77083469175055,Wilson score interval
+E3_2,wino_image,10.25,7.645885298219338,13.610342101357231,Wilson score interval
+官方 CLIPS+CLIC,wino_image,17.5,14.090420159304529,21.52787897242474,Wilson score interval
+E0,wino_group,8.75,6.3586910211503245,11.926073261429137,Wilson score interval
+E1,wino_group,6.75,4.680146916375965,9.642666543540681,Wilson score interval
+E2,wino_group,6.5,4.474048189620036,9.353521417463758,Wilson score interval
+E3,wino_group,7.249999999999999,5.095051840227673,10.218249325354675,Wilson score interval
+E3_2,wino_group,8.0,5.723575041013351,11.075457683067555,Wilson score interval
+官方 CLIPS+CLIC,wino_group,15.25,12.058718801590881,19.102385654642724,Wilson score interval

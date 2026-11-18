@@ -1,0 +1,10 @@
+{
+  "pairs": 3000,
+  "valid_word_swap_pairs": 3000,
+  "positive_texts": 12000,
+  "positive_texts_exceeding_context_77": 22,
+  "negative_texts_exceeding_context_77": 11,
+  "max_positive_tokens_including_special": 103,
+  "max_negative_tokens_including_special": 103,
+  "note": "Deterministically reconstructs current seed-5489 generation; word swaps are syntactic heuristics, not human-verified negative labels."
+}

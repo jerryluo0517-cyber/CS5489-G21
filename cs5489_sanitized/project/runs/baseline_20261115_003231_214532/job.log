@@ -1,0 +1,23 @@
+2.6.0+cu118 11.8 NVIDIA L40S
+{
+  "dataset": "AnyModal/flickr30k",
+  "split": "test",
+  "model": "ViT-B-32-quickgelu",
+  "pretrained": "openai",
+  "checkpoint": "runs/hard_20261114_234636_208593/checkpoints/hard_text_tower_best.pt",
+  "device": "cuda",
+  "images": 1000,
+  "captions": 5000,
+  "encoding_seconds_including_cache_load": 28.034928493201733,
+  "ranking_seconds": 1.4988902434706688,
+  "text_to_image": {
+    "R@1": 0.686,
+    "R@5": 0.9034,
+    "R@10": 0.9516
+  },
+  "image_to_text": {
+    "R@1": 0.857,
+    "R@5": 0.97,
+    "R@10": 0.99
+  }
+}

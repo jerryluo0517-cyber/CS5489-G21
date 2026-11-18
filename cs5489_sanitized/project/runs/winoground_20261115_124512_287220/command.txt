@@ -1,0 +1,1 @@
+winoground --checkpoint runs/e3_2_1000pairs_seed5489/checkpoints/clic_local_best.pt 

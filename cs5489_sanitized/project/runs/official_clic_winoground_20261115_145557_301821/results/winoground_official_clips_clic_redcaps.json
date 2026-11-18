@@ -1,0 +1,39 @@
+{
+  "model": "nmndeep/CLIC-CLIPS-ViT-L-14-224-PixPr-RedCaps",
+  "architecture": "CLIPS ViT-L/14",
+  "model_revision": "5a786dbb170cd1e66d42f6cfb48b8ff4a3f8096c",
+  "code_commit": "3afb945fd3e88162b73c2febc313c58904e4f611",
+  "checkpoint": "../CLIC-weights/CLIC-CLIPS-ViT-L-14-224-PixPr-RedCaps/open_clip_model.safetensors",
+  "dataset": "facebook/winoground",
+  "split": "test",
+  "groups": 400,
+  "device": "cuda",
+  "precision": "fp32",
+  "torch_version": "2.6.0+cu118",
+  "cuda_runtime": "11.8",
+  "gpu": "NVIDIA L40S",
+  "tokenizer": "Authors CLIPS_Tokenizer: WordPiece, BOS=1 EOS=2 final-CLS=101 PAD=0, context=80",
+  "preprocess_cfg": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "interpolation": "bilinear",
+    "resize_mode": "squash"
+  },
+  "seconds": 26.601370625197887,
+  "correct_counts": {
+    "text": 167,
+    "image": 70,
+    "group": 61
+  },
+  "text": 0.4175,
+  "image": 0.175,
+  "group": 0.1525
+}

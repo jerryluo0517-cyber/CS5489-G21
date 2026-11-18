@@ -1,0 +1,9 @@
+{
+  "checkpoint": "runs/hard_20261114_234636_208593/checkpoints/hard_text_tower_best.pt",
+  "metrics": {
+    "text": 0.3275,
+    "image": 0.1075,
+    "group": 0.065
+  },
+  "matches_original_metrics": true
+}

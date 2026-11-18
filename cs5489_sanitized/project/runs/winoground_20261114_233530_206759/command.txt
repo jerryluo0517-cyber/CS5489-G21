@@ -1,0 +1,1 @@
+winoground --checkpoint runs/plain_20261114_224953_199723/checkpoints/plain_text_tower_best.pt 

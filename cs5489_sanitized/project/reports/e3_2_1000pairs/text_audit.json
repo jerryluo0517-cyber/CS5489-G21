@@ -1,0 +1,10 @@
+{
+  "pairs": 1000,
+  "valid_word_swap_pairs": 1000,
+  "positive_texts": 4000,
+  "positive_texts_exceeding_context_77": 4,
+  "negative_texts_exceeding_context_77": 2,
+  "max_positive_tokens_including_special": 85,
+  "max_negative_tokens_including_special": 85,
+  "note": "Deterministic reconstruction of E3_2 seed-5489 generation. Valid swap means syntactic generation succeeded, not a human-verified false caption."
+}

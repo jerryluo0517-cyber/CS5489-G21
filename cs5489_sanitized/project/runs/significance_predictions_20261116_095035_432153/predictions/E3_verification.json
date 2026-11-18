@@ -1,0 +1,16 @@
+{
+  "checkpoint": "runs/clic_20261114_234721_208712/checkpoints/clic_local_best.pt",
+  "metrics": {
+    "text": 0.31,
+    "image": 0.095,
+    "group": 0.0725
+  },
+  "matches_original_metrics": true,
+  "reference_metrics": {
+    "text": 0.31,
+    "image": 0.095,
+    "group": 0.0725
+  },
+  "cudnn_tf32": true,
+  "matmul_tf32": false
+}

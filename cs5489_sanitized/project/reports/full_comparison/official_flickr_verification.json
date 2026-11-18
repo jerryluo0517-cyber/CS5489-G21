@@ -1,0 +1,30 @@
+{
+  "job_id": "pt-qb0dc780",
+  "run_dir": "runs/official_clic_flickr_20261115_150322_303106",
+  "manifest_sha256": "b0b1c667fce3c1c1c01bb67bb524ebcd8389f7500b318d20d353d257a85f17a2",
+  "metric_source_sha256": "8d5d7601cdd92827104c5d176b98c42e35260bfe1b5fe8c04567915b05320fc7",
+  "independent_full_matrix_scores": {
+    "text_to_image": {
+      "R@1": 0.837,
+      "R@5": 0.9672,
+      "R@10": 0.9844
+    },
+    "image_to_text": {
+      "R@1": 0.922,
+      "R@5": 0.994,
+      "R@10": 1.0
+    }
+  },
+  "checks": [
+    "1000/5000 feature shapes and ordering",
+    "finite features",
+    "unit feature norms",
+    "same manifest hash",
+    "same metric source hash",
+    "independent full-matrix retrieval equals saved Recall@K"
+  ],
+  "architecture": "CLIPS ViT-L/14",
+  "precision": "fp32",
+  "batch_size": 16,
+  "scc_state": "SUCCEEDED"
+}

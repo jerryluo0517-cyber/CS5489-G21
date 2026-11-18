@@ -1,0 +1,21 @@
+2.6.0+cu118 11.8 NVIDIA L40S
+{"epoch": 1, "loss_mean": 0.32094987907089007, "metrics": {"text_to_image": {"R@1": 0.6370808678500987, "R@5": 0.8696252465483235, "R@10": 0.9228796844181459}, "image_to_text": {"R@1": 0.8116370808678501, "R@5": 0.9694280078895463, "R@10": 0.9871794871794872}}, "selection_score": 1.448717948717949}
+{"epoch": 2, "loss_mean": 0.19560141551390073, "metrics": {"text_to_image": {"R@1": 0.6447731755424063, "R@5": 0.8806706114398422, "R@10": 0.9287968441814596}, "image_to_text": {"R@1": 0.8254437869822485, "R@5": 0.9664694280078896, "R@10": 0.9871794871794872}}, "selection_score": 1.4702169625246548}
+{
+  "method": "CLIC-inspired local approximation",
+  "config": {
+    "device": "cuda",
+    "train_limit": 0,
+    "val_limit": 0,
+    "pairs": 3000,
+    "epochs": 2,
+    "batch_size": 16,
+    "lr": 1e-06,
+    "seed": 5489
+  },
+  "pairs": 3000,
+  "negative_pairs": 3000,
+  "seconds_training_only": 57.27714071422815,
+  "best_epoch": 2,
+  "checkpoint": "runs/clic_20261114_234721_208712/checkpoints/clic_local_best.pt"
+}

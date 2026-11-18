@@ -1,0 +1,6402 @@
+[
+  {
+    "id": 0,
+    "scores_images_by_captions": [
+      [
+        0.29947054386138916,
+        0.30705830454826355
+      ],
+      [
+        0.28691819310188293,
+        0.2984149754047394
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 1,
+    "scores_images_by_captions": [
+      [
+        0.23033717274665833,
+        0.23723556101322174
+      ],
+      [
+        0.23402166366577148,
+        0.236357182264328
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 2,
+    "scores_images_by_captions": [
+      [
+        0.32545602321624756,
+        0.3184954822063446
+      ],
+      [
+        0.2816101312637329,
+        0.2781426012516022
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 3,
+    "scores_images_by_captions": [
+      [
+        0.2147059142589569,
+        0.20945841073989868
+      ],
+      [
+        0.25069883465766907,
+        0.2432580590248108
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 4,
+    "scores_images_by_captions": [
+      [
+        0.21811486780643463,
+        0.22049705684185028
+      ],
+      [
+        0.2104838788509369,
+        0.212724968791008
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 5,
+    "scores_images_by_captions": [
+      [
+        0.29864734411239624,
+        0.28129300475120544
+      ],
+      [
+        0.28736889362335205,
+        0.2842179834842682
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": true,
+    "group_correct": false
+  },
+  {
+    "id": 6,
+    "scores_images_by_captions": [
+      [
+        0.2425631880760193,
+        0.24012254178524017
+      ],
+      [
+        0.26538872718811035,
+        0.27726319432258606
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 7,
+    "scores_images_by_captions": [
+      [
+        0.2601635158061981,
+        0.24227426946163177
+      ],
+      [
+        0.30012595653533936,
+        0.29220861196517944
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 8,
+    "scores_images_by_captions": [
+      [
+        0.30360403656959534,
+        0.28455033898353577
+      ],
+      [
+        0.2585926055908203,
+        0.27319854497909546
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 9,
+    "scores_images_by_captions": [
+      [
+        0.30225884914398193,
+        0.2719530463218689
+      ],
+      [
+        0.24225308001041412,
+        0.2521921992301941
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 10,
+    "scores_images_by_captions": [
+      [
+        0.25399360060691833,
+        0.2505488693714142
+      ],
+      [
+        0.26451292634010315,
+        0.2643696367740631
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 11,
+    "scores_images_by_captions": [
+      [
+        0.21882840991020203,
+        0.20720261335372925
+      ],
+      [
+        0.25679972767829895,
+        0.26142871379852295
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 12,
+    "scores_images_by_captions": [
+      [
+        0.28593647480010986,
+        0.2743759751319885
+      ],
+      [
+        0.28673255443573,
+        0.27198702096939087
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 13,
+    "scores_images_by_captions": [
+      [
+        0.2753743827342987,
+        0.25832006335258484
+      ],
+      [
+        0.3085232973098755,
+        0.2877054214477539
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 14,
+    "scores_images_by_captions": [
+      [
+        0.2853172719478607,
+        0.2779667377471924
+      ],
+      [
+        0.30921539664268494,
+        0.3060896396636963
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 15,
+    "scores_images_by_captions": [
+      [
+        0.2824772894382477,
+        0.2759985327720642
+      ],
+      [
+        0.2829448878765106,
+        0.28130221366882324
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 16,
+    "scores_images_by_captions": [
+      [
+        0.3107151985168457,
+        0.30763182044029236
+      ],
+      [
+        0.31178387999534607,
+        0.307760089635849
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 17,
+    "scores_images_by_captions": [
+      [
+        0.30286696553230286,
+        0.28966963291168213
+      ],
+      [
+        0.3196028172969818,
+        0.3101488947868347
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 18,
+    "scores_images_by_captions": [
+      [
+        0.2506946921348572,
+        0.26585519313812256
+      ],
+      [
+        0.22462132573127747,
+        0.22309905290603638
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 19,
+    "scores_images_by_captions": [
+      [
+        0.29456350207328796,
+        0.29111552238464355
+      ],
+      [
+        0.311023086309433,
+        0.3102364242076874
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 20,
+    "scores_images_by_captions": [
+      [
+        0.2916271984577179,
+        0.29671311378479004
+      ],
+      [
+        0.28931155800819397,
+        0.2923390865325928
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 21,
+    "scores_images_by_captions": [
+      [
+        0.22103673219680786,
+        0.2202882617712021
+      ],
+      [
+        0.26742416620254517,
+        0.2728188633918762
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 22,
+    "scores_images_by_captions": [
+      [
+        0.31000271439552307,
+        0.3039873540401459
+      ],
+      [
+        0.28978779911994934,
+        0.2830010950565338
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 23,
+    "scores_images_by_captions": [
+      [
+        0.2510716915130615,
+        0.2501315176486969
+      ],
+      [
+        0.2380768060684204,
+        0.23764435946941376
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 24,
+    "scores_images_by_captions": [
+      [
+        0.21623750030994415,
+        0.22659866511821747
+      ],
+      [
+        0.21986791491508484,
+        0.2259930819272995
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 25,
+    "scores_images_by_captions": [
+      [
+        0.25395357608795166,
+        0.2626156210899353
+      ],
+      [
+        0.26285165548324585,
+        0.2658325135707855
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 26,
+    "scores_images_by_captions": [
+      [
+        0.2557976543903351,
+        0.2592824697494507
+      ],
+      [
+        0.2569011151790619,
+        0.25947245955467224
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 27,
+    "scores_images_by_captions": [
+      [
+        0.24143138527870178,
+        0.2360493540763855
+      ],
+      [
+        0.22121930122375488,
+        0.22897674143314362
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 28,
+    "scores_images_by_captions": [
+      [
+        0.3115628957748413,
+        0.3151887357234955
+      ],
+      [
+        0.3277019262313843,
+        0.32774507999420166
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 29,
+    "scores_images_by_captions": [
+      [
+        0.26969435811042786,
+        0.24359501898288727
+      ],
+      [
+        0.25951439142227173,
+        0.2785812020301819
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 30,
+    "scores_images_by_captions": [
+      [
+        0.329939603805542,
+        0.3247748911380768
+      ],
+      [
+        0.3077583312988281,
+        0.29978111386299133
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 31,
+    "scores_images_by_captions": [
+      [
+        0.27346712350845337,
+        0.2822798192501068
+      ],
+      [
+        0.28218013048171997,
+        0.28954631090164185
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 32,
+    "scores_images_by_captions": [
+      [
+        0.239359050989151,
+        0.23159170150756836
+      ],
+      [
+        0.31854307651519775,
+        0.31868913769721985
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 33,
+    "scores_images_by_captions": [
+      [
+        0.29223793745040894,
+        0.2568897008895874
+      ],
+      [
+        0.2309398353099823,
+        0.24537450075149536
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 34,
+    "scores_images_by_captions": [
+      [
+        0.26181820034980774,
+        0.26189208030700684
+      ],
+      [
+        0.2874588966369629,
+        0.2826637923717499
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 35,
+    "scores_images_by_captions": [
+      [
+        0.2460302710533142,
+        0.2525078356266022
+      ],
+      [
+        0.21574093401432037,
+        0.2203349620103836
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 36,
+    "scores_images_by_captions": [
+      [
+        0.28345414996147156,
+        0.28995025157928467
+      ],
+      [
+        0.2653585970401764,
+        0.2670145630836487
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 37,
+    "scores_images_by_captions": [
+      [
+        0.2249498963356018,
+        0.22636066377162933
+      ],
+      [
+        0.2554895281791687,
+        0.2609272301197052
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 38,
+    "scores_images_by_captions": [
+      [
+        0.23752671480178833,
+        0.23159795999526978
+      ],
+      [
+        0.24427412450313568,
+        0.2376924306154251
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 39,
+    "scores_images_by_captions": [
+      [
+        0.17712248861789703,
+        0.17999957501888275
+      ],
+      [
+        0.18886946141719818,
+        0.1934560239315033
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 40,
+    "scores_images_by_captions": [
+      [
+        0.2887284755706787,
+        0.2907792925834656
+      ],
+      [
+        0.28443431854248047,
+        0.28553858399391174
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 41,
+    "scores_images_by_captions": [
+      [
+        0.329578161239624,
+        0.3294006586074829
+      ],
+      [
+        0.3089447617530823,
+        0.3099307417869568
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 42,
+    "scores_images_by_captions": [
+      [
+        0.28467386960983276,
+        0.27826017141342163
+      ],
+      [
+        0.2272891104221344,
+        0.22817640006542206
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 43,
+    "scores_images_by_captions": [
+      [
+        0.2738194763660431,
+        0.27575966715812683
+      ],
+      [
+        0.30264797806739807,
+        0.309313029050827
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 44,
+    "scores_images_by_captions": [
+      [
+        0.25153568387031555,
+        0.25545915961265564
+      ],
+      [
+        0.24151957035064697,
+        0.24712632596492767
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 45,
+    "scores_images_by_captions": [
+      [
+        0.2622838616371155,
+        0.20544806122779846
+      ],
+      [
+        0.1936497688293457,
+        0.23797787725925446
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 46,
+    "scores_images_by_captions": [
+      [
+        0.22615820169448853,
+        0.22579066455364227
+      ],
+      [
+        0.23062074184417725,
+        0.23789173364639282
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 47,
+    "scores_images_by_captions": [
+      [
+        0.22246214747428894,
+        0.2203807830810547
+      ],
+      [
+        0.3105617165565491,
+        0.3088633120059967
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 48,
+    "scores_images_by_captions": [
+      [
+        0.2814697325229645,
+        0.27965497970581055
+      ],
+      [
+        0.27267026901245117,
+        0.270889550447464
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 49,
+    "scores_images_by_captions": [
+      [
+        0.2591051161289215,
+        0.2389262169599533
+      ],
+      [
+        0.2082022726535797,
+        0.2053573727607727
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 50,
+    "scores_images_by_captions": [
+      [
+        0.24923700094223022,
+        0.24587303400039673
+      ],
+      [
+        0.25023552775382996,
+        0.24921783804893494
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 51,
+    "scores_images_by_captions": [
+      [
+        0.2867368757724762,
+        0.2784087061882019
+      ],
+      [
+        0.29310449957847595,
+        0.2925876975059509
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 52,
+    "scores_images_by_captions": [
+      [
+        0.29445624351501465,
+        0.29020795226097107
+      ],
+      [
+        0.3445952534675598,
+        0.35067853331565857
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 53,
+    "scores_images_by_captions": [
+      [
+        0.2666320502758026,
+        0.26998406648635864
+      ],
+      [
+        0.24385656416416168,
+        0.25873568654060364
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 54,
+    "scores_images_by_captions": [
+      [
+        0.26486945152282715,
+        0.2577405571937561
+      ],
+      [
+        0.20514926314353943,
+        0.2221539318561554
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 55,
+    "scores_images_by_captions": [
+      [
+        0.1904541403055191,
+        0.19112816452980042
+      ],
+      [
+        0.1833702027797699,
+        0.1843780130147934
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 56,
+    "scores_images_by_captions": [
+      [
+        0.2210126519203186,
+        0.2203531563282013
+      ],
+      [
+        0.24136558175086975,
+        0.24047832190990448
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 57,
+    "scores_images_by_captions": [
+      [
+        0.2516694664955139,
+        0.26025426387786865
+      ],
+      [
+        0.2465449869632721,
+        0.26417309045791626
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": true,
+    "group_correct": false
+  },
+  {
+    "id": 58,
+    "scores_images_by_captions": [
+      [
+        0.19024166464805603,
+        0.18264439702033997
+      ],
+      [
+        0.25090837478637695,
+        0.2427615076303482
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 59,
+    "scores_images_by_captions": [
+      [
+        0.28325119614601135,
+        0.2832210659980774
+      ],
+      [
+        0.29389187693595886,
+        0.29332470893859863
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 60,
+    "scores_images_by_captions": [
+      [
+        0.22779639065265656,
+        0.22889262437820435
+      ],
+      [
+        0.2800547778606415,
+        0.2796902060508728
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 61,
+    "scores_images_by_captions": [
+      [
+        0.21799451112747192,
+        0.21748706698417664
+      ],
+      [
+        0.19937163591384888,
+        0.20337319374084473
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 62,
+    "scores_images_by_captions": [
+      [
+        0.2342156171798706,
+        0.2354765236377716
+      ],
+      [
+        0.23862171173095703,
+        0.2368137091398239
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 63,
+    "scores_images_by_captions": [
+      [
+        0.23861150443553925,
+        0.23492377996444702
+      ],
+      [
+        0.2373637557029724,
+        0.25365814566612244
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 64,
+    "scores_images_by_captions": [
+      [
+        0.264089971780777,
+        0.2681880295276642
+      ],
+      [
+        0.27513206005096436,
+        0.27865099906921387
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 65,
+    "scores_images_by_captions": [
+      [
+        0.2415616363286972,
+        0.2515105903148651
+      ],
+      [
+        0.24989712238311768,
+        0.2590499520301819
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 66,
+    "scores_images_by_captions": [
+      [
+        0.23751342296600342,
+        0.2376405894756317
+      ],
+      [
+        0.23994794487953186,
+        0.24346806108951569
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 67,
+    "scores_images_by_captions": [
+      [
+        0.2714250087738037,
+        0.2700885832309723
+      ],
+      [
+        0.2586755156517029,
+        0.2583054006099701
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 68,
+    "scores_images_by_captions": [
+      [
+        0.24335739016532898,
+        0.24988825619220734
+      ],
+      [
+        0.23310019075870514,
+        0.24076563119888306
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 69,
+    "scores_images_by_captions": [
+      [
+        0.21425653994083405,
+        0.21661239862442017
+      ],
+      [
+        0.27764180302619934,
+        0.268186092376709
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 70,
+    "scores_images_by_captions": [
+      [
+        0.2676261365413666,
+        0.26734283566474915
+      ],
+      [
+        0.2408069223165512,
+        0.24265137314796448
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 71,
+    "scores_images_by_captions": [
+      [
+        0.2580692768096924,
+        0.2626551389694214
+      ],
+      [
+        0.21195213496685028,
+        0.21712249517440796
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 72,
+    "scores_images_by_captions": [
+      [
+        0.27440398931503296,
+        0.23979255557060242
+      ],
+      [
+        0.22134435176849365,
+        0.2685801386833191
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 73,
+    "scores_images_by_captions": [
+      [
+        0.22828806936740875,
+        0.19968627393245697
+      ],
+      [
+        0.18097662925720215,
+        0.24115322530269623
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 74,
+    "scores_images_by_captions": [
+      [
+        0.2334865778684616,
+        0.2054617553949356
+      ],
+      [
+        0.21235531568527222,
+        0.24155285954475403
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 75,
+    "scores_images_by_captions": [
+      [
+        0.2498968094587326,
+        0.2634786367416382
+      ],
+      [
+        0.2579900324344635,
+        0.2775743007659912
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 76,
+    "scores_images_by_captions": [
+      [
+        0.2349703013896942,
+        0.23467078804969788
+      ],
+      [
+        0.2344994693994522,
+        0.23748448491096497
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 77,
+    "scores_images_by_captions": [
+      [
+        0.20663641393184662,
+        0.1946617066860199
+      ],
+      [
+        0.2489296793937683,
+        0.23963746428489685
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 78,
+    "scores_images_by_captions": [
+      [
+        0.21578656136989594,
+        0.23638328909873962
+      ],
+      [
+        0.311901718378067,
+        0.31329989433288574
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 79,
+    "scores_images_by_captions": [
+      [
+        0.24355123937129974,
+        0.2483699917793274
+      ],
+      [
+        0.24718502163887024,
+        0.25301432609558105
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 80,
+    "scores_images_by_captions": [
+      [
+        0.24641525745391846,
+        0.2420414388179779
+      ],
+      [
+        0.2734105587005615,
+        0.2786048948764801
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 81,
+    "scores_images_by_captions": [
+      [
+        0.26611799001693726,
+        0.2683665156364441
+      ],
+      [
+        0.24217352271080017,
+        0.24629467725753784
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 82,
+    "scores_images_by_captions": [
+      [
+        0.205675408244133,
+        0.20527693629264832
+      ],
+      [
+        0.1859762817621231,
+        0.18351231515407562
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 83,
+    "scores_images_by_captions": [
+      [
+        0.22387412190437317,
+        0.22458115220069885
+      ],
+      [
+        0.2398769110441208,
+        0.23437197506427765
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 84,
+    "scores_images_by_captions": [
+      [
+        0.28624120354652405,
+        0.2833792269229889
+      ],
+      [
+        0.2746547758579254,
+        0.2622138559818268
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 85,
+    "scores_images_by_captions": [
+      [
+        0.34411007165908813,
+        0.3544963002204895
+      ],
+      [
+        0.36183425784111023,
+        0.37546268105506897
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 86,
+    "scores_images_by_captions": [
+      [
+        0.3139396607875824,
+        0.3162805140018463
+      ],
+      [
+        0.28766268491744995,
+        0.28572002053260803
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 87,
+    "scores_images_by_captions": [
+      [
+        0.2643914222717285,
+        0.26300162076950073
+      ],
+      [
+        0.2897518575191498,
+        0.30146563053131104
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 88,
+    "scores_images_by_captions": [
+      [
+        0.24121074378490448,
+        0.2467072308063507
+      ],
+      [
+        0.24800871312618256,
+        0.27822431921958923
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 89,
+    "scores_images_by_captions": [
+      [
+        0.23063629865646362,
+        0.23256024718284607
+      ],
+      [
+        0.2203991562128067,
+        0.2233247011899948
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 90,
+    "scores_images_by_captions": [
+      [
+        0.24737881124019623,
+        0.24431146681308746
+      ],
+      [
+        0.23290780186653137,
+        0.24531936645507812
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 91,
+    "scores_images_by_captions": [
+      [
+        0.28573763370513916,
+        0.27022629976272583
+      ],
+      [
+        0.26675131916999817,
+        0.2897617220878601
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 92,
+    "scores_images_by_captions": [
+      [
+        0.2622779309749603,
+        0.2566652297973633
+      ],
+      [
+        0.2703637480735779,
+        0.2652024030685425
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 93,
+    "scores_images_by_captions": [
+      [
+        0.1621280312538147,
+        0.17615024745464325
+      ],
+      [
+        0.15346413850784302,
+        0.1815895438194275
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": true,
+    "group_correct": false
+  },
+  {
+    "id": 94,
+    "scores_images_by_captions": [
+      [
+        0.25275561213493347,
+        0.2550818920135498
+      ],
+      [
+        0.286029189825058,
+        0.3039838969707489
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 95,
+    "scores_images_by_captions": [
+      [
+        0.2685064673423767,
+        0.2559730112552643
+      ],
+      [
+        0.27202796936035156,
+        0.2882522642612457
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 96,
+    "scores_images_by_captions": [
+      [
+        0.21309103071689606,
+        0.21226972341537476
+      ],
+      [
+        0.2515905201435089,
+        0.25417560338974
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 97,
+    "scores_images_by_captions": [
+      [
+        0.2225276082754135,
+        0.237625390291214
+      ],
+      [
+        0.23367419838905334,
+        0.23321910202503204
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 98,
+    "scores_images_by_captions": [
+      [
+        0.2283129245042801,
+        0.19777612388134003
+      ],
+      [
+        0.21844232082366943,
+        0.2006889134645462
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": true,
+    "group_correct": false
+  },
+  {
+    "id": 99,
+    "scores_images_by_captions": [
+      [
+        0.2785244584083557,
+        0.2689622640609741
+      ],
+      [
+        0.23363524675369263,
+        0.22477522492408752
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 100,
+    "scores_images_by_captions": [
+      [
+        0.25441375374794006,
+        0.25242677330970764
+      ],
+      [
+        0.2201223373413086,
+        0.2101517915725708
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 101,
+    "scores_images_by_captions": [
+      [
+        0.2291521579027176,
+        0.2363264411687851
+      ],
+      [
+        0.2447635531425476,
+        0.24216485023498535
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 102,
+    "scores_images_by_captions": [
+      [
+        0.3086574375629425,
+        0.3069746494293213
+      ],
+      [
+        0.24201899766921997,
+        0.2541171908378601
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 103,
+    "scores_images_by_captions": [
+      [
+        0.2855075001716614,
+        0.2824479043483734
+      ],
+      [
+        0.2710307836532593,
+        0.26841849088668823
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 104,
+    "scores_images_by_captions": [
+      [
+        0.28576895594596863,
+        0.2867740988731384
+      ],
+      [
+        0.2824937701225281,
+        0.28464746475219727
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 105,
+    "scores_images_by_captions": [
+      [
+        0.26573869585990906,
+        0.25936779379844666
+      ],
+      [
+        0.30747440457344055,
+        0.30532240867614746
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 106,
+    "scores_images_by_captions": [
+      [
+        0.2509435713291168,
+        0.2563770115375519
+      ],
+      [
+        0.19714653491973877,
+        0.1938561499118805
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 107,
+    "scores_images_by_captions": [
+      [
+        0.26210981607437134,
+        0.2587834298610687
+      ],
+      [
+        0.284108430147171,
+        0.28036993741989136
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 108,
+    "scores_images_by_captions": [
+      [
+        0.28398337960243225,
+        0.2957915663719177
+      ],
+      [
+        0.22838366031646729,
+        0.23008756339550018
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 109,
+    "scores_images_by_captions": [
+      [
+        0.22558097541332245,
+        0.22816722095012665
+      ],
+      [
+        0.1804743856191635,
+        0.18129388988018036
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 110,
+    "scores_images_by_captions": [
+      [
+        0.28045007586479187,
+        0.2778407037258148
+      ],
+      [
+        0.2697412669658661,
+        0.26480934023857117
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 111,
+    "scores_images_by_captions": [
+      [
+        0.24149088561534882,
+        0.24347463250160217
+      ],
+      [
+        0.23028746247291565,
+        0.2327515184879303
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 112,
+    "scores_images_by_captions": [
+      [
+        0.2671557068824768,
+        0.2665751278400421
+      ],
+      [
+        0.2565135359764099,
+        0.25727617740631104
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 113,
+    "scores_images_by_captions": [
+      [
+        0.289615660905838,
+        0.28390395641326904
+      ],
+      [
+        0.2718484699726105,
+        0.2947787344455719
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 114,
+    "scores_images_by_captions": [
+      [
+        0.2978901267051697,
+        0.2994358539581299
+      ],
+      [
+        0.3077215552330017,
+        0.3061326742172241
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 115,
+    "scores_images_by_captions": [
+      [
+        0.25054171681404114,
+        0.24963133037090302
+      ],
+      [
+        0.23547156155109406,
+        0.23766659200191498
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 116,
+    "scores_images_by_captions": [
+      [
+        0.26914921402931213,
+        0.26929599046707153
+      ],
+      [
+        0.24560748040676117,
+        0.24468225240707397
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 117,
+    "scores_images_by_captions": [
+      [
+        0.2735666036605835,
+        0.2736435830593109
+      ],
+      [
+        0.25915250182151794,
+        0.2583359181880951
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 118,
+    "scores_images_by_captions": [
+      [
+        0.24168646335601807,
+        0.25249794125556946
+      ],
+      [
+        0.3011060059070587,
+        0.30494725704193115
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 119,
+    "scores_images_by_captions": [
+      [
+        0.26168566942214966,
+        0.2615847587585449
+      ],
+      [
+        0.2570352256298065,
+        0.254699170589447
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 120,
+    "scores_images_by_captions": [
+      [
+        0.24459974467754364,
+        0.2446906864643097
+      ],
+      [
+        0.23904328048229218,
+        0.23839852213859558
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 121,
+    "scores_images_by_captions": [
+      [
+        0.2077396810054779,
+        0.2126176357269287
+      ],
+      [
+        0.25600799918174744,
+        0.2638620138168335
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 122,
+    "scores_images_by_captions": [
+      [
+        0.2727678716182709,
+        0.2504102289676666
+      ],
+      [
+        0.22330309450626373,
+        0.24217957258224487
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 123,
+    "scores_images_by_captions": [
+      [
+        0.24605382978916168,
+        0.24627405405044556
+      ],
+      [
+        0.265760213136673,
+        0.26928213238716125
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 124,
+    "scores_images_by_captions": [
+      [
+        0.21281182765960693,
+        0.2103441059589386
+      ],
+      [
+        0.20499636232852936,
+        0.23115025460720062
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 125,
+    "scores_images_by_captions": [
+      [
+        0.2505946457386017,
+        0.24920602142810822
+      ],
+      [
+        0.3001387119293213,
+        0.29862260818481445
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 126,
+    "scores_images_by_captions": [
+      [
+        0.22838440537452698,
+        0.2308376431465149
+      ],
+      [
+        0.24280807375907898,
+        0.24343109130859375
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 127,
+    "scores_images_by_captions": [
+      [
+        0.2487129122018814,
+        0.2628195583820343
+      ],
+      [
+        0.26568013429641724,
+        0.2671898603439331
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 128,
+    "scores_images_by_captions": [
+      [
+        0.28812506794929504,
+        0.28295427560806274
+      ],
+      [
+        0.2568439841270447,
+        0.2605588138103485
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 129,
+    "scores_images_by_captions": [
+      [
+        0.1791822910308838,
+        0.18890690803527832
+      ],
+      [
+        0.25728487968444824,
+        0.266423761844635
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 130,
+    "scores_images_by_captions": [
+      [
+        0.2515179514884949,
+        0.25118890404701233
+      ],
+      [
+        0.2224956750869751,
+        0.22330103814601898
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 131,
+    "scores_images_by_captions": [
+      [
+        0.2517000436782837,
+        0.2566372752189636
+      ],
+      [
+        0.25568684935569763,
+        0.2671091556549072
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 132,
+    "scores_images_by_captions": [
+      [
+        0.24666625261306763,
+        0.2541065216064453
+      ],
+      [
+        0.2413739413022995,
+        0.2458377480506897
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 133,
+    "scores_images_by_captions": [
+      [
+        0.31470027565956116,
+        0.26227736473083496
+      ],
+      [
+        0.24409374594688416,
+        0.32879915833473206
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 134,
+    "scores_images_by_captions": [
+      [
+        0.25666213035583496,
+        0.24507251381874084
+      ],
+      [
+        0.22262468934059143,
+        0.2136610597372055
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 135,
+    "scores_images_by_captions": [
+      [
+        0.2836204469203949,
+        0.28213316202163696
+      ],
+      [
+        0.28829073905944824,
+        0.28165844082832336
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 136,
+    "scores_images_by_captions": [
+      [
+        0.2629533112049103,
+        0.2576083838939667
+      ],
+      [
+        0.2216164469718933,
+        0.2337004840373993
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 137,
+    "scores_images_by_captions": [
+      [
+        0.298259973526001,
+        0.2969338595867157
+      ],
+      [
+        0.2796933650970459,
+        0.280274897813797
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 138,
+    "scores_images_by_captions": [
+      [
+        0.18640749156475067,
+        0.19140566885471344
+      ],
+      [
+        0.20945073664188385,
+        0.21748007833957672
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 139,
+    "scores_images_by_captions": [
+      [
+        0.27855363488197327,
+        0.2828470468521118
+      ],
+      [
+        0.2728680968284607,
+        0.2747003734111786
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 140,
+    "scores_images_by_captions": [
+      [
+        0.22536055743694305,
+        0.21528901159763336
+      ],
+      [
+        0.18237604200839996,
+        0.18513967096805573
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 141,
+    "scores_images_by_captions": [
+      [
+        0.2638548016548157,
+        0.265682190656662
+      ],
+      [
+        0.21996872127056122,
+        0.23437075316905975
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 142,
+    "scores_images_by_captions": [
+      [
+        0.23266831040382385,
+        0.2287757843732834
+      ],
+      [
+        0.18102248013019562,
+        0.18984992802143097
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 143,
+    "scores_images_by_captions": [
+      [
+        0.24438293278217316,
+        0.2362595647573471
+      ],
+      [
+        0.17630283534526825,
+        0.18021535873413086
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 144,
+    "scores_images_by_captions": [
+      [
+        0.21291296184062958,
+        0.22620373964309692
+      ],
+      [
+        0.21497949957847595,
+        0.22417095303535461
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 145,
+    "scores_images_by_captions": [
+      [
+        0.28172531723976135,
+        0.2883757948875427
+      ],
+      [
+        0.30076396465301514,
+        0.30654194951057434
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 146,
+    "scores_images_by_captions": [
+      [
+        0.25232720375061035,
+        0.24612590670585632
+      ],
+      [
+        0.23921571671962738,
+        0.23539692163467407
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 147,
+    "scores_images_by_captions": [
+      [
+        0.27448055148124695,
+        0.2706582248210907
+      ],
+      [
+        0.2439970076084137,
+        0.2526327967643738
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 148,
+    "scores_images_by_captions": [
+      [
+        0.20360152423381805,
+        0.19694358110427856
+      ],
+      [
+        0.2688107192516327,
+        0.25240299105644226
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 149,
+    "scores_images_by_captions": [
+      [
+        0.2513824999332428,
+        0.24417069554328918
+      ],
+      [
+        0.2531922459602356,
+        0.2570846378803253
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 150,
+    "scores_images_by_captions": [
+      [
+        0.21059009432792664,
+        0.20438575744628906
+      ],
+      [
+        0.19089694321155548,
+        0.22308962047100067
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 151,
+    "scores_images_by_captions": [
+      [
+        0.2522973418235779,
+        0.2502494156360626
+      ],
+      [
+        0.24621160328388214,
+        0.26616787910461426
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 152,
+    "scores_images_by_captions": [
+      [
+        0.3227391839027405,
+        0.3198903799057007
+      ],
+      [
+        0.27704718708992004,
+        0.2697151303291321
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 153,
+    "scores_images_by_captions": [
+      [
+        0.3199302554130554,
+        0.3197759687900543
+      ],
+      [
+        0.25243082642555237,
+        0.2657668888568878
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 154,
+    "scores_images_by_captions": [
+      [
+        0.32501456141471863,
+        0.32786211371421814
+      ],
+      [
+        0.29932114481925964,
+        0.3054248094558716
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 155,
+    "scores_images_by_captions": [
+      [
+        0.3260048031806946,
+        0.3323717713356018
+      ],
+      [
+        0.327425092458725,
+        0.3292635381221771
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 156,
+    "scores_images_by_captions": [
+      [
+        0.3109060823917389,
+        0.30353742837905884
+      ],
+      [
+        0.2739623188972473,
+        0.2682616412639618
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 157,
+    "scores_images_by_captions": [
+      [
+        0.24951155483722687,
+        0.24677972495555878
+      ],
+      [
+        0.23762370645999908,
+        0.2377738654613495
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 158,
+    "scores_images_by_captions": [
+      [
+        0.2945772111415863,
+        0.29203543066978455
+      ],
+      [
+        0.27789899706840515,
+        0.2796017527580261
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 159,
+    "scores_images_by_captions": [
+      [
+        0.23906159400939941,
+        0.2391693890094757
+      ],
+      [
+        0.21938779950141907,
+        0.21725742518901825
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 160,
+    "scores_images_by_captions": [
+      [
+        0.21847635507583618,
+        0.21802020072937012
+      ],
+      [
+        0.22376123070716858,
+        0.22661468386650085
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 161,
+    "scores_images_by_captions": [
+      [
+        0.28878816962242126,
+        0.2835153341293335
+      ],
+      [
+        0.2808498740196228,
+        0.28360769152641296
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 162,
+    "scores_images_by_captions": [
+      [
+        0.2584722340106964,
+        0.24334101378917694
+      ],
+      [
+        0.25815320014953613,
+        0.27433183789253235
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 163,
+    "scores_images_by_captions": [
+      [
+        0.24237078428268433,
+        0.22066885232925415
+      ],
+      [
+        0.2708749771118164,
+        0.29066595435142517
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 164,
+    "scores_images_by_captions": [
+      [
+        0.22149768471717834,
+        0.21850766241550446
+      ],
+      [
+        0.26494550704956055,
+        0.2749377489089966
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 165,
+    "scores_images_by_captions": [
+      [
+        0.25400134921073914,
+        0.2547004818916321
+      ],
+      [
+        0.25347447395324707,
+        0.25478312373161316
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": true,
+    "group_correct": false
+  },
+  {
+    "id": 166,
+    "scores_images_by_captions": [
+      [
+        0.2781916856765747,
+        0.27305617928504944
+      ],
+      [
+        0.2838810384273529,
+        0.28138813376426697
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 167,
+    "scores_images_by_captions": [
+      [
+        0.3166219890117645,
+        0.2931697964668274
+      ],
+      [
+        0.27335450053215027,
+        0.27095937728881836
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 168,
+    "scores_images_by_captions": [
+      [
+        0.25615525245666504,
+        0.2557673752307892
+      ],
+      [
+        0.25723081827163696,
+        0.25375744700431824
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 169,
+    "scores_images_by_captions": [
+      [
+        0.3090914487838745,
+        0.3085828423500061
+      ],
+      [
+        0.2684132158756256,
+        0.2592626214027405
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 170,
+    "scores_images_by_captions": [
+      [
+        0.2449326366186142,
+        0.23868484795093536
+      ],
+      [
+        0.21523775160312653,
+        0.2278124988079071
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 171,
+    "scores_images_by_captions": [
+      [
+        0.19654704630374908,
+        0.19707678258419037
+      ],
+      [
+        0.21190832555294037,
+        0.2098587453365326
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 172,
+    "scores_images_by_captions": [
+      [
+        0.26907211542129517,
+        0.2664344310760498
+      ],
+      [
+        0.2714780569076538,
+        0.284751832485199
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 173,
+    "scores_images_by_captions": [
+      [
+        0.2796136438846588,
+        0.28852665424346924
+      ],
+      [
+        0.3153172731399536,
+        0.3299502432346344
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 174,
+    "scores_images_by_captions": [
+      [
+        0.26807236671447754,
+        0.261661171913147
+      ],
+      [
+        0.30318424105644226,
+        0.308761864900589
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 175,
+    "scores_images_by_captions": [
+      [
+        0.22844547033309937,
+        0.24003884196281433
+      ],
+      [
+        0.271754652261734,
+        0.2697957456111908
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 176,
+    "scores_images_by_captions": [
+      [
+        0.30394798517227173,
+        0.30612483620643616
+      ],
+      [
+        0.24789750576019287,
+        0.24450185894966125
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 177,
+    "scores_images_by_captions": [
+      [
+        0.27768954634666443,
+        0.27895587682724
+      ],
+      [
+        0.2707948684692383,
+        0.24568580090999603
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 178,
+    "scores_images_by_captions": [
+      [
+        0.24044685065746307,
+        0.24044016003608704
+      ],
+      [
+        0.2337191253900528,
+        0.2354525774717331
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 179,
+    "scores_images_by_captions": [
+      [
+        0.2211313247680664,
+        0.22309865057468414
+      ],
+      [
+        0.23900024592876434,
+        0.23953121900558472
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 180,
+    "scores_images_by_captions": [
+      [
+        0.2574653625488281,
+        0.25138887763023376
+      ],
+      [
+        0.2710777521133423,
+        0.2715911865234375
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 181,
+    "scores_images_by_captions": [
+      [
+        0.2631368339061737,
+        0.2659616470336914
+      ],
+      [
+        0.2372218817472458,
+        0.24032312631607056
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 182,
+    "scores_images_by_captions": [
+      [
+        0.22633399069309235,
+        0.23025240004062653
+      ],
+      [
+        0.2490258514881134,
+        0.25116559863090515
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 183,
+    "scores_images_by_captions": [
+      [
+        0.2938428223133087,
+        0.29493656754493713
+      ],
+      [
+        0.31464284658432007,
+        0.3163490295410156
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 184,
+    "scores_images_by_captions": [
+      [
+        0.2798420488834381,
+        0.2832385301589966
+      ],
+      [
+        0.3146498203277588,
+        0.3170301020145416
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 185,
+    "scores_images_by_captions": [
+      [
+        0.3020143508911133,
+        0.29910808801651
+      ],
+      [
+        0.2584672272205353,
+        0.2551129162311554
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 186,
+    "scores_images_by_captions": [
+      [
+        0.28725677728652954,
+        0.2876109182834625
+      ],
+      [
+        0.2583741545677185,
+        0.26071661710739136
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 187,
+    "scores_images_by_captions": [
+      [
+        0.2171289324760437,
+        0.21664638817310333
+      ],
+      [
+        0.2263423353433609,
+        0.22612658143043518
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 188,
+    "scores_images_by_captions": [
+      [
+        0.27239203453063965,
+        0.2719608545303345
+      ],
+      [
+        0.2846817672252655,
+        0.2806183993816376
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 189,
+    "scores_images_by_captions": [
+      [
+        0.2580811083316803,
+        0.24880699813365936
+      ],
+      [
+        0.2434101700782776,
+        0.23449084162712097
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 190,
+    "scores_images_by_captions": [
+      [
+        0.2549746334552765,
+        0.25767791271209717
+      ],
+      [
+        0.28680044412612915,
+        0.28777992725372314
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 191,
+    "scores_images_by_captions": [
+      [
+        0.23856058716773987,
+        0.22924262285232544
+      ],
+      [
+        0.2668818235397339,
+        0.2696891129016876
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 192,
+    "scores_images_by_captions": [
+      [
+        0.2575148344039917,
+        0.25807690620422363
+      ],
+      [
+        0.27150246500968933,
+        0.2702731788158417
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 193,
+    "scores_images_by_captions": [
+      [
+        0.2900329828262329,
+        0.29102349281311035
+      ],
+      [
+        0.22183074057102203,
+        0.226748988032341
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 194,
+    "scores_images_by_captions": [
+      [
+        0.30598968267440796,
+        0.29541438817977905
+      ],
+      [
+        0.3137226402759552,
+        0.3112371265888214
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 195,
+    "scores_images_by_captions": [
+      [
+        0.2306176871061325,
+        0.2174050360918045
+      ],
+      [
+        0.2665242552757263,
+        0.27033352851867676
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 196,
+    "scores_images_by_captions": [
+      [
+        0.2794373631477356,
+        0.2935415804386139
+      ],
+      [
+        0.2882772386074066,
+        0.29016193747520447
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 197,
+    "scores_images_by_captions": [
+      [
+        0.23557400703430176,
+        0.23052187263965607
+      ],
+      [
+        0.2367045283317566,
+        0.22874701023101807
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 198,
+    "scores_images_by_captions": [
+      [
+        0.24558795988559723,
+        0.24447134137153625
+      ],
+      [
+        0.22634769976139069,
+        0.22919781506061554
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 199,
+    "scores_images_by_captions": [
+      [
+        0.2772090435028076,
+        0.26664984226226807
+      ],
+      [
+        0.32277998328208923,
+        0.3114252984523773
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 200,
+    "scores_images_by_captions": [
+      [
+        0.2127189338207245,
+        0.2134786695241928
+      ],
+      [
+        0.22716400027275085,
+        0.22358056902885437
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 201,
+    "scores_images_by_captions": [
+      [
+        0.32390129566192627,
+        0.3153730034828186
+      ],
+      [
+        0.32771065831184387,
+        0.3236440420150757
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 202,
+    "scores_images_by_captions": [
+      [
+        0.262785404920578,
+        0.2403712421655655
+      ],
+      [
+        0.28086283802986145,
+        0.30344682931900024
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 203,
+    "scores_images_by_captions": [
+      [
+        0.3126462399959564,
+        0.31602972745895386
+      ],
+      [
+        0.2878100574016571,
+        0.2923184037208557
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 204,
+    "scores_images_by_captions": [
+      [
+        0.27986401319503784,
+        0.27033084630966187
+      ],
+      [
+        0.2838204801082611,
+        0.26606401801109314
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 205,
+    "scores_images_by_captions": [
+      [
+        0.28728535771369934,
+        0.2791377007961273
+      ],
+      [
+        0.27326053380966187,
+        0.2877325713634491
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 206,
+    "scores_images_by_captions": [
+      [
+        0.27919042110443115,
+        0.2765631675720215
+      ],
+      [
+        0.27066487073898315,
+        0.2665384113788605
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 207,
+    "scores_images_by_captions": [
+      [
+        0.23574936389923096,
+        0.2540505528450012
+      ],
+      [
+        0.2707154452800751,
+        0.26568078994750977
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 208,
+    "scores_images_by_captions": [
+      [
+        0.23881785571575165,
+        0.21333222091197968
+      ],
+      [
+        0.23952573537826538,
+        0.2191045582294464
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 209,
+    "scores_images_by_captions": [
+      [
+        0.26942896842956543,
+        0.2784276008605957
+      ],
+      [
+        0.2918190658092499,
+        0.2841835618019104
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 210,
+    "scores_images_by_captions": [
+      [
+        0.2598155438899994,
+        0.24361546337604523
+      ],
+      [
+        0.2692670226097107,
+        0.2617916464805603
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 211,
+    "scores_images_by_captions": [
+      [
+        0.26095259189605713,
+        0.259185254573822
+      ],
+      [
+        0.281757652759552,
+        0.2895934581756592
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 212,
+    "scores_images_by_captions": [
+      [
+        0.22236938774585724,
+        0.2124563753604889
+      ],
+      [
+        0.21402956545352936,
+        0.20384544134140015
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 213,
+    "scores_images_by_captions": [
+      [
+        0.22647592425346375,
+        0.23154109716415405
+      ],
+      [
+        0.24068613350391388,
+        0.2540026307106018
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 214,
+    "scores_images_by_captions": [
+      [
+        0.2513684928417206,
+        0.24195441603660583
+      ],
+      [
+        0.25887444615364075,
+        0.24363107979297638
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 215,
+    "scores_images_by_captions": [
+      [
+        0.28430405259132385,
+        0.29489198327064514
+      ],
+      [
+        0.2740575671195984,
+        0.2792702615261078
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 216,
+    "scores_images_by_captions": [
+      [
+        0.257114976644516,
+        0.26689794659614563
+      ],
+      [
+        0.25028547644615173,
+        0.25878769159317017
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 217,
+    "scores_images_by_captions": [
+      [
+        0.25128740072250366,
+        0.2569836676120758
+      ],
+      [
+        0.23259878158569336,
+        0.2421312779188156
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 218,
+    "scores_images_by_captions": [
+      [
+        0.20055988430976868,
+        0.20363347232341766
+      ],
+      [
+        0.22931449115276337,
+        0.23122656345367432
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 219,
+    "scores_images_by_captions": [
+      [
+        0.22974590957164764,
+        0.2280396670103073
+      ],
+      [
+        0.20495177805423737,
+        0.2082415372133255
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 220,
+    "scores_images_by_captions": [
+      [
+        0.2493845820426941,
+        0.24029256403446198
+      ],
+      [
+        0.2650392949581146,
+        0.2692705988883972
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 221,
+    "scores_images_by_captions": [
+      [
+        0.23965711891651154,
+        0.24198400974273682
+      ],
+      [
+        0.2109474241733551,
+        0.21193605661392212
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 222,
+    "scores_images_by_captions": [
+      [
+        0.17987827956676483,
+        0.16610075533390045
+      ],
+      [
+        0.21101686358451843,
+        0.2423877865076065
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 223,
+    "scores_images_by_captions": [
+      [
+        0.2244568020105362,
+        0.22796227037906647
+      ],
+      [
+        0.24791096150875092,
+        0.245128333568573
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 224,
+    "scores_images_by_captions": [
+      [
+        0.29709306359291077,
+        0.24617427587509155
+      ],
+      [
+        0.2382057160139084,
+        0.2913838326931
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 225,
+    "scores_images_by_captions": [
+      [
+        0.22927451133728027,
+        0.22513309121131897
+      ],
+      [
+        0.22631365060806274,
+        0.219975546002388
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 226,
+    "scores_images_by_captions": [
+      [
+        0.21119911968708038,
+        0.21828442811965942
+      ],
+      [
+        0.24502971768379211,
+        0.247354656457901
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 227,
+    "scores_images_by_captions": [
+      [
+        0.25804227590560913,
+        0.23565228283405304
+      ],
+      [
+        0.20573709905147552,
+        0.18589340150356293
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 228,
+    "scores_images_by_captions": [
+      [
+        0.26254504919052124,
+        0.26892244815826416
+      ],
+      [
+        0.21344676613807678,
+        0.227334126830101
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 229,
+    "scores_images_by_captions": [
+      [
+        0.27203452587127686,
+        0.2679367661476135
+      ],
+      [
+        0.19983097910881042,
+        0.19149574637413025
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 230,
+    "scores_images_by_captions": [
+      [
+        0.20320525765419006,
+        0.21689195930957794
+      ],
+      [
+        0.21588236093521118,
+        0.22412045300006866
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 231,
+    "scores_images_by_captions": [
+      [
+        0.2221653312444687,
+        0.22125187516212463
+      ],
+      [
+        0.225977823138237,
+        0.22838161885738373
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 232,
+    "scores_images_by_captions": [
+      [
+        0.2009299248456955,
+        0.19973944127559662
+      ],
+      [
+        0.20600150525569916,
+        0.20952275395393372
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 233,
+    "scores_images_by_captions": [
+      [
+        0.22900238633155823,
+        0.24057097733020782
+      ],
+      [
+        0.22746986150741577,
+        0.24466142058372498
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": true,
+    "group_correct": false
+  },
+  {
+    "id": 234,
+    "scores_images_by_captions": [
+      [
+        0.2334904968738556,
+        0.22609183192253113
+      ],
+      [
+        0.23555803298950195,
+        0.2602279782295227
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 235,
+    "scores_images_by_captions": [
+      [
+        0.281165212392807,
+        0.2728283405303955
+      ],
+      [
+        0.19135890901088715,
+        0.20147347450256348
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 236,
+    "scores_images_by_captions": [
+      [
+        0.2147015929222107,
+        0.18302811682224274
+      ],
+      [
+        0.23544371128082275,
+        0.2228749692440033
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 237,
+    "scores_images_by_captions": [
+      [
+        0.25987932085990906,
+        0.24277269840240479
+      ],
+      [
+        0.17472726106643677,
+        0.20875541865825653
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 238,
+    "scores_images_by_captions": [
+      [
+        0.28233784437179565,
+        0.2745521068572998
+      ],
+      [
+        0.22480522096157074,
+        0.2413102239370346
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 239,
+    "scores_images_by_captions": [
+      [
+        0.2294611930847168,
+        0.2228897511959076
+      ],
+      [
+        0.26253947615623474,
+        0.25722724199295044
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 240,
+    "scores_images_by_captions": [
+      [
+        0.1849546581506729,
+        0.18336467444896698
+      ],
+      [
+        0.19610579311847687,
+        0.1958017200231552
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 241,
+    "scores_images_by_captions": [
+      [
+        0.2868320643901825,
+        0.2759987413883209
+      ],
+      [
+        0.24977999925613403,
+        0.239996075630188
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 242,
+    "scores_images_by_captions": [
+      [
+        0.21640713512897491,
+        0.21500782668590546
+      ],
+      [
+        0.2248452752828598,
+        0.2218557596206665
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 243,
+    "scores_images_by_captions": [
+      [
+        0.23430928587913513,
+        0.23616886138916016
+      ],
+      [
+        0.23623202741146088,
+        0.23558108508586884
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 244,
+    "scores_images_by_captions": [
+      [
+        0.33142387866973877,
+        0.3295280933380127
+      ],
+      [
+        0.29729634523391724,
+        0.2964423894882202
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 245,
+    "scores_images_by_captions": [
+      [
+        0.2209753394126892,
+        0.1793956160545349
+      ],
+      [
+        0.2734168767929077,
+        0.24418127536773682
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 246,
+    "scores_images_by_captions": [
+      [
+        0.23388613760471344,
+        0.22572575509548187
+      ],
+      [
+        0.20916691422462463,
+        0.23193474113941193
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 247,
+    "scores_images_by_captions": [
+      [
+        0.2736484408378601,
+        0.2523631155490875
+      ],
+      [
+        0.2972215712070465,
+        0.29766908288002014
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 248,
+    "scores_images_by_captions": [
+      [
+        0.2013670802116394,
+        0.19717474281787872
+      ],
+      [
+        0.22448818385601044,
+        0.21978668868541718
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 249,
+    "scores_images_by_captions": [
+      [
+        0.3036476969718933,
+        0.2949897348880768
+      ],
+      [
+        0.295091450214386,
+        0.2962946891784668
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 250,
+    "scores_images_by_captions": [
+      [
+        0.2145363837480545,
+        0.20889173448085785
+      ],
+      [
+        0.19917112588882446,
+        0.2287679761648178
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 251,
+    "scores_images_by_captions": [
+      [
+        0.3202446699142456,
+        0.32302579283714294
+      ],
+      [
+        0.30386099219322205,
+        0.316117525100708
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 252,
+    "scores_images_by_captions": [
+      [
+        0.3184138238430023,
+        0.30668017268180847
+      ],
+      [
+        0.30880090594291687,
+        0.3210875391960144
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 253,
+    "scores_images_by_captions": [
+      [
+        0.27433905005455017,
+        0.26363176107406616
+      ],
+      [
+        0.29627758264541626,
+        0.2848339080810547
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 254,
+    "scores_images_by_captions": [
+      [
+        0.282534658908844,
+        0.28921982645988464
+      ],
+      [
+        0.27610182762145996,
+        0.2677616477012634
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 255,
+    "scores_images_by_captions": [
+      [
+        0.2949325740337372,
+        0.29118427634239197
+      ],
+      [
+        0.2818763256072998,
+        0.28017497062683105
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 256,
+    "scores_images_by_captions": [
+      [
+        0.2220284789800644,
+        0.22518250346183777
+      ],
+      [
+        0.24183399975299835,
+        0.2470240592956543
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 257,
+    "scores_images_by_captions": [
+      [
+        0.2709212005138397,
+        0.2590895891189575
+      ],
+      [
+        0.2772669792175293,
+        0.27267467975616455
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 258,
+    "scores_images_by_captions": [
+      [
+        0.24836596846580505,
+        0.2544437050819397
+      ],
+      [
+        0.2673678398132324,
+        0.26293691992759705
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 259,
+    "scores_images_by_captions": [
+      [
+        0.29421257972717285,
+        0.29652461409568787
+      ],
+      [
+        0.27740973234176636,
+        0.2811444103717804
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 260,
+    "scores_images_by_captions": [
+      [
+        0.23206602036952972,
+        0.23337380588054657
+      ],
+      [
+        0.25514572858810425,
+        0.2528773546218872
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 261,
+    "scores_images_by_captions": [
+      [
+        0.23550468683242798,
+        0.22724930942058563
+      ],
+      [
+        0.2191668003797531,
+        0.22108213603496552
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 262,
+    "scores_images_by_captions": [
+      [
+        0.2584327161312103,
+        0.2462032288312912
+      ],
+      [
+        0.22799624502658844,
+        0.2321605235338211
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 263,
+    "scores_images_by_captions": [
+      [
+        0.23799923062324524,
+        0.19728900492191315
+      ],
+      [
+        0.1790464073419571,
+        0.14837224781513214
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 264,
+    "scores_images_by_captions": [
+      [
+        0.25810620188713074,
+        0.24960893392562866
+      ],
+      [
+        0.26571959257125854,
+        0.2598121464252472
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 265,
+    "scores_images_by_captions": [
+      [
+        0.30298495292663574,
+        0.26105332374572754
+      ],
+      [
+        0.24788670241832733,
+        0.22814954817295074
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 266,
+    "scores_images_by_captions": [
+      [
+        0.2230783998966217,
+        0.21428169310092926
+      ],
+      [
+        0.276479035615921,
+        0.2695775330066681
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 267,
+    "scores_images_by_captions": [
+      [
+        0.17050494253635406,
+        0.16650442779064178
+      ],
+      [
+        0.21101152896881104,
+        0.20068490505218506
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 268,
+    "scores_images_by_captions": [
+      [
+        0.258348673582077,
+        0.2592266798019409
+      ],
+      [
+        0.2933993935585022,
+        0.2916719913482666
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 269,
+    "scores_images_by_captions": [
+      [
+        0.2367536872625351,
+        0.21846087276935577
+      ],
+      [
+        0.21735893189907074,
+        0.22720271348953247
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 270,
+    "scores_images_by_captions": [
+      [
+        0.29444584250450134,
+        0.2872236669063568
+      ],
+      [
+        0.3020949065685272,
+        0.2971286475658417
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 271,
+    "scores_images_by_captions": [
+      [
+        0.21999935805797577,
+        0.2504575848579407
+      ],
+      [
+        0.21347057819366455,
+        0.24897056818008423
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 272,
+    "scores_images_by_captions": [
+      [
+        0.22136346995830536,
+        0.2363131046295166
+      ],
+      [
+        0.26713863015174866,
+        0.2791852056980133
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 273,
+    "scores_images_by_captions": [
+      [
+        0.2864420711994171,
+        0.2810443341732025
+      ],
+      [
+        0.27939149737358093,
+        0.2870928943157196
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 274,
+    "scores_images_by_captions": [
+      [
+        0.21052506566047668,
+        0.2153637558221817
+      ],
+      [
+        0.3007705509662628,
+        0.3011251389980316
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 275,
+    "scores_images_by_captions": [
+      [
+        0.2639350891113281,
+        0.2589755952358246
+      ],
+      [
+        0.24896439909934998,
+        0.22753635048866272
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 276,
+    "scores_images_by_captions": [
+      [
+        0.27108749747276306,
+        0.26808372139930725
+      ],
+      [
+        0.2736503481864929,
+        0.27250850200653076
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 277,
+    "scores_images_by_captions": [
+      [
+        0.23238146305084229,
+        0.22512982785701752
+      ],
+      [
+        0.232575461268425,
+        0.22718702256679535
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 278,
+    "scores_images_by_captions": [
+      [
+        0.2908906638622284,
+        0.2861824333667755
+      ],
+      [
+        0.27073389291763306,
+        0.2647971212863922
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 279,
+    "scores_images_by_captions": [
+      [
+        0.2586151361465454,
+        0.2549332082271576
+      ],
+      [
+        0.20962996780872345,
+        0.21822361648082733
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 280,
+    "scores_images_by_captions": [
+      [
+        0.26358166337013245,
+        0.25195884704589844
+      ],
+      [
+        0.2622162997722626,
+        0.2554490268230438
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": true,
+    "group_correct": false
+  },
+  {
+    "id": 281,
+    "scores_images_by_captions": [
+      [
+        0.2623729109764099,
+        0.26783671975135803
+      ],
+      [
+        0.2401651293039322,
+        0.24583473801612854
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 282,
+    "scores_images_by_captions": [
+      [
+        0.256235808134079,
+        0.2521212697029114
+      ],
+      [
+        0.28607580065727234,
+        0.28567183017730713
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 283,
+    "scores_images_by_captions": [
+      [
+        0.1921689808368683,
+        0.17845189571380615
+      ],
+      [
+        0.1601327508687973,
+        0.16135390102863312
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 284,
+    "scores_images_by_captions": [
+      [
+        0.20778922736644745,
+        0.19639413058757782
+      ],
+      [
+        0.2581002712249756,
+        0.24918270111083984
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 285,
+    "scores_images_by_captions": [
+      [
+        0.2439662665128708,
+        0.2363172322511673
+      ],
+      [
+        0.21625925600528717,
+        0.21099798381328583
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 286,
+    "scores_images_by_captions": [
+      [
+        0.2103583663702011,
+        0.20899079740047455
+      ],
+      [
+        0.19366787374019623,
+        0.1923765391111374
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 287,
+    "scores_images_by_captions": [
+      [
+        0.24630098044872284,
+        0.23025751113891602
+      ],
+      [
+        0.24704188108444214,
+        0.23360368609428406
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 288,
+    "scores_images_by_captions": [
+      [
+        0.18828731775283813,
+        0.18938902020454407
+      ],
+      [
+        0.2341890186071396,
+        0.23629730939865112
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 289,
+    "scores_images_by_captions": [
+      [
+        0.19692952930927277,
+        0.18792623281478882
+      ],
+      [
+        0.23989690840244293,
+        0.23290736973285675
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 290,
+    "scores_images_by_captions": [
+      [
+        0.3492889106273651,
+        0.3446030914783478
+      ],
+      [
+        0.3438636064529419,
+        0.34618234634399414
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 291,
+    "scores_images_by_captions": [
+      [
+        0.32150161266326904,
+        0.3259551227092743
+      ],
+      [
+        0.33551955223083496,
+        0.3350912928581238
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 292,
+    "scores_images_by_captions": [
+      [
+        0.2500982880592346,
+        0.2602144479751587
+      ],
+      [
+        0.2926696538925171,
+        0.3019907474517822
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 293,
+    "scores_images_by_captions": [
+      [
+        0.2763398289680481,
+        0.2820771336555481
+      ],
+      [
+        0.2920236587524414,
+        0.29666051268577576
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 294,
+    "scores_images_by_captions": [
+      [
+        0.26275500655174255,
+        0.2564259469509125
+      ],
+      [
+        0.24936999380588531,
+        0.25246891379356384
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 295,
+    "scores_images_by_captions": [
+      [
+        0.2470039427280426,
+        0.2473984658718109
+      ],
+      [
+        0.22529040277004242,
+        0.2278306484222412
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 296,
+    "scores_images_by_captions": [
+      [
+        0.2392948865890503,
+        0.2382461428642273
+      ],
+      [
+        0.20484577119350433,
+        0.19834180176258087
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 297,
+    "scores_images_by_captions": [
+      [
+        0.24082258343696594,
+        0.23882417380809784
+      ],
+      [
+        0.2950848937034607,
+        0.2914349436759949
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 298,
+    "scores_images_by_captions": [
+      [
+        0.277633935213089,
+        0.2761186957359314
+      ],
+      [
+        0.27084678411483765,
+        0.2709015905857086
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 299,
+    "scores_images_by_captions": [
+      [
+        0.26226967573165894,
+        0.2701842486858368
+      ],
+      [
+        0.16899198293685913,
+        0.17018607258796692
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 300,
+    "scores_images_by_captions": [
+      [
+        0.2497272938489914,
+        0.25436004996299744
+      ],
+      [
+        0.26483991742134094,
+        0.26979267597198486
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 301,
+    "scores_images_by_captions": [
+      [
+        0.2609978914260864,
+        0.2514682114124298
+      ],
+      [
+        0.31966620683670044,
+        0.3263336420059204
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 302,
+    "scores_images_by_captions": [
+      [
+        0.31601566076278687,
+        0.3219677209854126
+      ],
+      [
+        0.3375755250453949,
+        0.3475777208805084
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 303,
+    "scores_images_by_captions": [
+      [
+        0.2700776755809784,
+        0.25609269738197327
+      ],
+      [
+        0.2284397929906845,
+        0.262891560792923
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 304,
+    "scores_images_by_captions": [
+      [
+        0.24747325479984283,
+        0.23552623391151428
+      ],
+      [
+        0.235463485121727,
+        0.2216806411743164
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 305,
+    "scores_images_by_captions": [
+      [
+        0.2506060302257538,
+        0.24088524281978607
+      ],
+      [
+        0.24657319486141205,
+        0.24874979257583618
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 306,
+    "scores_images_by_captions": [
+      [
+        0.26008233428001404,
+        0.2564954459667206
+      ],
+      [
+        0.2664969861507416,
+        0.2635411322116852
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 307,
+    "scores_images_by_captions": [
+      [
+        0.22843247652053833,
+        0.22509445250034332
+      ],
+      [
+        0.25584983825683594,
+        0.2578883469104767
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 308,
+    "scores_images_by_captions": [
+      [
+        0.22986654937267303,
+        0.228984996676445
+      ],
+      [
+        0.21813055872917175,
+        0.21688874065876007
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 309,
+    "scores_images_by_captions": [
+      [
+        0.2803276777267456,
+        0.2744772434234619
+      ],
+      [
+        0.269804447889328,
+        0.2729246914386749
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 310,
+    "scores_images_by_captions": [
+      [
+        0.29824545979499817,
+        0.290037602186203
+      ],
+      [
+        0.2732383608818054,
+        0.26694005727767944
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 311,
+    "scores_images_by_captions": [
+      [
+        0.25111156702041626,
+        0.22260981798171997
+      ],
+      [
+        0.23621231317520142,
+        0.23272453248500824
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": true,
+    "group_correct": false
+  },
+  {
+    "id": 312,
+    "scores_images_by_captions": [
+      [
+        0.2476719468832016,
+        0.26778444647789
+      ],
+      [
+        0.2262355536222458,
+        0.24259038269519806
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 313,
+    "scores_images_by_captions": [
+      [
+        0.2674868702888489,
+        0.26760122179985046
+      ],
+      [
+        0.26515230536460876,
+        0.2646385431289673
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 314,
+    "scores_images_by_captions": [
+      [
+        0.2506166398525238,
+        0.25196021795272827
+      ],
+      [
+        0.23501792550086975,
+        0.23624904453754425
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 315,
+    "scores_images_by_captions": [
+      [
+        0.2588863670825958,
+        0.24300597608089447
+      ],
+      [
+        0.2709079682826996,
+        0.25977781414985657
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 316,
+    "scores_images_by_captions": [
+      [
+        0.2627246379852295,
+        0.26757949590682983
+      ],
+      [
+        0.2636469602584839,
+        0.2695983350276947
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 317,
+    "scores_images_by_captions": [
+      [
+        0.2961135506629944,
+        0.3007502257823944
+      ],
+      [
+        0.30771559476852417,
+        0.3076278269290924
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 318,
+    "scores_images_by_captions": [
+      [
+        0.3071349263191223,
+        0.286939799785614
+      ],
+      [
+        0.24063727259635925,
+        0.284768283367157
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 319,
+    "scores_images_by_captions": [
+      [
+        0.23856674134731293,
+        0.23900024592876434
+      ],
+      [
+        0.24788358807563782,
+        0.2443287968635559
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 320,
+    "scores_images_by_captions": [
+      [
+        0.31991010904312134,
+        0.317929208278656
+      ],
+      [
+        0.34007418155670166,
+        0.32847854495048523
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 321,
+    "scores_images_by_captions": [
+      [
+        0.24770593643188477,
+        0.23816846311092377
+      ],
+      [
+        0.22826413810253143,
+        0.23415397107601166
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 322,
+    "scores_images_by_captions": [
+      [
+        0.26757386326789856,
+        0.2556787431240082
+      ],
+      [
+        0.22218528389930725,
+        0.24419420957565308
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 323,
+    "scores_images_by_captions": [
+      [
+        0.23325732350349426,
+        0.2636817693710327
+      ],
+      [
+        0.21373187005519867,
+        0.23352651298046112
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 324,
+    "scores_images_by_captions": [
+      [
+        0.2671993374824524,
+        0.26127341389656067
+      ],
+      [
+        0.2363089770078659,
+        0.2481207400560379
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 325,
+    "scores_images_by_captions": [
+      [
+        0.2833041548728943,
+        0.2815876305103302
+      ],
+      [
+        0.2683184742927551,
+        0.27675169706344604
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 326,
+    "scores_images_by_captions": [
+      [
+        0.24922236800193787,
+        0.2514345943927765
+      ],
+      [
+        0.24714991450309753,
+        0.2550405263900757
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": true,
+    "group_correct": false
+  },
+  {
+    "id": 327,
+    "scores_images_by_captions": [
+      [
+        0.2379041314125061,
+        0.202373206615448
+      ],
+      [
+        0.19007138907909393,
+        0.20082174241542816
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 328,
+    "scores_images_by_captions": [
+      [
+        0.20443230867385864,
+        0.20590074360370636
+      ],
+      [
+        0.2186446487903595,
+        0.2176184207201004
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 329,
+    "scores_images_by_captions": [
+      [
+        0.2817749083042145,
+        0.29656702280044556
+      ],
+      [
+        0.2867389917373657,
+        0.2989197373390198
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 330,
+    "scores_images_by_captions": [
+      [
+        0.2544082701206207,
+        0.25799527764320374
+      ],
+      [
+        0.25329598784446716,
+        0.25229206681251526
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 331,
+    "scores_images_by_captions": [
+      [
+        0.2351735681295395,
+        0.23937630653381348
+      ],
+      [
+        0.22617191076278687,
+        0.2361484318971634
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 332,
+    "scores_images_by_captions": [
+      [
+        0.2858806550502777,
+        0.2809196412563324
+      ],
+      [
+        0.2832396626472473,
+        0.3076297640800476
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 333,
+    "scores_images_by_captions": [
+      [
+        0.23517148196697235,
+        0.19778341054916382
+      ],
+      [
+        0.26482996344566345,
+        0.270232230424881
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 334,
+    "scores_images_by_captions": [
+      [
+        0.22916464507579803,
+        0.20056302845478058
+      ],
+      [
+        0.19931626319885254,
+        0.2127738744020462
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 335,
+    "scores_images_by_captions": [
+      [
+        0.27264562249183655,
+        0.2676225006580353
+      ],
+      [
+        0.28149503469467163,
+        0.27682989835739136
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 336,
+    "scores_images_by_captions": [
+      [
+        0.32027897238731384,
+        0.31741684675216675
+      ],
+      [
+        0.3399006724357605,
+        0.33769699931144714
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 337,
+    "scores_images_by_captions": [
+      [
+        0.32664626836776733,
+        0.3220917880535126
+      ],
+      [
+        0.3191505968570709,
+        0.33734333515167236
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 338,
+    "scores_images_by_captions": [
+      [
+        0.29738879203796387,
+        0.2917223870754242
+      ],
+      [
+        0.29053184390068054,
+        0.2847771942615509
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 339,
+    "scores_images_by_captions": [
+      [
+        0.2842388451099396,
+        0.27013611793518066
+      ],
+      [
+        0.2249383181333542,
+        0.2230982780456543
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 340,
+    "scores_images_by_captions": [
+      [
+        0.27572131156921387,
+        0.2912575900554657
+      ],
+      [
+        0.24416454136371613,
+        0.2636924088001251
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 341,
+    "scores_images_by_captions": [
+      [
+        0.25666698813438416,
+        0.2553776800632477
+      ],
+      [
+        0.26454776525497437,
+        0.2675406336784363
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 342,
+    "scores_images_by_captions": [
+      [
+        0.2535194158554077,
+        0.2519088387489319
+      ],
+      [
+        0.20117278397083282,
+        0.20145641267299652
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 343,
+    "scores_images_by_captions": [
+      [
+        0.22854015231132507,
+        0.21272431313991547
+      ],
+      [
+        0.19058093428611755,
+        0.21803075075149536
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 344,
+    "scores_images_by_captions": [
+      [
+        0.3233952820301056,
+        0.317636102437973
+      ],
+      [
+        0.33260270953178406,
+        0.32784974575042725
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 345,
+    "scores_images_by_captions": [
+      [
+        0.2733028829097748,
+        0.25670552253723145
+      ],
+      [
+        0.2842581868171692,
+        0.2630040943622589
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 346,
+    "scores_images_by_captions": [
+      [
+        0.21457041800022125,
+        0.20932145416736603
+      ],
+      [
+        0.2377047836780548,
+        0.2672954499721527
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 347,
+    "scores_images_by_captions": [
+      [
+        0.3014131188392639,
+        0.2985396385192871
+      ],
+      [
+        0.28756558895111084,
+        0.2935398817062378
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 348,
+    "scores_images_by_captions": [
+      [
+        0.32464802265167236,
+        0.32888126373291016
+      ],
+      [
+        0.29243263602256775,
+        0.29594358801841736
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 349,
+    "scores_images_by_captions": [
+      [
+        0.2924332618713379,
+        0.28778770565986633
+      ],
+      [
+        0.28667616844177246,
+        0.28711244463920593
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 350,
+    "scores_images_by_captions": [
+      [
+        0.2762147784233093,
+        0.2495000809431076
+      ],
+      [
+        0.30362412333488464,
+        0.2951422929763794
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 351,
+    "scores_images_by_captions": [
+      [
+        0.2433881163597107,
+        0.22752279043197632
+      ],
+      [
+        0.25861769914627075,
+        0.269179105758667
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 352,
+    "scores_images_by_captions": [
+      [
+        0.27938634157180786,
+        0.29435381293296814
+      ],
+      [
+        0.2687896192073822,
+        0.27131563425064087
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 353,
+    "scores_images_by_captions": [
+      [
+        0.2834499776363373,
+        0.2759527564048767
+      ],
+      [
+        0.3063376247882843,
+        0.30017921328544617
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 354,
+    "scores_images_by_captions": [
+      [
+        0.313839316368103,
+        0.3173891603946686
+      ],
+      [
+        0.3174378573894501,
+        0.3154866099357605
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 355,
+    "scores_images_by_captions": [
+      [
+        0.3059982657432556,
+        0.30543527007102966
+      ],
+      [
+        0.2568131685256958,
+        0.2537965774536133
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 356,
+    "scores_images_by_captions": [
+      [
+        0.27737608551979065,
+        0.27777355909347534
+      ],
+      [
+        0.30638155341148376,
+        0.30905425548553467
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 357,
+    "scores_images_by_captions": [
+      [
+        0.2494475096464157,
+        0.24946990609169006
+      ],
+      [
+        0.25839754939079285,
+        0.24837784469127655
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 358,
+    "scores_images_by_captions": [
+      [
+        0.2699645459651947,
+        0.27252864837646484
+      ],
+      [
+        0.31853732466697693,
+        0.3212113082408905
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 359,
+    "scores_images_by_captions": [
+      [
+        0.26799243688583374,
+        0.2404024749994278
+      ],
+      [
+        0.2594108581542969,
+        0.27893251180648804
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 360,
+    "scores_images_by_captions": [
+      [
+        0.296082466840744,
+        0.29111894965171814
+      ],
+      [
+        0.24218496680259705,
+        0.26120907068252563
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 361,
+    "scores_images_by_captions": [
+      [
+        0.30641067028045654,
+        0.30442947149276733
+      ],
+      [
+        0.30864107608795166,
+        0.3104502260684967
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 362,
+    "scores_images_by_captions": [
+      [
+        0.309043288230896,
+        0.31564655900001526
+      ],
+      [
+        0.26187562942504883,
+        0.2615986466407776
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 363,
+    "scores_images_by_captions": [
+      [
+        0.334189772605896,
+        0.3112536072731018
+      ],
+      [
+        0.2904176115989685,
+        0.30295559763908386
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 364,
+    "scores_images_by_captions": [
+      [
+        0.27955180406570435,
+        0.19941847026348114
+      ],
+      [
+        0.15323960781097412,
+        0.2553316056728363
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 365,
+    "scores_images_by_captions": [
+      [
+        0.28632837533950806,
+        0.2673218250274658
+      ],
+      [
+        0.25200796127319336,
+        0.2583549916744232
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 366,
+    "scores_images_by_captions": [
+      [
+        0.301702082157135,
+        0.28170886635780334
+      ],
+      [
+        0.2981512248516083,
+        0.2814665734767914
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 367,
+    "scores_images_by_captions": [
+      [
+        0.26312392950057983,
+        0.2611820101737976
+      ],
+      [
+        0.2510516941547394,
+        0.23912546038627625
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 368,
+    "scores_images_by_captions": [
+      [
+        0.32523202896118164,
+        0.3033360242843628
+      ],
+      [
+        0.3338186740875244,
+        0.3181525766849518
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 369,
+    "scores_images_by_captions": [
+      [
+        0.3389115035533905,
+        0.3270125687122345
+      ],
+      [
+        0.3416973352432251,
+        0.33894383907318115
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 370,
+    "scores_images_by_captions": [
+      [
+        0.3047071397304535,
+        0.3032549023628235
+      ],
+      [
+        0.3015386164188385,
+        0.30179762840270996
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 371,
+    "scores_images_by_captions": [
+      [
+        0.2737901508808136,
+        0.27368849515914917
+      ],
+      [
+        0.210797980427742,
+        0.2029906064271927
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 372,
+    "scores_images_by_captions": [
+      [
+        0.3278622627258301,
+        0.3283251225948334
+      ],
+      [
+        0.2755040228366852,
+        0.2831757664680481
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 373,
+    "scores_images_by_captions": [
+      [
+        0.28076136112213135,
+        0.2456338256597519
+      ],
+      [
+        0.21008607745170593,
+        0.2124907672405243
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 374,
+    "scores_images_by_captions": [
+      [
+        0.3079504072666168,
+        0.3072868585586548
+      ],
+      [
+        0.28887131810188293,
+        0.28997427225112915
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 375,
+    "scores_images_by_captions": [
+      [
+        0.22962439060211182,
+        0.223427414894104
+      ],
+      [
+        0.20422229170799255,
+        0.22197003662586212
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 376,
+    "scores_images_by_captions": [
+      [
+        0.24503456056118011,
+        0.2342715561389923
+      ],
+      [
+        0.3031975030899048,
+        0.26688554883003235
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 377,
+    "scores_images_by_captions": [
+      [
+        0.2662258744239807,
+        0.2649993598461151
+      ],
+      [
+        0.27934831380844116,
+        0.273504376411438
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 378,
+    "scores_images_by_captions": [
+      [
+        0.283780962228775,
+        0.29277560114860535
+      ],
+      [
+        0.2539149820804596,
+        0.26410728693008423
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 379,
+    "scores_images_by_captions": [
+      [
+        0.2926553189754486,
+        0.2736944854259491
+      ],
+      [
+        0.27984729409217834,
+        0.27141502499580383
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 380,
+    "scores_images_by_captions": [
+      [
+        0.28718242049217224,
+        0.2973601520061493
+      ],
+      [
+        0.3007618486881256,
+        0.29062116146087646
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 381,
+    "scores_images_by_captions": [
+      [
+        0.2417803257703781,
+        0.260769248008728
+      ],
+      [
+        0.20831316709518433,
+        0.220375195145607
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 382,
+    "scores_images_by_captions": [
+      [
+        0.2641514539718628,
+        0.2233196198940277
+      ],
+      [
+        0.2750990688800812,
+        0.26179876923561096
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 383,
+    "scores_images_by_captions": [
+      [
+        0.28019994497299194,
+        0.27528834342956543
+      ],
+      [
+        0.296902596950531,
+        0.281425416469574
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 384,
+    "scores_images_by_captions": [
+      [
+        0.23867690563201904,
+        0.21926821768283844
+      ],
+      [
+        0.29316502809524536,
+        0.28800100088119507
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 385,
+    "scores_images_by_captions": [
+      [
+        0.28985121846199036,
+        0.29394131898880005
+      ],
+      [
+        0.3056047558784485,
+        0.315510094165802
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 386,
+    "scores_images_by_captions": [
+      [
+        0.2415362447500229,
+        0.23951368033885956
+      ],
+      [
+        0.26370111107826233,
+        0.25400060415267944
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 387,
+    "scores_images_by_captions": [
+      [
+        0.2781520187854767,
+        0.2835635840892792
+      ],
+      [
+        0.28936851024627686,
+        0.2951919436454773
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 388,
+    "scores_images_by_captions": [
+      [
+        0.326435387134552,
+        0.32832464575767517
+      ],
+      [
+        0.32392847537994385,
+        0.32615143060684204
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 389,
+    "scores_images_by_captions": [
+      [
+        0.23975291848182678,
+        0.2262810319662094
+      ],
+      [
+        0.23453445732593536,
+        0.27281901240348816
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 390,
+    "scores_images_by_captions": [
+      [
+        0.2480660378932953,
+        0.24522988498210907
+      ],
+      [
+        0.2357243150472641,
+        0.2312750518321991
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 391,
+    "scores_images_by_captions": [
+      [
+        0.27434101700782776,
+        0.27890607714653015
+      ],
+      [
+        0.256376713514328,
+        0.26281797885894775
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 392,
+    "scores_images_by_captions": [
+      [
+        0.2485196590423584,
+        0.23481205105781555
+      ],
+      [
+        0.2123510241508484,
+        0.24458326399326324
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": true,
+    "group_correct": true
+  },
+  {
+    "id": 393,
+    "scores_images_by_captions": [
+      [
+        0.2842346727848053,
+        0.28270643949508667
+      ],
+      [
+        0.25798729062080383,
+        0.27097055315971375
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 394,
+    "scores_images_by_captions": [
+      [
+        0.25487223267555237,
+        0.2629118263721466
+      ],
+      [
+        0.22749729454517365,
+        0.20393653213977814
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 395,
+    "scores_images_by_captions": [
+      [
+        0.24596191942691803,
+        0.25207677483558655
+      ],
+      [
+        0.24463056027889252,
+        0.2385639101266861
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 396,
+    "scores_images_by_captions": [
+      [
+        0.2407505363225937,
+        0.24799662828445435
+      ],
+      [
+        0.23429866135120392,
+        0.24439235031604767
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 397,
+    "scores_images_by_captions": [
+      [
+        0.22993971407413483,
+        0.2330516129732132
+      ],
+      [
+        0.2523888647556305,
+        0.24916920065879822
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 398,
+    "scores_images_by_captions": [
+      [
+        0.2328217476606369,
+        0.23710472881793976
+      ],
+      [
+        0.21871687471866608,
+        0.22587917745113373
+      ]
+    ],
+    "text_correct": false,
+    "image_correct": false,
+    "group_correct": false
+  },
+  {
+    "id": 399,
+    "scores_images_by_captions": [
+      [
+        0.20975470542907715,
+        0.20908449590206146
+      ],
+      [
+        0.17346405982971191,
+        0.1913214772939682
+      ]
+    ],
+    "text_correct": true,
+    "image_correct": false,
+    "group_correct": false
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "experiment": "e3_2",
+  "status": "complete",
+  "job_id": "pt-ug4zon1x",
+  "run_dir": "runs/e3_2_1000pairs_seed5489",
+  "reference_run": "runs/clic_20261114_234721_208712",
+  "config": {
+    "train_limit": 0,
+    "val_limit": 0,
+    "pairs": 1000,
+    "epochs": 2,
+    "batch_size": 16,
+    "lr": 1e-06,
+    "seed": 5489
+  },
+  "scope": "Same CUDA implementation and full data pool as E3; only pairs changed. Known crop and unimodal-loss behavior intentionally retained for this comparison.",
+  "sha256": {
+    "train_clic_local.py": "0ce922f1c3e9e12b4615fc2aa6baac631115bba7e2bc492c71a32a188908ac7d",
+    "baseline.py": "8d5d7601cdd92827104c5d176b98c42e35260bfe1b5fe8c04567915b05320fc7",
+    "train_plain.py": "ea61888ba213e9b0fe1c70eacb05576d4d571d5221c9ed94c73bc1d63f0ddc0a",
+    ".hf-cache/initial/openai.pt": "9f405d458b0eede2539fd248505023be7f8e0349516e7608700d2606aebea567",
+    "data/flickr30k/train.json": "d5dd50ad4258d494ca1caed9283a02179939f3351f4ec83d81e54fe363cb0b19",
+    "data/flickr30k/validation.json": "ee6f701c58f331be39576cba5ee30878831743aa794cb9ed44e72884be5ac12d",
+    "data/flickr30k/test.json": "b0b1c667fce3c1c1c01bb67bb524ebcd8389f7500b318d20d353d257a85f17a2"
+  },
+  "coverage": {
+    "training_pool_images": 29000,
+    "anchor_images": 1000,
+    "unique_partner_images": 979,
+    "unique_images_in_pairs": 1943,
+    "expected_optimizer_steps": 252
+  },
+  "pairing_note": "Changing pairs changes the length of the shuffled anchor list and the RNG stream for partners. E3_2 is not a strict nested subset of E3 pairs, despite identical seed and training pool.",
+  "interpretation_note": "A single seed and unequal optimizer-step budgets cannot establish overfitting. No tuning based on Winoground results.",
+  "source_snapshot_matches_reference": true,
+  "best_epoch": 2,
+  "checkpoint": "runs/e3_2_1000pairs_seed5489/checkpoints/clic_local_best.pt",
+  "evaluations": {
+    "flickr": {
+      "run_dir": "runs/baseline_20261115_124445_287132",
+      "job_id": "pt-ntv2w2sx",
+      "result": "runs/baseline_20261115_124445_287132/results/flickr30k_clic_local_best.json",
+      "status": "complete",
+      "scc_state": "SUCCEEDED"
+    },
+    "winoground": {
+      "run_dir": "runs/winoground_20261115_124512_287220",
+      "job_id": "pt-lgis7433",
+      "result": "runs/winoground_20261115_124512_287220/results/winoground_clic_local_best.json",
+      "status": "complete",
+      "scc_state": "SUCCEEDED"
+    }
+  },
+  "checks": {
+    "config_except_pairs_matches_e3": true,
+    "epoch_0_validation_matches_e3": true,
+    "checkpoint_crc": "passed",
+    "flickr_images": 1000,
+    "flickr_captions": 5000,
+    "winoground_groups": 400,
+    "evaluation_checkpoint_match": true
+  },
+  "scc_state": "SUCCEEDED"
+}

@@ -1,0 +1,26 @@
+2.6.0+cu118 11.8 NVIDIA L40S
+{"epoch": 1, "loss": 0.292180217800986, "metrics": {"text_to_image": {"R@1": 0.6828402366863905, "R@5": 0.8978303747534516, "R@10": 0.9449704142011834}, "image_to_text": {"R@1": 0.8392504930966469, "R@5": 0.9694280078895463, "R@10": 0.9812623274161736}}, "selection_score": 1.5220907297830375}
+{"epoch": 2, "loss": 0.2338713000934686, "metrics": {"text_to_image": {"R@1": 0.7005917159763314, "R@5": 0.9057199211045365, "R@10": 0.9469428007889547}, "image_to_text": {"R@1": 0.8609467455621301, "R@5": 0.9743589743589743, "R@10": 0.9871794871794872}}, "selection_score": 1.5615384615384615}
+{"epoch": 3, "loss": 0.2115124403538171, "metrics": {"text_to_image": {"R@1": 0.7035502958579881, "R@5": 0.9108481262327416, "R@10": 0.9457593688362919}, "image_to_text": {"R@1": 0.8629191321499013, "R@5": 0.9723865877712031, "R@10": 0.9881656804733728}}, "selection_score": 1.5664694280078895}
+{
+  "model": "ViT-B-32-quickgelu/openai",
+  "train_images": 29000,
+  "validation_images": 1014,
+  "train_method": "frozen image tower; text tower symmetric contrastive loss plus spatial hard-negative margin loss",
+  "config": {
+    "device": "cuda",
+    "train_limit": 0,
+    "val_limit": 0,
+    "epochs": 3,
+    "batch_size": 64,
+    "lr": 1e-05,
+    "seed": 5489,
+    "hard": true,
+    "hard_weight": 0.5,
+    "margin": 0.1
+  },
+  "device": "cuda",
+  "seconds": 127.02574369311333,
+  "best_epoch": 3,
+  "checkpoint": "runs/hard_20261114_234636_208593/checkpoints/hard_text_tower_best.pt"
+}

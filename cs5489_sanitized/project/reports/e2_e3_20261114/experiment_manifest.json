@@ -1,0 +1,86 @@
+{
+  "seed": 5489,
+  "training_pool_images": 29000,
+  "e2": {
+    "run": "runs/hard_20261114_234636_208593",
+    "job_id": "pt-w36neq9q",
+    "captions": 145000,
+    "captions_with_rule_negative": 9857,
+    "images_with_rule_negative": 7095,
+    "note": "Rule coverage does not establish semantic correctness; actual training samples one positive caption per image per epoch.",
+    "expected_optimizer_steps": 1362,
+    "status": "complete",
+    "best_epoch": 3,
+    "checkpoint": "runs/hard_20261114_234636_208593/checkpoints/hard_text_tower_best.pt",
+    "evaluations": {
+      "flickr": {
+        "run": "runs/baseline_20261115_003231_214532",
+        "job_id": "pt-hfuq59nx",
+        "status": "complete",
+        "result": "runs/baseline_20261115_003231_214532/results/flickr30k_hard_text_tower_best.json",
+        "scc_state": "SUCCEEDED"
+      },
+      "winoground": {
+        "run": "runs/winoground_20261115_003255_214603",
+        "job_id": "pt-4ylnm596",
+        "status": "complete",
+        "result": "runs/winoground_20261115_003255_214603/results/winoground_hard_text_tower_best.json",
+        "scc_state": "SUCCEEDED"
+      }
+    },
+    "scc_state": "SUCCEEDED"
+  },
+  "e3": {
+    "run": "runs/clic_20261114_234721_208712",
+    "job_id": "pt-150q54em",
+    "pairs": 3000,
+    "unique_anchor_images": 3000,
+    "unique_partner_images": 2823,
+    "unique_images_in_pairs": 5519,
+    "note": "First 3000 images serve as anchors; partners sampled from full 29000-image training pool. Pairs reused across epochs.",
+    "expected_optimizer_steps": 752,
+    "budget_note": "Two optimizer updates per mosaic batch: compositional step and ordinary CLIP step.",
+    "status": "complete",
+    "best_epoch": 2,
+    "checkpoint": "runs/clic_20261114_234721_208712/checkpoints/clic_local_best.pt",
+    "evaluations": {
+      "flickr": {
+        "run": "runs/baseline_20261115_003316_214672",
+        "job_id": "pt-yvv5d2vv",
+        "status": "complete",
+        "result": "runs/baseline_20261115_003316_214672/results/flickr30k_clic_local_best.json",
+        "scc_state": "SUCCEEDED"
+      },
+      "winoground": {
+        "run": "runs/winoground_20261115_003336_214748",
+        "job_id": "pt-nnbb5q3t",
+        "status": "complete",
+        "result": "runs/winoground_20261115_003336_214748/results/winoground_clic_local_best.json",
+        "scc_state": "SUCCEEDED"
+      }
+    },
+    "scc_state": "SUCCEEDED"
+  },
+  "sha256": {
+    ".hf-cache/initial/openai.pt": "9f405d458b0eede2539fd248505023be7f8e0349516e7608700d2606aebea567",
+    "data/flickr30k/train.json": "d5dd50ad4258d494ca1caed9283a02179939f3351f4ec83d81e54fe363cb0b19",
+    "data/flickr30k/validation.json": "ee6f701c58f331be39576cba5ee30878831743aa794cb9ed44e72884be5ac12d",
+    "data/flickr30k/test.json": "b0b1c667fce3c1c1c01bb67bb524ebcd8389f7500b318d20d353d257a85f17a2",
+    "train_plain.py": "ea61888ba213e9b0fe1c70eacb05576d4d571d5221c9ed94c73bc1d63f0ddc0a",
+    "train_clic_local.py": "0ce922f1c3e9e12b4615fc2aa6baac631115bba7e2bc492c71a32a188908ac7d",
+    "baseline.py": "8d5d7601cdd92827104c5d176b98c42e35260bfe1b5fe8c04567915b05320fc7"
+  },
+  "e0_flickr": {
+    "run": "runs/baseline_20261114_234831_208987",
+    "job_id": "pt-uvhmrlsd",
+    "status": "complete",
+    "scc_state": "SUCCEEDED"
+  },
+  "validation_checks": {
+    "checkpoint_zip_crc": "passed for both training checkpoints",
+    "epoch_0_matches_e1": "exact equality of validation metrics for E2 and E3",
+    "final_training_epochs": "E2=3; E3=2",
+    "evaluation_sample_counts": "Flickr30k=1000 images / 5000 captions; Winoground=400 groups",
+    "checkpoint_evaluation_match": "passed for all four evaluations"
+  }
+}
