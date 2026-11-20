@@ -1,0 +1,118 @@
+{
+  "model": "ViT-B-32-quickgelu",
+  "pretrained": "openai",
+  "dataset": "AnyModal/flickr30k",
+  "test": {
+    "images": 1000,
+    "captions": 5000,
+    "manifest_sha256": "b0b1c667fce3c1c1c01bb67bb524ebcd8389f7500b318d20d353d257a85f17a2"
+  },
+  "device": "mps",
+  "best_epoch": 3,
+  "training": {
+    "epochs": 3,
+    "batch_size": 64,
+    "lr": 1e-05,
+    "seed": 5489,
+    "hard": false,
+    "weight_decay": 0.01
+  },
+  "training_seconds_after_image_encoding": 1106.0433433749713,
+  "checkpoint": "plain_text_tower_best.pt",
+  "checkpoint_sha256": "658236a379b126d7b45c466fd541f9565775420e2adab77feb86dfe3eafede83",
+  "text_to_image": {
+    "R@1": {
+      "E0_pct": 59.34,
+      "E1_pct": 68.6,
+      "change_pp": 9.26
+    },
+    "R@5": {
+      "E0_pct": 84.08,
+      "E1_pct": 90.2,
+      "change_pp": 6.12
+    },
+    "R@10": {
+      "E0_pct": 90.28,
+      "E1_pct": 94.86,
+      "change_pp": 4.58
+    }
+  },
+  "image_to_text": {
+    "R@1": {
+      "E0_pct": 78.5,
+      "E1_pct": 86.7,
+      "change_pp": 8.2
+    },
+    "R@5": {
+      "E0_pct": 95.0,
+      "E1_pct": 96.8,
+      "change_pp": 1.8
+    },
+    "R@10": {
+      "E0_pct": 98.3,
+      "E1_pct": 98.9,
+      "change_pp": 0.6
+    }
+  },
+  "data": {
+    "data_revision": "4e67dafc9f603fe99c42776c9c3e199d993c7872",
+    "torch": "2.14.1",
+    "open_clip": "4.2.2",
+    "pillow": "12.3.0",
+    "splits": {
+      "train": {
+        "images": 29000,
+        "captions": 145000,
+        "manifest_sha256": "d5dd50ad4258d494ca1caed9283a02179939f3351f4ec83d81e54fe363cb0b19"
+      },
+      "validation": {
+        "images": 1014,
+        "captions": 5070,
+        "manifest_sha256": "ee6f701c58f331be39576cba5ee30878831743aa794cb9ed44e72884be5ac12d"
+      },
+      "test": {
+        "images": 1000,
+        "captions": 5000,
+        "manifest_sha256": "b0b1c667fce3c1c1c01bb67bb524ebcd8389f7500b318d20d353d257a85f17a2"
+      }
+    }
+  },
+  "validation_history": [
+    {
+      "epoch": 0,
+      "text_to_image_R@1_pct": 61.3,
+      "image_to_text_R@1_pct": 79.88
+    },
+    {
+      "epoch": 1,
+      "text_to_image_R@1_pct": 68.54,
+      "image_to_text_R@1_pct": 84.81
+    },
+    {
+      "epoch": 2,
+      "text_to_image_R@1_pct": 70.14,
+      "image_to_text_R@1_pct": 86.0
+    },
+    {
+      "epoch": 3,
+      "text_to_image_R@1_pct": 70.67,
+      "image_to_text_R@1_pct": 86.49
+    }
+  ],
+  "top1_transitions": {
+    "text_to_image": {
+      "queries": 5000,
+      "miss_to_hit": 744,
+      "hit_to_miss": 281,
+      "hit_in_both": 2686,
+      "miss_in_both": 1289
+    },
+    "image_to_text": {
+      "queries": 1000,
+      "miss_to_hit": 120,
+      "hit_to_miss": 38,
+      "hit_in_both": 747,
+      "miss_in_both": 95
+    }
+  }
+}
