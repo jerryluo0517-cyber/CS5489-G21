@@ -3,8 +3,10 @@
 \usepackage{booktabs}
 \usepackage{graphicx}
 \usepackage{microtype}
-\usepackage{url}
-\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\usepackage{xurl}
+\definecolor{referenceblue}{RGB}{31,67,103}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=referenceblue]{hyperref}
 \graphicspath{{./}}
 \newcommand{\Rone}{\ensuremath{\mathrm{R@1}}}
 \newcommand{\Rk}{\ensuremath{\mathrm{R@}K}}
@@ -113,7 +115,14 @@ The training split contains 29,000 images and 145,000 captions, the validation s
 
 Annotators may describe different entities or events in the same photograph. We retain all five descriptions in evaluation so an image query can succeed through any of its annotated captions. During training, sampling a single caption per image preserves the one-positive-per-row and one-positive-per-column structure of Eq.~\eqref{eq:clip-loss}.
 
-We count whitespace-delimited words in the original descriptions before CLIP tokenization. The median is 11 words in each split, with an interquartile range of 9--15 words and a 95th percentile of 22 words. The means are 12.26 words for training, 12.45 for validation, and 12.34 for testing. Figure~\ref{fig:caption-length} shows the distribution normalized within each split. These summaries indicate similar caption lengths across the three splits.
+We count whitespace-delimited words in the original descriptions before CLIP tokenization. The median is 11 words in each split, with an interquartile range of 9--15 words and a 95th percentile of 22 words. The means are 12.26 words for training, 12.45 for validation, and 12.34 for testing. Fig.~\ref{fig:caption-length} shows the distribution normalized within each split. These summaries indicate similar caption lengths across the three splits.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\columnwidth]{flickr30k_caption_length_distribution.pdf}
+\caption{Length distributions for the original Flickr30K captions. Each bar gives the share of a split's captions in the labeled word-count interval. The final bin groups captions of 29 words or more. Training, validation, and test contain 145,000, 5,070, and 5,000 captions, respectively.}
+\label{fig:caption-length}
+\end{figure}
 
 \subsection{Evaluation protocol}
 
@@ -186,7 +195,7 @@ Direction & Metric & E0 & E1 & Change (pp) \\
 \label{fig:transitions}
 \end{figure*}
 
-Aggregate recall can hide turnover in the set of successful queries. Figure~\ref{fig:transitions} pairs each query with itself across the two models. Among the 5,000 \TtoI{} queries, 744 change from miss to hit and 281 change from hit to miss, yielding 463 additional hits. Another 2,686 queries hit in both models and 1,289 miss in both. Among the 1,000 \ItoT{} queries, 120 change from miss to hit and 38 change from hit to miss. There are 747 hits in both models and 95 misses in both, yielding 82 additional hits overall.
+Aggregate recall can hide turnover in the set of successful queries. Fig.~\ref{fig:transitions} pairs each query with itself across the two models. Among the 5,000 \TtoI{} queries, 744 change from miss to hit and 281 change from hit to miss, yielding 463 additional hits. Another 2,686 queries hit in both models and 1,289 miss in both. Among the 1,000 \ItoT{} queries, 120 change from miss to hit and 38 change from hit to miss. There are 747 hits in both models and 95 misses in both, yielding 82 additional hits overall.
 
 \subsection{Historical hard-negative comparison}
 
@@ -307,12 +316,12 @@ The repository implements inference and evaluation under \path{src/clip_retrieva
 
 A YAML configuration controls paths, models, devices, and evaluation parameters. Each evaluation can write \texttt{run.json} with resolved inputs, the manifest SHA-256, the checkpoint SHA-256 when supplying a local checkpoint, model and preprocessing metadata, and the software environment. The run artifacts retain the ordering used to construct the query and gallery correspondence. Stable ranking and explicit image--caption links allow paired error analysis across configurations. Feature caches can be rebuilt when weights change. The test manifest digest verifies manifest identity. The pinned dataset revision and extraction procedure establish the source of the image assets.
 
-The setup script \path{scripts/setup_project.py} installs the evaluation environment. The main evaluator loads the complete \method{E1} checkpoint and reproduced all six local test recalls computed by the archived evaluator. The pinned experiment revision contains the training implementation and its hard-negative option \cite{cluster}. The main repository provides the PCA cross-validation script, result JSON files, and paired rank-change figure \cite{project}. The local Gradio interface exposes both search directions. The repository recorded 49 passing pytest tests and a passing Ruff check. Fixture-based smoke tests verify the execution paths separately from the Flickr30K benchmark.
+The setup script \path{scripts/setup_project.py} installs the evaluation environment. The main evaluator loads the complete \method{E1} checkpoint and reproduced all six local test recalls computed by the archived evaluator. The main branch also provides the PCA cross-validation script, result JSON files, and paired rank-change figure \cite{project}. The archived experiment revision contains the training script \path{train_plain.py} and the standalone Gradio application \path{app.py}. They reside in \path{cs5489_sanitized/project/} in that revision. The application exposes both search directions for local use \cite{cluster}. The main repository recorded 49 passing pytest tests and a passing Ruff check. Fixture-based smoke tests verify the execution paths separately from the Flickr30K benchmark.
 
 \section{Conclusion and Team Contributions}
 \label{sec:conclusion}
 
-The pretrained CLIP space supports bidirectional retrieval with one cosine scoring function. Fine-tuning the text tower on Flickr30K improves all six held-out recalls in the local comparison, with R@1 gains of 9.26 pp for text-to-image and 8.20 pp for image-to-text. The archived relation-margin variant trades a small gain at deeper cutoffs for a loss at rank one. The selected PCA projection retains 93.09\% of development variance while degrading recall in both directions. For first-result retrieval on this benchmark, the results favor the plain text-tower adaptation with 512-dimensional features.
+The pretrained CLIP space supports bidirectional retrieval with one cosine scoring function. In the local comparison with 512-dimensional features, plain text-tower adaptation improved all six held-out recalls over zero-shot CLIP. It raised R@1 by 9.26 pp for text-to-image and 8.20 pp for image-to-text. In the archived cluster comparison, adding the spatial-relation margin left text-to-image R@1 nearly unchanged and reduced image-to-text R@1 by 1.00 pp, with small gains at deeper cutoffs. In a separate comparison on zero-shot CLIP features, the shared 256-dimensional PCA projection retained 93.09\% of development variance and reduced held-out recall at every cutoff compared with the original 512-dimensional space.
 
 \subsection{Team contributions}
 
@@ -335,35 +344,35 @@ Name & EID & Contribution & Share \\
 
 \bibitem{radford2021clip}
 A. Radford \emph{et al.}, \textquotedblleft Learning transferable visual models from natural language supervision,\textquotedblright{} in \emph{Proceedings of the 38th International Conference on Machine Learning}, PMLR, vol.~139, pp.~8748--8763, 2021.
-\href{https://proceedings.mlr.press/v139/radford21a.html}{Publisher record}.
+[Online]. Available: \url{https://proceedings.mlr.press/v139/radford21a.html}
 
 \bibitem{openclip}
 ML Foundations, \emph{OpenCLIP}, open-source software.
-\href{https://github.com/mlfoundations/open_clip}{Project repository}.
+[Online]. Available: \url{https://github.com/mlfoundations/open_clip}
 
 \bibitem{cluster}
-CS5489 project team, \emph{CS5489-LanCE-Retrieval}, archived training implementation and cluster evaluation.
-\href{https://github.com/jerryluo0517-cyber/CS5489-LanCE-Retrieval/tree/8809f0e753c03579b738243e9eb73cac72d3e41e/cs5489_sanitized/project}{Pinned experiment revision}.
+CS5489 project team, \emph{CS5489-LanCE-Retrieval}, archived experiment code and cluster evaluation, commit \texttt{8809f0e}.
+[Online]. Available: \url{https://github.com/jerryluo0517-cyber/CS5489-LanCE-Retrieval/tree/8809f0e753c03579b738243e9eb73cac72d3e41e/cs5489_sanitized/project}
 
 \bibitem{young2014flickr}
 P. Young, A. Lai, M. Hodosh, and J. Hockenmaier, \textquotedblleft From image descriptions to visual denotations: New similarity metrics for semantic inference over event descriptions,\textquotedblright{} \emph{Transactions of the Association for Computational Linguistics}, vol.~2, pp.~67--78, 2014.
-\href{https://aclanthology.org/Q14-1006/}{ACL Anthology}.
+[Online]. Available: \url{https://aclanthology.org/Q14-1006/}
 
 \bibitem{plummer2015entities}
-B. A. Plummer, L. Wang, C. M. Cervantes, J. C. Caicedo, J. Hockenmaier, and S. Lazebnik, \textquotedblleft Flickr30k Entities: Collecting region-to-phrase correspondences for richer image-to-sentence models,\textquotedblright{} in \emph{Proceedings of the IEEE International Conference on Computer Vision}, 2015.
-\href{https://arxiv.org/abs/1505.04870}{Author manuscript}.
+B. A. Plummer, L. Wang, C. M. Cervantes, J. C. Caicedo, J. Hockenmaier, and S. Lazebnik, \textquotedblleft Flickr30k Entities: Collecting region-to-phrase correspondences for richer image-to-sentence models,\textquotedblright{} in \emph{Proceedings of the IEEE International Conference on Computer Vision}, 2015, pp.~2641--2649.
+[Online]. Available: \url{https://openaccess.thecvf.com/content_iccv_2015/html/Plummer_Flickr30k_Entities_Collecting_ICCV_2015_paper.html}
 
 \bibitem{flickrmirror}
 AnyModal, \emph{Flickr30K}, Parquet mirror.
-\href{https://huggingface.co/datasets/AnyModal/flickr30k/tree/4e67dafc9f603fe99c42776c9c3e199d993c7872}{Pinned dataset snapshot}.
+[Online]. Available: \url{https://huggingface.co/datasets/AnyModal/flickr30k/tree/4e67dafc9f603fe99c42776c9c3e199d993c7872}
 
 \bibitem{project}
-CS5489 project team, \emph{CS5489-LanCE-Retrieval}, main source and experiment records.
-\href{https://github.com/jerryluo0517-cyber/CS5489-LanCE-Retrieval/tree/4d2cd74a67c91747ca244fcabbfb65444891a892}{Pinned GitHub revision}.
+CS5489 project team, \emph{CS5489-LanCE-Retrieval}, implementation, experiment records, and course report, commit \texttt{e1a89fd}.
+[Online]. Available: \url{https://github.com/jerryluo0517-cyber/CS5489-LanCE-Retrieval/tree/e1a89fd9c6fc69eea402eb3ba6d498bee376fa2c}
 
 \bibitem{thrush2022winoground}
-T. Thrush \emph{et al.}, \textquotedblleft Winoground: Probing vision and language models for visio-linguistic compositionality,\textquotedblright{} in \emph{Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition}, 2022.
-\href{https://arxiv.org/abs/2204.03162}{Author manuscript}.
+T. Thrush \emph{et al.}, \textquotedblleft Winoground: Probing vision and language models for visio-linguistic compositionality,\textquotedblright{} in \emph{Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition}, 2022, pp.~5238--5248.
+[Online]. Available: \url{https://openaccess.thecvf.com/content/CVPR2022/papers/Thrush_Winoground_Probing_Vision_and_Language_Models_for_Visio-Linguistic_Compositionality_CVPR_2022_paper.pdf}
 
 \end{thebibliography}
 
@@ -417,15 +426,5 @@ python scripts/setup_project.py
 }
 
 \end{minipage}
-
-\newpage
-\section{Caption Length Distribution}
-
-\begin{figure}[!htbp]
-\centering
-\includegraphics[width=\columnwidth]{flickr30k_caption_length_distribution.pdf}
-\caption{Length distributions for the original Flickr30K captions. Each bar gives the proportion of captions in its split within the labeled word-count interval, and the final bin groups captions of 29 words or more. The training, validation, and test splits contribute 145,000, 5,070, and 5,000 captions, respectively.}
-\label{fig:caption-length}
-\end{figure}
 
 \end{document}
