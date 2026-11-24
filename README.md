@@ -2,7 +2,7 @@
 
 本项目使用预训练 CLIP 将图像和自然语言描述映射到同一特征空间，通过余弦相似度实现双向检索。Flickr30K 实验比较了原始 CLIP 和冻结图像编码器、微调文本编码器后的模型。
 
-[报告摘要](docs/experiments/FLICKR30K_REPORT.md#报告摘要) · [完整实验记录](docs/experiments/FLICKR30K_REPORT.md) · [英文课程报告（PDF）](output/pdf/CS5489-G21_Flickr30K_Report.pdf) · [LaTeX 源稿](output/pdf/CS5489-G21_Flickr30K_Report.tex)
+[报告摘要](docs/experiments/FLICKR30K_REPORT.md#报告摘要) · [完整实验记录](docs/experiments/FLICKR30K_REPORT.md) · [英文课程报告（Markdown）](docs/experiments/CS5489-G21_Flickr30K_Report.md) · [英文课程报告（PDF）](output/pdf/CS5489-G21_Flickr30K_Report.pdf) · [LaTeX 源稿](output/pdf/CS5489-G21_Flickr30K_Report.tex)
 
 ## 仓库导航
 
