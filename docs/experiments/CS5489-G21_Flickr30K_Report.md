@@ -28,23 +28,17 @@ The original CLIP study jointly trained the image and text encoders with 400 mil
 
 Given a minibatch of $`N`$ matched image–caption pairs $`\{(x_i,c_i)\}_{i=1}^{N}`$, an image encoder $`f_\theta`$ and a text encoder $`g_\phi`$ produce embeddings in a common feature space. Their normalized outputs are
 
-```math
-v_i=\frac{f_\theta(x_i)}{\lVert f_\theta(x_i)\rVert_2}, \qquad t_i=\frac{g_\phi(c_i)}{\lVert g_\phi(c_i)\rVert_2}. \tag{1}
-```
+![Equation (1). Image and caption embeddings are each divided by their L2 norm.](equations/01-normalized-embeddings.svg)
 
 The $`N\times N`$ logit matrix $`S`$ has entries
 
-```math
-S_{ij}=\alpha v_i^\top t_j,\qquad \alpha=\exp(s)=1/\tau, \tag{2}
-```
+![Equation (2). The pair logit is the dot product of normalized embeddings times alpha, where alpha is exp(s), or one over temperature.](equations/02-clip-logits.svg)
 
 where $`s`$ is a learnable logit-scale parameter and $`\tau`$ is the corresponding temperature. Normalization makes the unscaled dot product a cosine score. A larger scale sharpens the softmax over candidates and changes the gradients even when the order of the raw similarities stays fixed. A common positive scale has no effect on an inference-time ranking.
 
 The diagonal entries correspond to annotated matches. The remaining entries provide in-batch negatives. The symmetric cross-entropy objective is
 
-```math
-\mathcal L_{\mathrm{CLIP}} = -\frac{1}{2N}\sum_{i=1}^{N}\Bigg[ \log\frac{\exp S_{ii}}{\sum_{j=1}^{N}\exp S_{ij}} +\log\frac{\exp S_{ii}}{\sum_{j=1}^{N}\exp S_{ji}} \Bigg]. \tag{3}
-```
+![Equation (3). The symmetric CLIP loss averages image-to-text and text-to-image cross-entropy over the N matched pairs.](equations/03-contrastive-loss.svg)
 
 The first term trains image-to-text matching and the second trains text-to-image matching. Each denominator compares one annotated match with alternatives from the same batch. In either softmax, an off-diagonal logit with a large probability contributes a larger gradient than an easily rejected negative. If two descriptions are plausible for the same photograph, an off-diagonal pair can still be penalized because the supervision follows the observed pairings. At inference the encoders map a new query and its candidates into the same learned space, where their relative cosine scores determine the ranking.
 
@@ -60,9 +54,7 @@ Freezing the vision tower preserves the image features and removes vision backpr
 
 E2 adds a margin loss for captions with an eligible spatial expression. From a positive caption $`c_i`$, the training script creates a minimally edited caption $`c_i^{-}`$ by reversing a spatial relation, such as above and below. Let $`t_i^{-}`$ denote the normalized embedding of the edited caption and let $`H`$ be the set of eligible examples in the batch. The additional term for that set is
 
-```math
-\mathcal L_{\mathrm{margin}}= \frac{1}{|H|}\sum_{i\in H} [m-v_i^\top t_i+v_i^\top t_i^{-}]_+, \tag{4}
-```
+![Equation (4). The spatial margin loss averages the positive part of the margin minus the positive score plus the reversed-caption score over the eligible set.](equations/04-spatial-margin.svg)
 
 where $`[a]_+=\max(a,0)`$ and $`m`$ is the margin. The model minimizes $`\mathcal L_{\mathrm{CLIP}}+\lambda\mathcal L_{\mathrm{margin}}`$, with $`\lambda`$ weighting the additional term. Batches without an eligible caption use the base objective. A small relation edit preserves most of the wording and the named entities. The margin term therefore encourages the model to use the changed relation when scoring the two captions. A rule-generated negative can be ambiguous when the original caption or relation has multiple plausible readings [3].
 
@@ -70,15 +62,11 @@ where $`[a]_+=\max(a,0)`$ and $`m`$ is the margin. The model minimizes $`\mathca
 
 The compression experiment uses E0 features. Let $`\overline v`$ and $`\overline t`$ be the image and caption means in the fitting partition. We define a shared mean $`\mu=(\overline v+\overline t)/2`$, then form a covariance with equal weight for each modality,
 
-```math
-\Sigma=\frac{1}{2n_v}\sum_{i=1}^{n_v}(v_i-\mu)(v_i-\mu)^\top +\frac{1}{2n_t}\sum_{j=1}^{n_t}(t_j-\mu)(t_j-\mu)^\top. \tag{5}
-```
+![Equation (5). The shared covariance averages the centered outer products within each modality with equal weight.](equations/05-shared-covariance.svg)
 
 Here $`n_v`$ and $`n_t`$ are the numbers of fitting images and captions. Equal modality weights give the caption cloud the same total weight as the image cloud even though there are five descriptions for each image. Let $`U_d`$ contain the leading $`d`$ eigenvectors of $`\Sigma`$. Both modalities use the same transformed feature,
 
-```math
-p_d(z)=\frac{U_d^\top(z-\mu)} {\lVert U_d^\top(z-\mu)\rVert_2}. \tag{6}
-```
+![Equation (6). Project the centered vector onto the retained PCA axes and divide by its L2 norm.](equations/06-pca-projection.svg)
 
 Using shared axes keeps image and text features comparable in one compressed space. L2 re-normalization allows cosine ranking by dot product. We evaluate $`d\in\{64,128,256\}`$ and use the original 512-dimensional cosine embeddings as the reference. PCA optimizes a variance criterion on the development data. Relevance labels enter through the validation metric for selecting $`d`$, rather than through the covariance fit.
 
@@ -102,9 +90,7 @@ We count whitespace-delimited words in the original descriptions before CLIP tok
 
 We evaluate both directions at $`K\in\{1,5,10\}`$. For query $`q`$, let $`r_q`$ be the rank of its most highly ranked labeled positive. Over the query set $`Q`$, we compute
 
-```math
-\mathrm{R@}K=\frac{1}{|Q|}\sum_{q\in Q}\mathbf{1}[r_q\le K]. \tag{7}
-```
+![Equation (7). Recall at K is the fraction of queries whose highest-ranked labeled match is at rank K or better.](equations/07-recall-at-k.svg)
 
 T2I evaluates the 5,000 caption queries over a gallery of 1,000 images. I2T evaluates the 1,000 image queries over 5,000 captions. In the latter task a top-$`K`$ list succeeds when it contains at least one of the image's annotated captions. R@1 is the fraction of queries for which the first result is labeled relevant. This definition distinguishes the metric from a fraction of all relevant captions recovered.
 
@@ -217,17 +203,13 @@ The PCA objective depends on the distribution of features rather than the differ
 
 The covariance decomposition makes the modality effect explicit. If $`\Sigma_v`$ and $`\Sigma_t`$ are the within-modality centered covariances, the shared covariance can also be written as
 
-```math
-\Sigma={}\tfrac12\Sigma_v+\tfrac12\Sigma_t +\tfrac14(\overline v-\overline t)(\overline v-\overline t)^\top. \tag{8}
-```
+![Equation (8). The shared covariance is half of each within-modality covariance plus one quarter of the outer product of the mean difference.](equations/08-covariance-decomposition.svg)
 
 The last term can favor axes associated with separation between modality means. Equal modality weights balance their contributions to fitting, while shared centering still leaves residual offsets for the two modality clouds. The weight assigned to between-modality directions in any particular basis is an empirical question. The algebra explains why optimizing joint variance gives no direct constraint on matching neighborhoods.
 
 In the original representation the score is $`v^\top t`$. After PCA with $`P_d=U_dU_d^\top`$, the score is
 
-```math
-\frac{(v-\mu)^\top P_d(t-\mu)} {\sqrt{(v-\mu)^\top P_d(v-\mu)} \sqrt{(t-\mu)^\top P_d(t-\mu)}}. \tag{9}
-```
+![Equation (9). After projection, the cosine score is the centered projected inner product divided by the product of the two projected norms.](equations/09-projected-cosine.svg)
 
 Centering changes pairwise angles, projection removes components, and normalization rescales each retained vector separately. As a result, even a high variance-retention ratio does not bound the change in rank for an annotated match. A small change in relative similarity can reverse the order when the original score margin is narrow. The experiment combines these transformations, so the observed recall drop describes the pipeline. A full-dimensional centered control would help isolate centering, and additional projections could test whether label-aware compression better preserves the desired ordering.
 
