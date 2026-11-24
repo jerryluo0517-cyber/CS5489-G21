@@ -2,7 +2,19 @@
 
 本项目使用预训练 CLIP 将图像和自然语言描述映射到同一特征空间，通过余弦相似度实现双向检索。Flickr30K 实验比较了原始 CLIP 和冻结图像编码器、微调文本编码器后的模型。
 
-[报告摘要](FLICKR30K_REPORT.md#报告摘要) · [完整实验记录](FLICKR30K_REPORT.md) · [英文课程报告（PDF）](output/pdf/CS5489-G21_Flickr30K_Report.pdf) · [LaTeX 源稿](output/pdf/CS5489-G21_Flickr30K_Report.tex)
+[报告摘要](docs/experiments/FLICKR30K_REPORT.md#报告摘要) · [完整实验记录](docs/experiments/FLICKR30K_REPORT.md) · [英文课程报告（PDF）](output/pdf/CS5489-G21_Flickr30K_Report.pdf) · [LaTeX 源稿](output/pdf/CS5489-G21_Flickr30K_Report.tex)
+
+## 仓库导航
+
+| 分类 | 入口 |
+|---|---|
+| 安装和评估 | [快速开始](docs/QUICKSTART.md) · [评估配置与命令](docs/EVALUATION.md) |
+| 课程资料 | [项目要求](docs/course/COURSE_REQUIREMENTS.md) · [评分表](docs/course/COURSE_RUBRIC.md) |
+| 项目资料 | [当前进度](docs/project/PROJECT_STATUS.md) · [CLIP 优化说明](docs/project/CLIP_OPTIMIZATION_GUIDE.md) |
+| 实验记录 | [Flickr30K 实验与原始指标](docs/experiments/) · [8 图流程验证](docs/experiments/MINIMAL_CLIP_RESULTS.md) |
+| 代码 | [检索实现](src/clip_retrieval/) · [运行脚本](scripts/) · [配置](configs/) · [测试](tests/) |
+| 报告和示例输出 | [报告及配图](output/pdf/) · [8 图输出](output/minimal_clip/) |
+| 历史资料 | [早期方案与旧课程记录](docs/archive/) |
 
 ## 功能
 
@@ -182,6 +194,7 @@ src/clip_retrieval/
 scripts/
 ├── setup_project.py
 ├── setup_environment.sh
+├── flickr30k_pca_cv.py
 └── run_minimal.sh
 tests/
 ├── test_data.py
@@ -215,7 +228,7 @@ tests/
 | 文本 → 图片 | 59.34% / 84.08% / 90.28% | **68.60%** / 90.20% / 94.86% |
 | 图片 → 文本 | 78.50% / 95.00% / 98.30% | **86.70%** / 96.80% / 98.90% |
 
-微调配置、逐查询排名变化及复现步骤见 [Flickr30K 实验报告](FLICKR30K_REPORT.md)。安装流程中的 8 图示例用于检查检索链路，见 [8 图运行记录](MINIMAL_CLIP_RESULTS.md)。
+微调配置、逐查询排名变化及复现步骤见 [Flickr30K 实验报告](docs/experiments/FLICKR30K_REPORT.md)。安装流程中的 8 图示例用于检查检索链路，见 [8 图运行记录](docs/experiments/MINIMAL_CLIP_RESULTS.md)。
 
 ## 数据集选择
 
@@ -228,10 +241,10 @@ tests/
 
 优先使用一个主训练源并固定独立测试集；挑战性评估集用于检验泛化，不能混入训练后仍当作独立测试。
 当前支持整理后的 YAML 图文清单和 Winoground JSONL，其他原始标注／评估协议需适配。
-数据获取、处理成本与建议规模见[优化说明的数据集章节](CLIP_OPTIMIZATION_GUIDE.md#11-可选择的训练数据与挑战性评估集)。
+数据获取、处理成本与建议规模见[优化说明的数据集章节](docs/project/CLIP_OPTIMIZATION_GUIDE.md#11-可选择的训练数据与挑战性评估集)。
 
 ## 参考资料
 
-- [CLIP 图文检索与组合性优化说明](CLIP_OPTIMIZATION_GUIDE.md)
+- [CLIP 图文检索与组合性优化说明](docs/project/CLIP_OPTIMIZATION_GUIDE.md)
 - [CLIP：Learning Transferable Visual Models From Natural Language Supervision](https://arxiv.org/pdf/2103.00020)
 - [OpenCLIP](https://github.com/mlfoundations/open_clip)

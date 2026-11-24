@@ -29,4 +29,4 @@
 - 没有指定 LanCE、DDO、某个模型版本或固定实验数量。以下实验映射是本组设计，不保证相应得分。
 - 该表确认展示占 15 分，但没有说明视频时长或平台，也没有给出截止日期和提交格式。
 
-项目设计与评分对应见 [PROJECT_PLAN_CLIP_WINOGROUND.md](PROJECT_PLAN_CLIP_WINOGROUND.md)。
+早期项目设计与评分对应见[归档研究方案](../archive/PROJECT_PLAN_CLIP_WINOGROUND.md)。

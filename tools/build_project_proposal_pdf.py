@@ -22,7 +22,7 @@ from reportlab.platypus import (
 )
 
 ROOT = Path(__file__).resolve().parents[1]
-OUTPUT = ROOT / "output" / "pdf" / "CS5489_LanCE_Retrieval_Project_Proposal_CN.pdf"
+OUTPUT = ROOT / "docs" / "archive" / "CS5489_LanCE_Retrieval_Project_Proposal_CN.pdf"
 
 PAGE_W, PAGE_H = A4
 NAVY = colors.HexColor("#102A43")

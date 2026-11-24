@@ -1,6 +1,6 @@
 # CS5489-G21 项目进度
 
-2026 年 11 月 20 日完成 Flickr30K 全量微调、独立测试和本机双向检索演示。主分支的评估入口已复核两套权重的测试指标。 [Flickr30K 实验报告](FLICKR30K_REPORT.md)
+已完成 Flickr30K 全量微调、独立测试、共享 PCA 三折交叉验证及英文报告。主分支的评估入口已复核两套权重的测试指标。 [Flickr30K 实验报告](../experiments/FLICKR30K_REPORT.md)
 
 ## 1. 完成情况
 
@@ -31,7 +31,7 @@
 - `minimal.py`：保留原有检索入口，增加 `--task retrieval|winoground|all`。
 - `export_winoground.py`：在用户具备数据访问权限时导出图片和本地清单；评估本身不依赖在线下载。
 - `configs/evaluate.yaml`、`clips.yaml`、`clic_clips.yaml`：统一任务和模型对照配置。
-- [评估使用说明](docs/EVALUATION.md)：模型切换、本地权重、数据准备、命令及输出格式。
+- [评估使用说明](../EVALUATION.md)：模型切换、本地权重、数据准备、命令及输出格式。
 
 CLIPS tokenizer 通过官方 `clips` 模块提供。依赖缺失直接报错，不静默改用普通 CLIP tokenizer。
 
@@ -40,7 +40,7 @@ CLIPS tokenizer 通过官方 `clips` 模块提供。依赖缺失直接报错，�
 - Flickr30K 文本搜图 R@1 从 59.34% 升至 68.60%。图片搜描述 R@1 从 78.50% 升至 86.70%。
 - 三个 Flickr30K 划分的图片 ID 互斥。测试清单指纹与历史集群记录一致。
 - 用统一评估入口回载最佳 E1 checkpoint，六项 Flickr30K 测试指标与实验分支一致。
-- 已归档数据版本、清单指纹、训练设置和指标。 [机器可读结果](docs/flickr30k_results.json)
+- 已归档数据版本、清单指纹、训练设置和指标。 [机器可读结果](../experiments/flickr30k_results.json)
 
 ### 前期流程验证
 
@@ -69,4 +69,4 @@ CLIPS tokenizer 通过官方 `clips` 模块提供。依赖缺失直接报错，�
 
 ## 4. 实验覆盖范围
 
-本机 Flickr30K 对照使用一次固定的训练、验证和测试划分，以及一个随机种子。交叉验证和额外的数据或方法对照属于 [研究方案](PROJECT_PLAN_CLIP_WINOGROUND.md)中的扩展实验。
+本机微调使用固定的训练、验证和测试划分及一个随机种子。共享 PCA 在训练子集上以三折交叉验证选维，再使用同一独立测试划分检验。难负例对照来自历史集群实验。 [PCA 原始指标](../experiments/flickr30k_pca_cv_results.json) · [早期研究方案](../archive/PROJECT_PLAN_CLIP_WINOGROUND.md)

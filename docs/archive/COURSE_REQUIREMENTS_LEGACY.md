@@ -1,6 +1,6 @@
 # 历史记录：旧课程要求整理与 LanCE 设计选择
 
-> 本文件仅用于保留历史，不作为已核实的课程要求。其评分表、提交细则与方案专属任务未由本次用户提供的主题原文确认。当前依据见 `COURSE_REQUIREMENTS.md`。
+> 本文件仅用于保留历史，不作为已核实的课程要求。其评分表、提交细则与方案专属任务未由本次用户提供的主题原文确认。当前依据见[课程要求](../course/COURSE_REQUIREMENTS.md)。
 
 # CS5489 课程项目要求
 
@@ -273,7 +273,7 @@ ProjectGroup_[组号]_Code.zip
 
 ## 10. 项目当前文件
 
-- `PROJECT_PROPOSAL_LANCE_RETRIEVAL.md`：完整 Markdown 方案；
-- `output/pdf/CS5489_LanCE_Retrieval_Project_Proposal_CN.pdf`：正式 PDF；
-- `tools/build_project_proposal_pdf.py`：PDF 生成脚本。
+- [历史方案 Markdown](PROJECT_PROPOSAL_LANCE_RETRIEVAL.md)
+- [历史方案 PDF](CS5489_LanCE_Retrieval_Project_Proposal_CN.pdf)
+- [PDF 生成脚本](../../tools/build_project_proposal_pdf.py)
 

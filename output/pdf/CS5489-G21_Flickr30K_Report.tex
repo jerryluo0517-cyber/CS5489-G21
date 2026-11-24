@@ -1,7 +1,12 @@
-\documentclass[11pt,conference,letterpaper]{IEEEtran}
+\documentclass[11pt,letterpaper,onecolumn]{article}
+\usepackage[hmargin=1in,vmargin=0.85in]{geometry}
+\usepackage[skip=4pt plus 1pt,indent=1.5em]{parskip}
+\usepackage{indentfirst}
 \usepackage{amsmath,amssymb}
 \usepackage{booktabs}
 \usepackage{graphicx}
+\usepackage{float}
+\usepackage[font=small,labelfont=bf,width=0.9\linewidth]{caption}
 \usepackage{microtype}
 \usepackage{xcolor}
 \usepackage{xurl}
@@ -15,22 +20,25 @@
 \newcommand{\method}[1]{\textsc{#1}}
 \begin{document}
 
-\title{Image Retrieval with Natural Language\\
-CLIP Adaptation and PCA on Flickr30K}
 \hypersetup{pdftitle={CS5489-G21: Image Retrieval with Natural Language}}
 
-\author{\IEEEauthorblockA{CS5489-G21 \textbar{} Machine Learning: Algorithms and Applications\\
-City University of Hong Kong, 2026/27 Semester A}}
+\begin{center}
+{\LARGE\bfseries Image Retrieval with Natural Language\par}
+\vspace{0.35em}
+{\large CLIP Adaptation and PCA on Flickr30K\par}
+\vspace{0.65em}
+CS5489-G21 Course Project Report\\
+Machine Learning: Algorithms and Applications\\
+City University of Hong Kong, 2026/27 Semester A
+\end{center}
 
-\maketitle
-\thispagestyle{plain}
-\pagestyle{plain}
+\section*{Summary}
 
-\section{Abstract}
+We built a system that finds images from a written description and captions for a given image. Both searches use pretrained OpenAI CLIP features. We fine-tuned the text encoder while keeping the image encoder fixed. On the Flickr30K test set, the share of queries with a correct first result (Recall@1) rose from 59.34\% to 68.60\% for text-to-image search and from 78.50\% to 86.70\% for image-to-text search.
 
-We study bidirectional image--text retrieval on Flickr30K using OpenAI CLIP ViT-B/32. The zero-shot baseline (\method{E0}) ranks pairs by cosine similarity in the pretrained space. For text-tower adaptation (\method{E1}), we retain the pretrained image encoder, cache its features, and update the text encoder with the symmetric contrastive objective. A historical cluster comparison separately tests an additional spatial-relation margin loss (\method{E2}). In the local Apple MPS runs, \method{E1} improves held-out Recall@1 from 59.34\% to 68.60\% for text-to-image retrieval and from 78.50\% to 86.70\% for image-to-text retrieval, gains of 9.26 and 8.20 percentage points, respectively. In the cluster comparison, adding spatial hard negatives slightly improves Recall@5 and Recall@10 in both directions while reducing Recall@1. We also select a shared principal component analysis (PCA) dimension by three-fold cross-validation on a training subset. The selected 256-dimensional representation retains 93.09\% of development variance, yet held-out Recall@1 falls by 10.94 percentage points for text-to-image and 38.70 for image-to-text. The results support text-tower adaptation for first-rank retrieval on this benchmark and show why variance retention alone is an inadequate criterion for compressing a cross-modal retrieval space.
+Two additional experiments explored changes to the training objective and feature representation. In the archived cluster runs, spatial hard negatives gave small gains at Recall@5 and Recall@10 and lowered Recall@1. In a separate test on zero-shot features, shared PCA retained 93.09\% of development variance at 256 dimensions. That compression lowered Recall@1 by 10.94 percentage points for text-to-image search and 38.70 for image-to-text search.
 
-\section{Introduction and Problem Formulation}
+\section{Project Goals and Retrieval Task}
 \label{sec:problem}
 
 Natural-language image retrieval ranks a gallery using a text description as the query. The reverse task retrieves captions for an input image. A dual encoder makes both operations feasible with the same scoring function because a gallery can be encoded before a query arrives. CLIP learns a shared feature space through large-scale contrastive pretraining \cite{radford2021clip}. We use the published OpenAI checkpoint for zero-shot retrieval and as the starting point for supervised adaptation. Our project training uses paired Flickr30K photographs and descriptions to adapt the text side of the pretrained feature space.
@@ -39,7 +47,7 @@ Let the gallery contain \(M\) unique images \(x_1,\ldots,x_M\), with the five hu
 
 We address three questions. First, can a text encoder adapt CLIP to Flickr30K while the image encoder stays fixed? This tests whether the text side can use the available visual representation more effectively under the benchmark's caption and matching conventions. Second, how does a targeted spatial-relation margin loss affect first-rank success and recall at larger cutoffs? Third, does retaining most of the joint embedding variance preserve the ordering that cross-modal retrieval depends on?
 
-\section{Methodology and Theoretical Analysis}
+\section{Methods}
 \label{sec:methods}
 
 \subsection{CLIP contrastive pretraining}
@@ -104,7 +112,7 @@ Here \(n_v\) and \(n_t\) are the numbers of fitting images and captions. Equal m
 \end{equation}
 Using shared axes keeps image and text features comparable in one compressed space. L2 re-normalization allows cosine ranking by dot product. We evaluate \(d\in\{64,128,256\}\) and use the original 512-dimensional cosine embeddings as the reference. PCA optimizes a variance criterion on the development data. Relevance labels enter through the validation metric for selecting \(d\), rather than through the covariance fit.
 
-\section{Dataset, Exploration, and Experimental Setup}
+\section{Data and Experimental Setup}
 \label{sec:setup}
 
 \subsection{Dataset and provenance}
@@ -117,9 +125,9 @@ Annotators may describe different entities or events in the same photograph. We 
 
 We count whitespace-delimited words in the original descriptions before CLIP tokenization. The median is 11 words in each split, with an interquartile range of 9--15 words and a 95th percentile of 22 words. The means are 12.26 words for training, 12.45 for validation, and 12.34 for testing. Fig.~\ref{fig:caption-length} shows the distribution normalized within each split. These summaries indicate similar caption lengths across the three splits.
 
-\begin{figure}[!ht]
+\begin{figure}[H]
 \centering
-\includegraphics[width=\columnwidth]{flickr30k_caption_length_distribution.pdf}
+\includegraphics[width=0.68\linewidth]{flickr30k_caption_length_distribution.pdf}
 \caption{Length distributions for the original Flickr30K captions. Each bar gives the share of a split's captions in the labeled word-count interval. The final bin groups captions of 29 words or more. Training, validation, and test contain 145,000, 5,070, and 5,000 captions, respectively.}
 \label{fig:caption-length}
 \end{figure}
@@ -153,7 +161,7 @@ After selecting a dimension, we refit the transform on all 3,000 development ima
 
 Table~\ref{tab:validation} shows the fixed validation split. Both directions improve through epoch~3, which achieves the highest selection score among the recorded epochs. Table~\ref{tab:e1} presents the independent test comparison with the selected checkpoint. The improvements are largest at \Rone{}, with 9.26 pp for \TtoI{} and 8.20 pp for \ItoT. Both directions also improve at the higher cutoffs.
 
-\begin{table}[t]
+\begin{table}[H]
 \centering
 \caption{Local E1 validation history on the fixed validation split.}
 \label{tab:validation}
@@ -169,7 +177,7 @@ Epoch & \TtoI{} R@1 & \ItoT{} R@1 \\
 \end{tabular}
 \end{table}
 
-\begin{table}[t]
+\begin{table}[H]
 \centering
 \caption{Held-out Flickr30K retrieval for local E0 and E1. Change denotes E1 minus E0.}
 \label{tab:e1}
@@ -188,20 +196,20 @@ Direction & Metric & E0 & E1 & Change (pp) \\
 \end{tabular}
 \end{table}
 
-\begin{figure*}[t]
+Aggregate recall can hide turnover in the set of successful queries. Fig.~\ref{fig:transitions} pairs each query with itself across the two models. Among the 5,000 \TtoI{} queries, 744 change from miss to hit and 281 change from hit to miss, yielding 463 additional hits. Another 2,686 queries hit in both models and 1,289 miss in both. Among the 1,000 \ItoT{} queries, 120 change from miss to hit and 38 change from hit to miss. There are 747 hits in both models and 95 misses in both, yielding 82 additional hits overall.
+
+\begin{figure}[H]
 \centering
-\includegraphics[width=0.88\textwidth]{flickr30k_top1_transitions.png}
+\includegraphics[width=0.82\linewidth]{flickr30k_top1_transitions.png}
 \caption{Paired first-rank changes between local E0 and E1. Bar lengths show shares of queries in each direction. Labels show query counts. The left side denotes hits that become misses and the right side denotes misses that become hits.}
 \label{fig:transitions}
-\end{figure*}
-
-Aggregate recall can hide turnover in the set of successful queries. Fig.~\ref{fig:transitions} pairs each query with itself across the two models. Among the 5,000 \TtoI{} queries, 744 change from miss to hit and 281 change from hit to miss, yielding 463 additional hits. Another 2,686 queries hit in both models and 1,289 miss in both. Among the 1,000 \ItoT{} queries, 120 change from miss to hit and 38 change from hit to miss. There are 747 hits in both models and 95 misses in both, yielding 82 additional hits overall.
+\end{figure}
 
 \subsection{Historical hard-negative comparison}
 
 Table~\ref{tab:e2} compares \method{E1} and \method{E2} within the archived cluster evaluation. In \TtoI, \method{E2} changes R@1 by \(-0.06\) pp, R@5 by \(+0.16\) pp, and R@10 by \(+0.30\) pp. The corresponding \ItoT{} changes are \(-1.00\) pp, \(+0.20\) pp, and \(+0.10\) pp. The R@1 differences correspond to a net loss of three text queries and ten image queries at the first rank. These are descriptive differences from one training seed.
 
-\begin{table}[t]
+\begin{table}[H]
 \centering
 \caption{Historical cluster method comparison on the same Flickr30K test manifest. All scores are percentages.}
 \label{tab:e2}
@@ -222,7 +230,7 @@ E2 & \ItoT & 85.70 & 97.00 & 99.00 \\
 
 Table~\ref{tab:cv} reports cross-validation. The mean directional \Rone{} improves as more components are retained. Of the compressed conditions, the 256-dimensional representation performs best at \(44.60\%\pm0.77\) pp. The original 512-dimensional representation is stronger at \(70.84\%\pm0.62\) pp.
 
-\begin{table}[t]
+\begin{table}[H]
 \centering
 \caption{PCA selection on 3,000 development images. The score averages directional R@1 values. Variability is the sample standard deviation across folds.}
 \label{tab:cv}
@@ -238,7 +246,7 @@ Shared PCA 256-D (selected) & 44.60\% & 0.77 \\
 \end{tabular}
 \end{table}
 
-\begin{table}[t]
+\begin{table}[H]
 \centering
 \caption{Held-out retrieval with the original and PCA-compressed E0 features. All scores are percentages. The 256-D projection retains 93.09\% of explained development variance.}
 \label{tab:pca}
@@ -257,7 +265,7 @@ Shared PCA 256-D & \ItoT & 39.80 & 62.90 & 73.30 \\
 
 On the independent test gallery, the original condition reproduces the six \method{E0} metrics in Table~\ref{tab:e1}. The selected projection retains 93.09\% of the development variance and uses half as many feature dimensions. Nevertheless, \TtoI{} R@1 falls by 10.94 pp and \ItoT{} R@1 by 38.70 pp, and both directions show lower R@5 and R@10. Table~\ref{tab:pca} reports the full comparison. It tests the effect of the complete shared centering, projection, and re-normalization pipeline.
 
-\section{Discussion, Failure Analysis, and Limitations}
+\section{Discussion and Limitations}
 \label{sec:discussion}
 
 \subsection{Text adaptation yields the largest gains at rank one}
@@ -309,7 +317,7 @@ The local \method{E1} result is based on a single fixed split and seed 5489. Can
 
 The Flickr30K measurements characterize ranking under the supplied image-level annotations. They cannot establish general visual reasoning or the transfer of the same fine-tuning hyperparameters across domains. Image-ID disjointness establishes independence from the project fine-tuning set. The web data used to pretrain the published checkpoint are outside the scope of this overlap check.
 
-\section{System Architecture, Engineering, and Reproducibility}
+\section{Implementation and Reproducibility}
 \label{sec:engineering}
 
 The repository implements inference and evaluation under \path{src/clip_retrieval/} \cite{project}. The data loader reads the manifest, deduplicates image inputs, and retains the image ID associated with each caption. The model loader resolves the checkpoint, tokenizer, and preprocessing. At query time, the encoder maps an input description or image to one normalized vector. The system scores it against the encoded gallery, sorts the scores in descending order, and maps the leading indices to image paths or captions. The same scoring and relevance functions evaluate both directions. The evaluator supports median rank and mean average precision in addition to recall. A separate module implements Winoground's paired Text, Image, and Group scoring \cite{thrush2022winoground}.
@@ -318,15 +326,15 @@ A YAML configuration controls paths, models, devices, and evaluation parameters.
 
 The setup script \path{scripts/setup_project.py} installs the evaluation environment. The main evaluator loads the complete \method{E1} checkpoint and reproduced all six local test recalls computed by the archived evaluator. The main branch also provides the PCA cross-validation script, result JSON files, and paired rank-change figure \cite{project}. The archived experiment revision contains the training script \path{train_plain.py} and the standalone Gradio application \path{app.py}. They reside in \path{cs5489_sanitized/project/} in that revision. The application exposes both search directions for local use \cite{cluster}. The main repository recorded 49 passing pytest tests and a passing Ruff check. Fixture-based smoke tests verify the execution paths separately from the Flickr30K benchmark.
 
-\section{Conclusion and Team Contributions}
+\section{Conclusion}
 \label{sec:conclusion}
 
 The pretrained CLIP space supports bidirectional retrieval with one cosine scoring function. In the local comparison with 512-dimensional features, plain text-tower adaptation improved all six held-out recalls over zero-shot CLIP. It raised R@1 by 9.26 pp for text-to-image and 8.20 pp for image-to-text. In the archived cluster comparison, adding the spatial-relation margin left text-to-image R@1 nearly unchanged and reduced image-to-text R@1 by 1.00 pp, with small gains at deeper cutoffs. In a separate comparison on zero-shot CLIP features, the shared 256-dimensional PCA projection retained 93.09\% of development variance and reduced held-out recall at every cutoff compared with the original 512-dimensional space.
 
-\subsection{Team contributions}
+\subsection*{Team contributions}
 
 \begin{center}
-\begin{tabular*}{\columnwidth}{@{}l l @{\extracolsep{\fill}} p{0.38\columnwidth} r@{}}
+\begin{tabular*}{\linewidth}{@{}l l @{\extracolsep{\fill}} p{0.38\linewidth} r@{}}
 \toprule
 Name & EID & Contribution & Share \\
 \midrule
@@ -376,8 +384,9 @@ T. Thrush \emph{et al.}, \textquotedblleft Winoground: Probing vision and langua
 
 \end{thebibliography}
 
-\appendices
-\section{Manifest Identity and Reproduction Commands}
+\clearpage
+\appendix
+\section{Data and Reproduction Commands}
 
 The held-out Flickr30K manifest SHA-256 is
 \begin{quote}\footnotesize\ttfamily
@@ -389,14 +398,14 @@ The pinned mirror revision is
 4e67dafc9f603fe99c42\\
 776c9c3e199d993c7872
 \end{quote}
-Both IDs are shown on two lines. The manifest and checkpoint digests are stored in
-\path{docs/flickr30k_results.json}. The PCA fold and test records are in
-\path{docs/flickr30k_pca_cv_results.json}.
+Both IDs are shown on two lines. In the current repository layout,
+\path{docs/experiments/} contains the manifest and checkpoint digests in
+\path{flickr30k_results.json} and the PCA fold and test records in
+\path{flickr30k_pca_cv_results.json}.
 
-\noindent\begin{minipage}{\columnwidth}
 Use the archived project environment with the pinned manifests \path{data/flickr30k/train.json}, \path{data/flickr30k/validation.json}, and \path{data/flickr30k/test.json} and their referenced images. The local report records PyTorch 2.14.1, OpenCLIP 4.2.2, and Pillow 12.3.0. From \path{cs5489_sanitized/project/}, the following commands run the local protocol on Apple MPS and rebuild evaluation embeddings.
 
-{\footnotesize
+{\small
 \begin{verbatim}
 export CS5489_RUN_DIR="$PWD/runs/flickr30k"
 checkpoint="$CS5489_RUN_DIR/checkpoints/\
@@ -414,7 +423,7 @@ python baseline.py flickr --device mps \
 
 The main repository setup installs the evaluation and feature comparison utilities. From its repository root, point the PCA script at the experiment directory containing the prepared Flickr30K assets.
 
-{\footnotesize
+{\small
 \begin{verbatim}
 python scripts/setup_project.py
 .venv/bin/python scripts/flickr30k_pca_cv.py \
@@ -424,7 +433,5 @@ python scripts/setup_project.py
   --output output/flickr30k-pca.json
 \end{verbatim}
 }
-
-\end{minipage}
 
 \end{document}

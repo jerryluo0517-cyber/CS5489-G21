@@ -1,8 +1,8 @@
 # 项目方案：CLIP 双向检索、轻量适配与组合性分析
 
-> 更新：2026-11-15；依据用户提供的主题原文及 Course Project Rubric (1)。
+> 2026-11-15 阶段方案，依据当时的课程主题及 Course Project Rubric (1)。目前完成情况见[项目状态](../project/PROJECT_STATUS.md)。
 >
-> 冻结模型的统一加载与检索／Winoground 评估接口已实现，模型保持冻结。下一阶段开展正式数据与外部权重评估，再增加训练；训练实验及概念融合尚未实现。当前验证范围见 `PROJECT_STATUS.md`。
+> 当时已实现冻结模型的统一加载与检索／Winoground 评估接口，下一阶段计划开展正式数据与外部权重评估，再增加训练。
 
 ## 1. 目标与范围
 
@@ -158,7 +158,7 @@ E4 对照验收范围：
 
 ## 9. 依据与已知状态
 
-- [课程主题与已确认要求](COURSE_REQUIREMENTS.md)、[用户提供的评分表整理](COURSE_RUBRIC.md)。
+- [课程主题与已确认要求](../course/COURSE_REQUIREMENTS.md)、[用户提供的评分表整理](../course/COURSE_RUBRIC.md)。
 - [CLIP 论文](https://arxiv.org/pdf/2103.00020)：模型与对比学习、附录 E.1 检索实验。
 - [Winoground 论文](https://arxiv.org/html/2204.03162)：组合性任务、指标与 CLIP 基线。
 - [Winoground 官方数据与评估示例](https://huggingface.co/datasets/facebook/winoground/blob/main/README.md)。

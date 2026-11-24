@@ -1,5 +1,7 @@
 # Minimal CLIP Retrieval Baseline
 
+This record documents the initial eight-image pipeline check. The held-out benchmark results are in the [Flickr30K experiment report](FLICKR30K_REPORT.md).
+
 ## What was run
 
 A minimal bidirectional image-text retrieval pipeline using:
@@ -14,7 +16,7 @@ A minimal bidirectional image-text retrieval pipeline using:
 
 ## Command
 
-From the `Project` directory:
+From the repository root:
 
 ```bash
 ./scripts/setup_environment.sh

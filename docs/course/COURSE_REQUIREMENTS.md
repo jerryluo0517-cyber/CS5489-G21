@@ -47,6 +47,6 @@
 
 用户已经提供详细评分表，已整理到 [COURSE_RUBRIC.md](COURSE_RUBRIC.md)，原先“没有评分依据”的状态已更新。
 
-截止日期、报告格式、视频时长/平台、代码包命名和贡献声明细则仍未由本次主题原文及评分表确认。旧记录中的 2026-12-01 23:59 HKT、5 分钟 Panopto 等信息保留在 `COURSE_REQUIREMENTS_LEGACY.md`，待原始提交说明核验。旧评分表的总分分布与本次提供的一致，但旧文档将具体方法写入评分项的部分仍是原方案映射，不是教师指定方法。
+截止日期、报告格式、视频时长/平台、代码包命名和贡献声明细则仍未由本次主题原文及评分表确认。2026-12-01 23:59 HKT、5 分钟 Panopto 等信息来自待核验的[旧课程记录](../archive/COURSE_REQUIREMENTS_LEGACY.md)。旧评分表的总分分布与本次提供的一致，但旧文档将具体方法写入评分项的部分仍是原方案映射，不是教师指定方法。
 
-当前调整建议见 [PROJECT_PLAN_CLIP_WINOGROUND.md](PROJECT_PLAN_CLIP_WINOGROUND.md)。
+执行进度见[项目状态](../project/PROJECT_STATUS.md)，早期路线见 [CLIP 与 Winoground 研究方案](../archive/PROJECT_PLAN_CLIP_WINOGROUND.md)。

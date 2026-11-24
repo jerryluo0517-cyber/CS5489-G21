@@ -9,6 +9,7 @@ __pycache__/
 data/
 checkpoints/
 .local/
+/tmp/
 configs/local.yaml
 
 output/*
@@ -16,4 +17,3 @@ output/*
 !output/minimal_clip/metrics.json
 !output/minimal_clip/retrieval_grid.jpg
 !output/pdf/
-!output/pdf/CS5489_LanCE_Retrieval_Project_Proposal_CN.pdf
