@@ -3,7 +3,7 @@ requires = ["setuptools>=70"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "cs5489-lance-retrieval"
+name = "cs5489-g21"
 version = "0.1.0"
 description = "Readable frozen CLIP-family retrieval and Winoground evaluation"
 requires-python = ">=3.11"

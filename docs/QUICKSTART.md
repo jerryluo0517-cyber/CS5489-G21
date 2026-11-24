@@ -1,4 +1,4 @@
-# 新环境安装与正式评估准备
+# CS5489-G21 安装与评估指南
 
 项目提供冻结模型的加载、检索、Winoground 评分和实验记录。图片、数据集与大型权重不随 Git 仓库分发。
 
@@ -7,8 +7,8 @@
 使用 Python 3.11 或更新版本，建议 3.12。系统 Python 和 Git 需要预先安装；脚本不会安装系统软件或修改 GPU 驱动。
 
 ```bash
-git clone https://github.com/jerryluo0517-cyber/CS5489-LanCE-Retrieval.git
-cd CS5489-LanCE-Retrieval
+git clone https://github.com/jerryluo0517-cyber/CS5489-G21.git
+cd CS5489-G21
 python3 scripts/setup_project.py
 ```
 
@@ -102,8 +102,8 @@ pairs:
 Colab 可以使用与本机相同的代码，在单元格中执行：
 
 ```python
-!git clone https://github.com/jerryluo0517-cyber/CS5489-LanCE-Retrieval.git
-%cd /content/CS5489-LanCE-Retrieval
+!git clone https://github.com/jerryluo0517-cyber/CS5489-G21.git
+%cd /content/CS5489-G21
 !python scripts/setup_project.py --inplace
 ```
 

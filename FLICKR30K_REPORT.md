@@ -1,4 +1,4 @@
-# 基于 CLIP 的 Flickr30K 双向检索实验报告
+# CS5489-G21：Flickr30K 双向检索实验报告
 
 ## 报告摘要
 
@@ -14,7 +14,7 @@
 - **空间关系难负例**。历史集群实验用“上方”替换“下方”之类的方式，生成用词相近、关系相反的描述作为训练负例。与同一集群实验中的普通微调相比，两个方向在前 5 名或前 10 名内找到正确结果的比例都略有上升，首位命中率下降。
 - **共享 PCA 降维**。在训练子集上用三折交叉验证选出 256 维，将原始 CLIP 的 512 维特征压缩一半。降维保留了开发集 93.09% 的方差，文本搜图和图片搜描述的测试 R@1 分别下降 10.94 和 38.70 个百分点。保留整体方差也可能丢失区分相似候选的细节。
 
-以 Flickr30K 的首位命中率为目标，实验结果支持对文本编码器做普通微调，并保留 512 维特征。微调结果基于一个固定划分和一个随机种子，结论适用于本次评估。 [英文课程报告（PDF）](output/pdf/CS5489_Flickr30K_Report_Draft.pdf)
+以 Flickr30K 的首位命中率为目标，实验结果支持对文本编码器做普通微调，并保留 512 维特征。微调结果基于一个固定划分和一个随机种子，结论适用于本次评估。 [英文课程报告（PDF）](output/pdf/CS5489-G21_Flickr30K_Report.pdf)
 
 ## 对比预训练与检索
 
@@ -69,7 +69,7 @@ CLIP 使用图像编码器和文本编码器分别提取特征。预训练时，
 
 ## 空间关系难负例对照
 
-历史集群实验在同一 Flickr30K 测试清单上比较普通微调和加入空间关系难负例的微调。E2 在双向对比损失之外，加上区分正确描述与空间关系反转描述的边际损失。下表两行均来自同一套集群评估。 [集群实验记录](https://github.com/jerryluo0517-cyber/CS5489-LanCE-Retrieval/blob/8809f0e753c03579b738243e9eb73cac72d3e41e/cs5489_sanitized/project/%E5%85%A8%E9%87%8F%E5%AE%9E%E9%AA%8C%E5%AF%B9%E6%AF%94.md)
+历史集群实验在同一 Flickr30K 测试清单上比较普通微调和加入空间关系难负例的微调。E2 在双向对比损失之外，加上区分正确描述与空间关系反转描述的边际损失。下表两行均来自同一套集群评估。 [集群实验记录](https://github.com/jerryluo0517-cyber/CS5489-G21/blob/8809f0e753c03579b738243e9eb73cac72d3e41e/cs5489_sanitized/project/%E5%85%A8%E9%87%8F%E5%AE%9E%E9%AA%8C%E5%AF%B9%E6%AF%94.md)
 
 | 方法 | 文本搜图 R@1 / R@5 / R@10 | 图搜描述 R@1 / R@5 / R@10 |
 |---|---:|---:|
@@ -100,7 +100,7 @@ E2 的双向 R@5 和 R@10 略升，R@1 分别下降 0.06 和 1.00 个百分点�
 
 ## 复现步骤
 
-微调使用实验分支的 `train_plain.py`，本次运行在 Apple MPS，使用 Python 3.12.10、PyTorch 2.14.1 和 OpenCLIP 4.2.2。数据提取保留原始 Parquet 的图像输入，并按实验脚本转为 RGB、以 JPEG quality 95 保存。预览接口提供的图像像素和原始分片不同，正式结果使用原始分片。本次测试清单 SHA-256 与集群历史记录一致。 [微调与评估源码](https://github.com/jerryluo0517-cyber/CS5489-LanCE-Retrieval/tree/8809f0e753c03579b738243e9eb73cac72d3e41e/cs5489_sanitized/project)
+微调使用实验分支的 `train_plain.py`，本次运行在 Apple MPS，使用 Python 3.12.10、PyTorch 2.14.1 和 OpenCLIP 4.2.2。数据提取保留原始 Parquet 的图像输入，并按实验脚本转为 RGB、以 JPEG quality 95 保存。预览接口提供的图像像素和原始分片不同，正式结果使用原始分片。本次测试清单 SHA-256 与集群历史记录一致。 [微调与评估源码](https://github.com/jerryluo0517-cyber/CS5489-G21/tree/8809f0e753c03579b738243e9eb73cac72d3e41e/cs5489_sanitized/project)
 
 在上述源码的 `cs5489_sanitized/project/` 下配置依赖，并准备 `data/flickr30k/{train,validation,test}.json` 及其中引用的图片。以下命令将 E0 和 E1 输出到同一个新运行目录，并重建评估特征。
 

@@ -1,8 +1,8 @@
-# CS5489：基于 CLIP 的自然语言图像检索
+# CS5489-G21：基于 CLIP 的自然语言图像检索
 
 本项目使用预训练 CLIP 将图像和自然语言描述映射到同一特征空间，通过余弦相似度实现双向检索。Flickr30K 实验比较了原始 CLIP 和冻结图像编码器、微调文本编码器后的模型。
 
-[报告摘要](FLICKR30K_REPORT.md#报告摘要) · [完整实验记录](FLICKR30K_REPORT.md) · [英文课程报告（PDF）](output/pdf/CS5489_Flickr30K_Report_Draft.pdf) · [LaTeX 源稿](output/pdf/CS5489_Flickr30K_Report_Draft.tex)
+[报告摘要](FLICKR30K_REPORT.md#报告摘要) · [完整实验记录](FLICKR30K_REPORT.md) · [英文课程报告（PDF）](output/pdf/CS5489-G21_Flickr30K_Report.pdf) · [LaTeX 源稿](output/pdf/CS5489-G21_Flickr30K_Report.tex)
 
 ## 功能
 
@@ -37,8 +37,8 @@ flowchart LR
 **个人电脑**：先安装 Python 3.11+（建议 3.12）与 Git，然后执行：
 
 ```bash
-git clone https://github.com/jerryluo0517-cyber/CS5489-LanCE-Retrieval.git
-cd CS5489-LanCE-Retrieval
+git clone https://github.com/jerryluo0517-cyber/CS5489-G21.git
+cd CS5489-G21
 python3 scripts/setup_project.py
 ```
 
@@ -47,8 +47,8 @@ Windows 在项目目录使用 `py -3.12 scripts/setup_project.py`。
 **Colab**：在笔记本单元格执行：
 
 ```python
-!git clone https://github.com/jerryluo0517-cyber/CS5489-LanCE-Retrieval.git
-%cd /content/CS5489-LanCE-Retrieval
+!git clone https://github.com/jerryluo0517-cyber/CS5489-G21.git
+%cd /content/CS5489-G21
 !python scripts/setup_project.py --inplace
 ```
 

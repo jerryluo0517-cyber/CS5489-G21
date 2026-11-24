@@ -1,4 +1,4 @@
-# 项目当前进度
+# CS5489-G21 项目进度
 
 2026 年 11 月 20 日完成 Flickr30K 全量微调、独立测试和本机双向检索演示。主分支的评估入口已复核两套权重的测试指标。 [Flickr30K 实验报告](FLICKR30K_REPORT.md)
 
@@ -19,7 +19,7 @@
 | Flickr30K 文本编码器微调 | 已完成 | 通过实验分支脚本训练 3 轮，按独立验证划分选权重 |
 | 本地 Gradio 双向检索 | 已验证 | 原始 CLIP 支持文字搜图和上传图片搜描述 |
 
-主分支提供模型加载、冻结特征提取和评估。训练使用 [实验分支的微调脚本](https://github.com/jerryluo0517-cyber/CS5489-LanCE-Retrieval/blob/8809f0e753c03579b738243e9eb73cac72d3e41e/cs5489_sanitized/project/train_plain.py)。
+主分支提供模型加载、冻结特征提取和评估。训练使用 [实验分支的微调脚本](https://github.com/jerryluo0517-cyber/CS5489-G21/blob/8809f0e753c03579b738243e9eb73cac72d3e41e/cs5489_sanitized/project/train_plain.py)。
 
 ## 2. 评估代码
 
