@@ -16,7 +16,7 @@ Two additional experiments explored changes to the training objective and featur
 
 Natural-language image retrieval ranks a gallery using a text description as the query. The reverse task retrieves captions for an input image. A dual encoder makes both operations feasible with the same scoring function because a gallery can be encoded before a query arrives. CLIP learns a shared feature space through large-scale contrastive pretraining [1]. We use the published OpenAI checkpoint for zero-shot retrieval and as the starting point for supervised adaptation. Our project training uses paired Flickr30K photographs and descriptions to adapt the text side of the pretrained feature space.
 
-Let the gallery contain $M$ unique images $x_1,\ldots,x_M$, with the five human-written captions for image $i$ denoted by $C_i=\{c_{i1},\ldots,c_{i5}\}$. The ground truth for a text-to-image (T2I) query $c_{ij}$ is the associated image $x_i$. For an image-to-text (I2T) query $x_i$, all five captions in $C_i$ are relevant. The system encodes each gallery image once and retains the link from each caption to its image ID. The same image–caption similarity matrix serves both directions. T2I ranks a column of image scores given a caption, and I2T ranks a row of caption scores given an image.
+Let the gallery contain $`M`$ unique images $`x_1,\ldots,x_M`$, with the five human-written captions for image $`i`$ denoted by $`C_i=\{c_{i1},\ldots,c_{i5}\}`$. The ground truth for a text-to-image (T2I) query $`c_{ij}`$ is the associated image $`x_i`$. For an image-to-text (I2T) query $`x_i`$, all five captions in $`C_i`$ are relevant. The system encodes each gallery image once and retains the link from each caption to its image ID. The same image–caption similarity matrix serves both directions. T2I ranks a column of image scores given a caption, and I2T ranks a row of caption scores given an image.
 
 We address three questions. First, can a text encoder adapt CLIP to Flickr30K while the image encoder stays fixed? This tests whether the text side can use the available visual representation more effectively under the benchmark's caption and matching conventions. Second, how does a targeted spatial-relation margin loss affect first-rank success and recall at larger cutoffs? Third, does retaining most of the joint embedding variance preserve the ordering that cross-modal retrieval depends on?
 
@@ -26,37 +26,25 @@ We address three questions. First, can a text encoder adapt CLIP to Flickr30K wh
 
 The original CLIP study jointly trained the image and text encoders with 400 million image–text pairs collected from the web [1]. The supervision comes from the observed pairings. A single caption can describe several objects, attributes, or actions, so a batch of paired descriptions can teach the model to associate visual features with many kinds of language without a predefined set of object classes.
 
-Given a minibatch of $N$ matched image–caption pairs $\{(x_i,c_i)\}_{i=1}^{N}$, an image encoder $f_\theta$ and a text encoder $g_\phi$ produce embeddings in a common feature space. Their normalized outputs are
+Given a minibatch of $`N`$ matched image–caption pairs $`\{(x_i,c_i)\}_{i=1}^{N}`$, an image encoder $`f_\theta`$ and a text encoder $`g_\phi`$ produce embeddings in a common feature space. Their normalized outputs are
 
-$$
-v_i=\frac{f_\theta(x_i)}{\lVert f_\theta(x_i)\rVert_2},
-  \qquad
-  t_i=\frac{g_\phi(c_i)}{\lVert g_\phi(c_i)\rVert_2}.
-\tag{1}
-$$
+```math
+v_i=\frac{f_\theta(x_i)}{\lVert f_\theta(x_i)\rVert_2}, \qquad t_i=\frac{g_\phi(c_i)}{\lVert g_\phi(c_i)\rVert_2}. \tag{1}
+```
 
-The $N\times N$ logit matrix $S$ has entries
+The $`N\times N`$ logit matrix $`S`$ has entries
 
-$$
-S_{ij}=\alpha v_i^\top t_j,\qquad
-  \alpha=\exp(s)=1/\tau,
-\tag{2}
-$$
+```math
+S_{ij}=\alpha v_i^\top t_j,\qquad \alpha=\exp(s)=1/\tau, \tag{2}
+```
 
-where $s$ is a learnable logit-scale parameter and $\tau$ is the corresponding temperature. Normalization makes the unscaled dot product a cosine score. A larger scale sharpens the softmax over candidates and changes the gradients even when the order of the raw similarities stays fixed. A common positive scale has no effect on an inference-time ranking.
+where $`s`$ is a learnable logit-scale parameter and $`\tau`$ is the corresponding temperature. Normalization makes the unscaled dot product a cosine score. A larger scale sharpens the softmax over candidates and changes the gradients even when the order of the raw similarities stays fixed. A common positive scale has no effect on an inference-time ranking.
 
 The diagonal entries correspond to annotated matches. The remaining entries provide in-batch negatives. The symmetric cross-entropy objective is
 
-$$
-\begin{aligned}
-  \mathcal L_{\mathrm{CLIP}} =
-  -\frac{1}{2N}\sum_{i=1}^{N}\Bigg[
-    &\log\frac{\exp S_{ii}}{\sum_{j=1}^{N}\exp S_{ij}}\\
-    +{}&\log\frac{\exp S_{ii}}{\sum_{j=1}^{N}\exp S_{ji}}
-  \Bigg].
-\end{aligned}
-\tag{3}
-$$
+```math
+\mathcal L_{\mathrm{CLIP}} = -\frac{1}{2N}\sum_{i=1}^{N}\Bigg[ \log\frac{\exp S_{ii}}{\sum_{j=1}^{N}\exp S_{ij}} +\log\frac{\exp S_{ii}}{\sum_{j=1}^{N}\exp S_{ji}} \Bigg]. \tag{3}
+```
 
 The first term trains image-to-text matching and the second trains text-to-image matching. Each denominator compares one annotated match with alternatives from the same batch. In either softmax, an off-diagonal logit with a large probability contributes a larger gradient than an easily rejected negative. If two descriptions are plausible for the same photograph, an off-diagonal pair can still be penalized because the supervision follows the observed pairings. At inference the encoders map a new query and its candidates into the same learned space, where their relative cosine scores determine the ranking.
 
@@ -70,36 +58,29 @@ Freezing the vision tower preserves the image features and removes vision backpr
 
 ### Spatial-relation hard-negative loss
 
-E2 adds a margin loss for captions with an eligible spatial expression. From a positive caption $c_i$, the training script creates a minimally edited caption $c_i^{-}$ by reversing a spatial relation, such as above and below. Let $t_i^{-}$ denote the normalized embedding of the edited caption and let $H$ be the set of eligible examples in the batch. The additional term for that set is
+E2 adds a margin loss for captions with an eligible spatial expression. From a positive caption $`c_i`$, the training script creates a minimally edited caption $`c_i^{-}`$ by reversing a spatial relation, such as above and below. Let $`t_i^{-}`$ denote the normalized embedding of the edited caption and let $`H`$ be the set of eligible examples in the batch. The additional term for that set is
 
-$$
-\mathcal L_{\mathrm{margin}}=
-  \frac{1}{|H|}\sum_{i\in H}
-    [m-v_i^\top t_i+v_i^\top t_i^{-}]_+,
-\tag{4}
-$$
+```math
+\mathcal L_{\mathrm{margin}}= \frac{1}{|H|}\sum_{i\in H} [m-v_i^\top t_i+v_i^\top t_i^{-}]_+, \tag{4}
+```
 
-where $[a]_+=\max(a,0)$ and $m$ is the margin. The model minimizes $\mathcal L_{\mathrm{CLIP}}+\lambda\mathcal L_{\mathrm{margin}}$, with $\lambda$ weighting the additional term. Batches without an eligible caption use the base objective. A small relation edit preserves most of the wording and the named entities. The margin term therefore encourages the model to use the changed relation when scoring the two captions. A rule-generated negative can be ambiguous when the original caption or relation has multiple plausible readings [3].
+where $`[a]_+=\max(a,0)`$ and $`m`$ is the margin. The model minimizes $`\mathcal L_{\mathrm{CLIP}}+\lambda\mathcal L_{\mathrm{margin}}`$, with $`\lambda`$ weighting the additional term. Batches without an eligible caption use the base objective. A small relation edit preserves most of the wording and the named entities. The margin term therefore encourages the model to use the changed relation when scoring the two captions. A rule-generated negative can be ambiguous when the original caption or relation has multiple plausible readings [3].
 
 ### Shared PCA for image and text features
 
-The compression experiment uses E0 features. Let $\overline v$ and $\overline t$ be the image and caption means in the fitting partition. We define a shared mean $\mu=(\overline v+\overline t)/2$, then form a covariance with equal weight for each modality,
+The compression experiment uses E0 features. Let $`\overline v`$ and $`\overline t`$ be the image and caption means in the fitting partition. We define a shared mean $`\mu=(\overline v+\overline t)/2`$, then form a covariance with equal weight for each modality,
 
-$$
-\Sigma=\frac{1}{2n_v}\sum_{i=1}^{n_v}(v_i-\mu)(v_i-\mu)^\top
-       +\frac{1}{2n_t}\sum_{j=1}^{n_t}(t_j-\mu)(t_j-\mu)^\top.
-\tag{5}
-$$
+```math
+\Sigma=\frac{1}{2n_v}\sum_{i=1}^{n_v}(v_i-\mu)(v_i-\mu)^\top +\frac{1}{2n_t}\sum_{j=1}^{n_t}(t_j-\mu)(t_j-\mu)^\top. \tag{5}
+```
 
-Here $n_v$ and $n_t$ are the numbers of fitting images and captions. Equal modality weights give the caption cloud the same total weight as the image cloud even though there are five descriptions for each image. Let $U_d$ contain the leading $d$ eigenvectors of $\Sigma$. Both modalities use the same transformed feature,
+Here $`n_v`$ and $`n_t`$ are the numbers of fitting images and captions. Equal modality weights give the caption cloud the same total weight as the image cloud even though there are five descriptions for each image. Let $`U_d`$ contain the leading $`d`$ eigenvectors of $`\Sigma`$. Both modalities use the same transformed feature,
 
-$$
-p_d(z)=\frac{U_d^\top(z-\mu)}
-  {\lVert U_d^\top(z-\mu)\rVert_2}.
-\tag{6}
-$$
+```math
+p_d(z)=\frac{U_d^\top(z-\mu)} {\lVert U_d^\top(z-\mu)\rVert_2}. \tag{6}
+```
 
-Using shared axes keeps image and text features comparable in one compressed space. L2 re-normalization allows cosine ranking by dot product. We evaluate $d\in\{64,128,256\}$ and use the original 512-dimensional cosine embeddings as the reference. PCA optimizes a variance criterion on the development data. Relevance labels enter through the validation metric for selecting $d$, rather than through the covariance fit.
+Using shared axes keeps image and text features comparable in one compressed space. L2 re-normalization allows cosine ranking by dot product. We evaluate $`d\in\{64,128,256\}`$ and use the original 512-dimensional cosine embeddings as the reference. PCA optimizes a variance criterion on the development data. Relevance labels enter through the validation metric for selecting $`d`$, rather than through the covariance fit.
 
 ## Data and Experimental Setup
 
@@ -119,22 +100,21 @@ We count whitespace-delimited words in the original descriptions before CLIP tok
 
 ### Evaluation protocol
 
-We evaluate both directions at $K\in\{1,5,10\}$. For query $q$, let $r_q$ be the rank of its most highly ranked labeled positive. Over the query set $Q$, we compute
+We evaluate both directions at $`K\in\{1,5,10\}`$. For query $`q`$, let $`r_q`$ be the rank of its most highly ranked labeled positive. Over the query set $`Q`$, we compute
 
-$$
-\mathrm{R@}K=\frac{1}{|Q|}\sum_{q\in Q}\mathbf{1}[r_q\le K].
-\tag{7}
-$$
+```math
+\mathrm{R@}K=\frac{1}{|Q|}\sum_{q\in Q}\mathbf{1}[r_q\le K]. \tag{7}
+```
 
-T2I evaluates the 5,000 caption queries over a gallery of 1,000 images. I2T evaluates the 1,000 image queries over 5,000 captions. In the latter task a top-$K$ list succeeds when it contains at least one of the image's annotated captions. R@1 is the fraction of queries for which the first result is labeled relevant. This definition distinguishes the metric from a fraction of all relevant captions recovered.
+T2I evaluates the 5,000 caption queries over a gallery of 1,000 images. I2T evaluates the 1,000 image queries over 5,000 captions. In the latter task a top-$`K`$ list succeeds when it contains at least one of the image's annotated captions. R@1 is the fraction of queries for which the first result is labeled relevant. This definition distinguishes the metric from a fraction of all relevant captions recovered.
 
 Comparisons within each protocol share the candidate pool, manifest ordering, preprocessing, and tokenizer. Scores are sorted in descending order with stable handling of ties. Recall at the listed cutoffs measures whether a user can find a reference match in the first result or within a short list.
 
 ### Local training and checkpoint selection
 
-The local E0 and E1 evaluations use Apple MPS. E1 uses AdamW with learning rate $10^{-5}$, weight decay $0.01$, batch size 64, and seed 5489. It runs for three epochs, sampling one caption per image per batch. The training log records approximately 1,106 seconds after image encoding. We begin with the epoch-zero validation result and select the checkpoint with the largest sum of validation T2I and I2T R@1. The selected checkpoint is from epoch 3. The fixed test split supplies the final comparison of the selected checkpoint with E0.
+The local E0 and E1 evaluations use Apple MPS. E1 uses AdamW with learning rate $`10^{-5}`$, weight decay $`0.01`$, batch size 64, and seed 5489. It runs for three epochs, sampling one caption per image per batch. The training log records approximately 1,106 seconds after image encoding. We begin with the epoch-zero validation result and select the checkpoint with the largest sum of validation T2I and I2T R@1. The selected checkpoint is from epoch 3. The fixed test split supplies the final comparison of the selected checkpoint with E0.
 
-The archived comparison uses two CUDA runs with the same pretrained model, training and validation split sizes, learning rate, batch size, seed, and three-epoch schedule [3]. Both runs select epoch 3. The hard-negative run enables the margin term with $m=0.10$ and $\lambda=0.50$. Both checkpoints were evaluated on the same test manifest. We compare E2 with the E1 checkpoint from the cluster protocol.
+The archived comparison uses two CUDA runs with the same pretrained model, training and validation split sizes, learning rate, batch size, seed, and three-epoch schedule [3]. Both runs select epoch 3. The hard-negative run enables the margin term with $`m=0.10`$ and $`\lambda=0.50`$. Both checkpoints were evaluated on the same test manifest. We compare E2 with the E1 checkpoint from the cluster protocol.
 
 ### Three-fold PCA model selection
 
@@ -176,7 +156,7 @@ Aggregate recall can hide turnover in the set of successful queries. Fig. 2 pair
 
 ### Historical hard-negative comparison
 
-Table 3 compares E1 and E2 within the archived cluster evaluation. In T2I, E2 changes R@1 by $-0.06$ pp, R@5 by $+0.16$ pp, and R@10 by $+0.30$ pp. The corresponding I2T changes are $-1.00$ pp, $+0.20$ pp, and $+0.10$ pp. The R@1 differences correspond to a net loss of three text queries and ten image queries at the first rank. These are descriptive differences from one training seed.
+Table 3 compares E1 and E2 within the archived cluster evaluation. In T2I, E2 changes R@1 by $`-0.06`$ pp, R@5 by $`+0.16`$ pp, and R@10 by $`+0.30`$ pp. The corresponding I2T changes are $`-1.00`$ pp, $`+0.20`$ pp, and $`+0.10`$ pp. The R@1 differences correspond to a net loss of three text queries and ten image queries at the first rank. These are descriptive differences from one training seed.
 
 **Table 3.** Historical cluster method comparison on the same Flickr30K test manifest. All scores are percentages.
 
@@ -189,7 +169,7 @@ Table 3 compares E1 and E2 within the archived cluster evaluation. In T2I, E2 ch
 
 ### Shared PCA model selection and test performance
 
-Table 4 reports cross-validation. The mean directional R@1 improves as more components are retained. Of the compressed conditions, the 256-dimensional representation performs best at $44.60\%\pm0.77$ pp. The original 512-dimensional representation is stronger at $70.84\%\pm0.62$ pp.
+Table 4 reports cross-validation. The mean directional R@1 improves as more components are retained. Of the compressed conditions, the 256-dimensional representation performs best at $`44.60\%\pm0.77`$ pp. The original 512-dimensional representation is stronger at $`70.84\%\pm0.62`$ pp.
 
 **Table 4.** PCA selection on 3,000 development images. The score averages directional R@1 values. Variability is the sample standard deviation across folds.
 
@@ -235,26 +215,19 @@ The observed differences favor the plain E1 configuration for an application tha
 
 The PCA objective depends on the distribution of features rather than the differences between scores for a labeled match and a competitive distractor. A component with low variance across all data can resolve a close ranking decision. Conversely, a direction that explains a large amount of variation can describe an attribute common to unrelated images or a systematic difference between the two modalities. Both cases weaken the connection between explained variance and retrieval.
 
-The covariance decomposition makes the modality effect explicit. If $\Sigma_v$ and $\Sigma_t$ are the within-modality centered covariances, the shared covariance can also be written as
+The covariance decomposition makes the modality effect explicit. If $`\Sigma_v`$ and $`\Sigma_t`$ are the within-modality centered covariances, the shared covariance can also be written as
 
-$$
-\begin{aligned}
-  \Sigma={}&\tfrac12\Sigma_v+\tfrac12\Sigma_t\\
-   &+\tfrac14(\overline v-\overline t)(\overline v-\overline t)^\top.
-\end{aligned}
-\tag{8}
-$$
+```math
+\Sigma={}\tfrac12\Sigma_v+\tfrac12\Sigma_t +\tfrac14(\overline v-\overline t)(\overline v-\overline t)^\top. \tag{8}
+```
 
 The last term can favor axes associated with separation between modality means. Equal modality weights balance their contributions to fitting, while shared centering still leaves residual offsets for the two modality clouds. The weight assigned to between-modality directions in any particular basis is an empirical question. The algebra explains why optimizing joint variance gives no direct constraint on matching neighborhoods.
 
-In the original representation the score is $v^\top t$. After PCA with $P_d=U_dU_d^\top$, the score is
+In the original representation the score is $`v^\top t`$. After PCA with $`P_d=U_dU_d^\top`$, the score is
 
-$$
-\frac{(v-\mu)^\top P_d(t-\mu)}
- {\sqrt{(v-\mu)^\top P_d(v-\mu)}
-  \sqrt{(t-\mu)^\top P_d(t-\mu)}}.
-\tag{9}
-$$
+```math
+\frac{(v-\mu)^\top P_d(t-\mu)} {\sqrt{(v-\mu)^\top P_d(v-\mu)} \sqrt{(t-\mu)^\top P_d(t-\mu)}}. \tag{9}
+```
 
 Centering changes pairwise angles, projection removes components, and normalization rescales each retained vector separately. As a result, even a high variance-retention ratio does not bound the change in rank for an annotated match. A small change in relative similarity can reverse the order when the original score margin is narrow. The experiment combines these transformations, so the observed recall drop describes the pipeline. A full-dimensional centered control would help isolate centering, and additional projections could test whether label-aware compression better preserves the desired ordering.
 
