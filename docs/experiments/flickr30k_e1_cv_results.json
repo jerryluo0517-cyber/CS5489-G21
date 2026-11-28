@@ -1,0 +1,116 @@
+{
+  "model": "OpenAI CLIP ViT-B-32-quickgelu",
+  "encoding_device": "mps",
+  "torch": "2.14.1",
+  "seed": 5489,
+  "sampled_train_images": 3000,
+  "sampled_ids_sha256": "9f74deb521d5ee9505b4b99faf52821b91942a654b85c151f7f9d8309d79d68b",
+  "train_manifest_sha256": "d5dd50ad4258d494ca1caed9283a02179939f3351f4ec83d81e54fe363cb0b19",
+  "initial_checkpoint_sha256": "e6d1bd7789aa45192b3bf90570a789b478bae1b74ebcce7eddd908e83a2b7c31",
+  "epochs_per_fold": 1,
+  "batch_size": 64,
+  "optimizer": "AdamW",
+  "weight_decay": 0.01,
+  "selection": "Highest mean of validation T2I and I2T R@1 across the three folds",
+  "candidates": [
+    {
+      "learning_rate": 5e-06,
+      "mean_R@1_pct": 74.89999999999999,
+      "sample_std_pp": 0.6536818798161746,
+      "folds": [
+        {
+          "fold": 1,
+          "training_images": 2000,
+          "validation_images": 1000,
+          "validation_ids_sha256": "0a336c5d9dfbd2ace699bf9c2b90fd920999db56d9a592846167a546de7ebc9a",
+          "optimizer_steps": 32,
+          "mean_bidirectional_R@1_pct": 74.82,
+          "text_to_image_R@1": 66.03999999999999,
+          "text_to_image_R@5": 89.53999999999999,
+          "text_to_image_R@10": 94.42,
+          "image_to_text_R@1": 83.6,
+          "image_to_text_R@5": 96.2,
+          "image_to_text_R@10": 98.1
+        },
+        {
+          "fold": 2,
+          "training_images": 2000,
+          "validation_images": 1000,
+          "validation_ids_sha256": "84403ef52c0a5e4af1b2a66bebf00f67664cb3770cecb62496861c5fc00de26e",
+          "optimizer_steps": 32,
+          "mean_bidirectional_R@1_pct": 74.28999999999999,
+          "text_to_image_R@1": 65.68,
+          "text_to_image_R@5": 89.18,
+          "text_to_image_R@10": 94.08,
+          "image_to_text_R@1": 82.89999999999999,
+          "image_to_text_R@5": 96.0,
+          "image_to_text_R@10": 98.4
+        },
+        {
+          "fold": 3,
+          "training_images": 2000,
+          "validation_images": 1000,
+          "validation_ids_sha256": "1367f8dee849b7150279ed217745e4613d9f3ef7b675625bb25444106857db45",
+          "optimizer_steps": 32,
+          "mean_bidirectional_R@1_pct": 75.59,
+          "text_to_image_R@1": 66.97999999999999,
+          "text_to_image_R@5": 89.66,
+          "text_to_image_R@10": 94.17999999999999,
+          "image_to_text_R@1": 84.2,
+          "image_to_text_R@5": 97.39999999999999,
+          "image_to_text_R@10": 98.9
+        }
+      ]
+    },
+    {
+      "learning_rate": 1e-05,
+      "mean_R@1_pct": 73.71666666666665,
+      "sample_std_pp": 0.8185556385080651,
+      "folds": [
+        {
+          "fold": 1,
+          "training_images": 2000,
+          "validation_images": 1000,
+          "validation_ids_sha256": "0a336c5d9dfbd2ace699bf9c2b90fd920999db56d9a592846167a546de7ebc9a",
+          "optimizer_steps": 32,
+          "mean_bidirectional_R@1_pct": 73.42999999999999,
+          "text_to_image_R@1": 65.25999999999999,
+          "text_to_image_R@5": 88.24,
+          "text_to_image_R@10": 94.26,
+          "image_to_text_R@1": 81.6,
+          "image_to_text_R@5": 95.6,
+          "image_to_text_R@10": 97.6
+        },
+        {
+          "fold": 2,
+          "training_images": 2000,
+          "validation_images": 1000,
+          "validation_ids_sha256": "84403ef52c0a5e4af1b2a66bebf00f67664cb3770cecb62496861c5fc00de26e",
+          "optimizer_steps": 32,
+          "mean_bidirectional_R@1_pct": 73.07999999999998,
+          "text_to_image_R@1": 64.05999999999999,
+          "text_to_image_R@5": 88.78,
+          "text_to_image_R@10": 94.06,
+          "image_to_text_R@1": 82.1,
+          "image_to_text_R@5": 96.39999999999999,
+          "image_to_text_R@10": 98.7
+        },
+        {
+          "fold": 3,
+          "training_images": 2000,
+          "validation_images": 1000,
+          "validation_ids_sha256": "1367f8dee849b7150279ed217745e4613d9f3ef7b675625bb25444106857db45",
+          "optimizer_steps": 32,
+          "mean_bidirectional_R@1_pct": 74.64,
+          "text_to_image_R@1": 65.98,
+          "text_to_image_R@5": 89.12,
+          "text_to_image_R@10": 94.14,
+          "image_to_text_R@1": 83.3,
+          "image_to_text_R@5": 97.1,
+          "image_to_text_R@10": 98.9
+        }
+      ]
+    }
+  ],
+  "selected_learning_rate": 5e-06
+}

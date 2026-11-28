@@ -1,0 +1,349 @@
+{
+  "model": "OpenAI CLIP ViT-B-32-quickgelu",
+  "encoding_device": "cpu",
+  "seed": 5489,
+  "dimensions": 512,
+  "cluster_count": 8,
+  "kmeans_initializations": 10,
+  "sampled_train_images": 3000,
+  "sampled_ids_sha256": "9f74deb521d5ee9505b4b99faf52821b91942a654b85c151f7f9d8309d79d68b",
+  "train_manifest_sha256": "d5dd50ad4258d494ca1caed9283a02179939f3351f4ec83d81e54fe363cb0b19",
+  "test_manifest_sha256": "b0b1c667fce3c1c1c01bb67bb524ebcd8389f7500b318d20d353d257a85f17a2",
+  "initial_checkpoint_sha256": "e6d1bd7789aa45192b3bf90570a789b478bae1b74ebcce7eddd908e83a2b7c31",
+  "test_cache_sha256": {
+    "E0": "66fa1dc95a24fe34d1696008874563417e5b426f419901909485af870b4662dd",
+    "E1": "355a55438798f301fcd5b3d17637fc293aa057f82aa6a1eab469d2e0c0999657"
+  },
+  "test_images": 1000,
+  "test_captions": 5000,
+  "overall": {
+    "text_to_image": {
+      "queries": 5000,
+      "hits_at_1": {
+        "E0": 2967,
+        "E1": 3430
+      }
+    },
+    "image_to_text": {
+      "queries": 1000,
+      "hits_at_1": {
+        "E0": 785,
+        "E1": 867
+      }
+    }
+  },
+  "clusters": [
+    {
+      "cluster": 1,
+      "train_images": 394,
+      "test_images": 112,
+      "recall": {
+        "text_to_image": {
+          "queries": 560,
+          "hits_at_1": {
+            "E0": 334,
+            "E1": 415
+          }
+        },
+        "image_to_text": {
+          "queries": 112,
+          "hits_at_1": {
+            "E0": 88,
+            "E1": 103
+          }
+        }
+      },
+      "representatives": [
+        {
+          "id": "2275214054.jpg",
+          "path": "data/flickr30k/images/2275214054.jpg"
+        },
+        {
+          "id": "3887428186.jpg",
+          "path": "data/flickr30k/images/3887428186.jpg"
+        },
+        {
+          "id": "1044798682.jpg",
+          "path": "data/flickr30k/images/1044798682.jpg"
+        },
+        {
+          "id": "4043318461.jpg",
+          "path": "data/flickr30k/images/4043318461.jpg"
+        }
+      ]
+    },
+    {
+      "cluster": 2,
+      "train_images": 332,
+      "test_images": 104,
+      "recall": {
+        "text_to_image": {
+          "queries": 520,
+          "hits_at_1": {
+            "E0": 319,
+            "E1": 360
+          }
+        },
+        "image_to_text": {
+          "queries": 104,
+          "hits_at_1": {
+            "E0": 84,
+            "E1": 89
+          }
+        }
+      },
+      "representatives": [
+        {
+          "id": "7052724381.jpg",
+          "path": "data/flickr30k/images/7052724381.jpg"
+        },
+        {
+          "id": "3106782647.jpg",
+          "path": "data/flickr30k/images/3106782647.jpg"
+        },
+        {
+          "id": "5323049335.jpg",
+          "path": "data/flickr30k/images/5323049335.jpg"
+        },
+        {
+          "id": "1809758121.jpg",
+          "path": "data/flickr30k/images/1809758121.jpg"
+        }
+      ]
+    },
+    {
+      "cluster": 3,
+      "train_images": 401,
+      "test_images": 129,
+      "recall": {
+        "text_to_image": {
+          "queries": 645,
+          "hits_at_1": {
+            "E0": 466,
+            "E1": 507
+          }
+        },
+        "image_to_text": {
+          "queries": 129,
+          "hits_at_1": {
+            "E0": 112,
+            "E1": 119
+          }
+        }
+      },
+      "representatives": [
+        {
+          "id": "2673209105.jpg",
+          "path": "data/flickr30k/images/2673209105.jpg"
+        },
+        {
+          "id": "2860040276.jpg",
+          "path": "data/flickr30k/images/2860040276.jpg"
+        },
+        {
+          "id": "3155657768.jpg",
+          "path": "data/flickr30k/images/3155657768.jpg"
+        },
+        {
+          "id": "2330843604.jpg",
+          "path": "data/flickr30k/images/2330843604.jpg"
+        }
+      ]
+    },
+    {
+      "cluster": 4,
+      "train_images": 334,
+      "test_images": 122,
+      "recall": {
+        "text_to_image": {
+          "queries": 610,
+          "hits_at_1": {
+            "E0": 351,
+            "E1": 392
+          }
+        },
+        "image_to_text": {
+          "queries": 122,
+          "hits_at_1": {
+            "E0": 96,
+            "E1": 108
+          }
+        }
+      },
+      "representatives": [
+        {
+          "id": "405556084.jpg",
+          "path": "data/flickr30k/images/405556084.jpg"
+        },
+        {
+          "id": "5365075444.jpg",
+          "path": "data/flickr30k/images/5365075444.jpg"
+        },
+        {
+          "id": "94024624.jpg",
+          "path": "data/flickr30k/images/94024624.jpg"
+        },
+        {
+          "id": "4795824646.jpg",
+          "path": "data/flickr30k/images/4795824646.jpg"
+        }
+      ]
+    },
+    {
+      "cluster": 5,
+      "train_images": 535,
+      "test_images": 184,
+      "recall": {
+        "text_to_image": {
+          "queries": 920,
+          "hits_at_1": {
+            "E0": 483,
+            "E1": 551
+          }
+        },
+        "image_to_text": {
+          "queries": 184,
+          "hits_at_1": {
+            "E0": 128,
+            "E1": 156
+          }
+        }
+      },
+      "representatives": [
+        {
+          "id": "4578856261.jpg",
+          "path": "data/flickr30k/images/4578856261.jpg"
+        },
+        {
+          "id": "4161829222.jpg",
+          "path": "data/flickr30k/images/4161829222.jpg"
+        },
+        {
+          "id": "1253095131.jpg",
+          "path": "data/flickr30k/images/1253095131.jpg"
+        },
+        {
+          "id": "1395410911.jpg",
+          "path": "data/flickr30k/images/1395410911.jpg"
+        }
+      ]
+    },
+    {
+      "cluster": 6,
+      "train_images": 192,
+      "test_images": 72,
+      "recall": {
+        "text_to_image": {
+          "queries": 360,
+          "hits_at_1": {
+            "E0": 197,
+            "E1": 219
+          }
+        },
+        "image_to_text": {
+          "queries": 72,
+          "hits_at_1": {
+            "E0": 52,
+            "E1": 55
+          }
+        }
+      },
+      "representatives": [
+        {
+          "id": "3525403875.jpg",
+          "path": "data/flickr30k/images/3525403875.jpg"
+        },
+        {
+          "id": "441212506.jpg",
+          "path": "data/flickr30k/images/441212506.jpg"
+        },
+        {
+          "id": "2466171114.jpg",
+          "path": "data/flickr30k/images/2466171114.jpg"
+        },
+        {
+          "id": "2391269207.jpg",
+          "path": "data/flickr30k/images/2391269207.jpg"
+        }
+      ]
+    },
+    {
+      "cluster": 7,
+      "train_images": 526,
+      "test_images": 167,
+      "recall": {
+        "text_to_image": {
+          "queries": 835,
+          "hits_at_1": {
+            "E0": 554,
+            "E1": 630
+          }
+        },
+        "image_to_text": {
+          "queries": 167,
+          "hits_at_1": {
+            "E0": 150,
+            "E1": 150
+          }
+        }
+      },
+      "representatives": [
+        {
+          "id": "1579198375.jpg",
+          "path": "data/flickr30k/images/1579198375.jpg"
+        },
+        {
+          "id": "3269841412.jpg",
+          "path": "data/flickr30k/images/3269841412.jpg"
+        },
+        {
+          "id": "2900560501.jpg",
+          "path": "data/flickr30k/images/2900560501.jpg"
+        },
+        {
+          "id": "6848969863.jpg",
+          "path": "data/flickr30k/images/6848969863.jpg"
+        }
+      ]
+    },
+    {
+      "cluster": 8,
+      "train_images": 286,
+      "test_images": 110,
+      "recall": {
+        "text_to_image": {
+          "queries": 550,
+          "hits_at_1": {
+            "E0": 263,
+            "E1": 356
+          }
+        },
+        "image_to_text": {
+          "queries": 110,
+          "hits_at_1": {
+            "E0": 75,
+            "E1": 87
+          }
+        }
+      },
+      "representatives": [
+        {
+          "id": "3231575742.jpg",
+          "path": "data/flickr30k/images/3231575742.jpg"
+        },
+        {
+          "id": "7194590496.jpg",
+          "path": "data/flickr30k/images/7194590496.jpg"
+        },
+        {
+          "id": "101362133.jpg",
+          "path": "data/flickr30k/images/101362133.jpg"
+        },
+        {
+          "id": "3558267192.jpg",
+          "path": "data/flickr30k/images/3558267192.jpg"
+        }
+      ]
+    }
+  ]
+}

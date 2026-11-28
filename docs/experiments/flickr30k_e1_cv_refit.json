@@ -1,0 +1,18 @@
+{
+  "selection_sha256": "08576ed41d2898cd551cbe454febdcb4af75350aeca21c41d178e095155f05a5",
+  "selected_learning_rate": 5e-06,
+  "encoding_device": "mps",
+  "training_images": 3000,
+  "epochs": 1,
+  "optimizer_steps": 47,
+  "test_images": 1000,
+  "test_manifest_sha256": "b0b1c667fce3c1c1c01bb67bb524ebcd8389f7500b318d20d353d257a85f17a2",
+  "test": {
+    "text_to_image_R@1": 65.5,
+    "text_to_image_R@5": 88.68,
+    "text_to_image_R@10": 94.02000000000001,
+    "image_to_text_R@1": 82.5,
+    "image_to_text_R@5": 97.2,
+    "image_to_text_R@10": 99.1
+  }
+}

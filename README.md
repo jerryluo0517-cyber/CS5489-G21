@@ -2,7 +2,7 @@
 
 本项目使用预训练 CLIP 将图像和自然语言描述映射到同一特征空间，通过余弦相似度实现双向检索。Flickr30K 实验比较了原始 CLIP 和冻结图像编码器、微调文本编码器后的模型。
 
-[报告摘要](docs/experiments/FLICKR30K_REPORT.md#报告摘要) · [完整实验记录](docs/experiments/FLICKR30K_REPORT.md) · [最新英文课程报告（Markdown）](docs/experiments/CS5489-G21_Flickr30K_Report.md)
+[报告摘要](docs/experiments/FLICKR30K_REPORT.md#报告摘要) · [完整实验记录](docs/experiments/FLICKR30K_REPORT.md) · [最新英文课程报告（Markdown）](docs/experiments/CS5489-G21_Flickr30K_Report.md) · [Flickr30K 复现指南](docs/experiments/FLICKR30K_REPRODUCTION.md)
 
 ## 仓库导航
 
@@ -194,6 +194,10 @@ src/clip_retrieval/
 scripts/
 ├── setup_project.py
 ├── setup_environment.sh
+├── prepare_flickr30k.py
+├── flickr30k_e1_cv.py
+├── flickr30k_cluster.py
+├── flickr30k_text_fusion.py
 ├── flickr30k_pca_cv.py
 └── run_minimal.sh
 tests/
