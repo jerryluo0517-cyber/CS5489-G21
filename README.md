@@ -2,7 +2,7 @@
 
 本项目使用预训练 CLIP 将图像和自然语言描述映射到同一特征空间，通过余弦相似度实现双向检索。Flickr30K 实验比较了原始 CLIP 和冻结图像编码器、微调文本编码器后的模型。
 
-[报告摘要](docs/experiments/FLICKR30K_REPORT.md#报告摘要) · [完整实验记录](docs/experiments/FLICKR30K_REPORT.md) · [英文课程报告（Markdown）](docs/experiments/CS5489-G21_Flickr30K_Report.md) · [英文课程报告（PDF）](output/pdf/CS5489-G21_Flickr30K_Report.pdf) · [LaTeX 源稿](output/pdf/CS5489-G21_Flickr30K_Report.tex)
+[报告摘要](docs/experiments/FLICKR30K_REPORT.md#报告摘要) · [完整实验记录](docs/experiments/FLICKR30K_REPORT.md) · [最新英文课程报告（Markdown）](docs/experiments/CS5489-G21_Flickr30K_Report.md)
 
 ## 仓库导航
 
@@ -13,7 +13,7 @@
 | 项目资料 | [当前进度](docs/project/PROJECT_STATUS.md) · [CLIP 优化说明](docs/project/CLIP_OPTIMIZATION_GUIDE.md) |
 | 实验记录 | [Flickr30K 实验与原始指标](docs/experiments/) · [8 图流程验证](docs/experiments/MINIMAL_CLIP_RESULTS.md) |
 | 代码 | [检索实现](src/clip_retrieval/) · [运行脚本](scripts/) · [配置](configs/) · [测试](tests/) |
-| 报告和示例输出 | [报告及配图](output/pdf/) · [8 图输出](output/minimal_clip/) |
+| 报告和示例输出 | [历版 PDF、LaTeX 及配图](output/pdf/) · [8 图输出](output/minimal_clip/) |
 | 历史资料 | [早期方案与旧课程记录](docs/archive/) |
 
 ## 功能
