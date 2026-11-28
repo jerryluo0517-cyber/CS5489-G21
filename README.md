@@ -13,7 +13,7 @@
 | 项目资料 | [当前进度](docs/project/PROJECT_STATUS.md) · [CLIP 优化说明](docs/project/CLIP_OPTIMIZATION_GUIDE.md) |
 | 实验记录 | [Flickr30K 实验与原始指标](docs/experiments/) · [8 图流程验证](docs/experiments/MINIMAL_CLIP_RESULTS.md) |
 | 代码 | [检索实现](src/clip_retrieval/) · [运行脚本](scripts/) · [配置](configs/) · [测试](tests/) |
-| 报告和示例输出 | [历版 PDF、LaTeX 及配图](output/pdf/) · [8 图输出](output/minimal_clip/) |
+| 报告和示例输出 | [报告配图](output/pdf/) · [8 图输出](output/minimal_clip/) |
 | 历史资料 | [早期方案与旧课程记录](docs/archive/) |
 
 ## 功能
