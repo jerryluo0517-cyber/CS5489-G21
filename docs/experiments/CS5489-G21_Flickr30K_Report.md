@@ -1,6 +1,6 @@
 # Image Retrieval with Natural Language
 
-**CLIP Adaptation and PCA on Flickr30K**
+**CLIP Fine-Tuning for Bidirectional Retrieval on Flickr30K**
 
 CS5489-G21 Course Project Report
 
@@ -10,7 +10,7 @@ Machine Learning: Algorithms and Applications · City University of Hong Kong, 2
 
 We built a system that finds images from a written description and captions for a given image. Both searches use pretrained OpenAI CLIP features. We fine-tuned the text encoder while keeping the image encoder fixed. On the Flickr30K test set, the share of queries with a correct first result (Recall@1) rose from 59.34% to 68.60% for text-to-image search and from 78.50% to 86.70% for image-to-text search.
 
-In the archived cluster runs, spatial hard negatives gave small gains at Recall@5 and Recall@10 and lowered Recall@1 on Flickr30K. In a separate test on zero-shot features, shared PCA retained 93.09% of development variance at 256 dimensions. That compression lowered Recall@1 by 10.94 percentage points for text-to-image search and 38.70 for image-to-text search.
+In the archived cluster runs, spatial hard negatives gave small gains at Recall@5 and Recall@10 and lowered Recall@1 on Flickr30K.
 
 ## Project Goals and Retrieval Task
 
@@ -18,7 +18,7 @@ Natural-language image retrieval ranks a gallery using a text description as the
 
 Let the gallery contain $`M`$ unique images $`x_1,\ldots,x_M`$, with the five human-written captions for image $`i`$ denoted by $`C_i=\{c_{i1},\ldots,c_{i5}\}`$. The ground truth for a text-to-image (T2I) query $`c_{ij}`$ is the associated image $`x_i`$. For an image-to-text (I2T) query $`x_i`$, all five captions in $`C_i`$ are relevant. The system encodes each gallery image once and retains the link from each caption to its image ID. The same image–caption similarity matrix serves both directions. T2I ranks a column of image scores given a caption, and I2T ranks a row of caption scores given an image.
 
-We address three questions. First, can a text encoder adapt CLIP to Flickr30K while the image encoder stays fixed? This tests whether the text side can use the available visual representation more effectively under the benchmark's caption and matching conventions. Second, how does a targeted spatial-relation margin loss affect first-rank success and recall at larger cutoffs? Third, does retaining most of the joint embedding variance preserve the ordering that cross-modal retrieval depends on?
+We address three questions. First, can a text encoder adapt CLIP to Flickr30K while the image encoder stays fixed? This tests whether the text side can use the available visual representation more effectively under the benchmark's caption and matching conventions. Second, how does a targeted spatial-relation margin loss affect first-rank success and recall at larger cutoffs? Third, how do the pretrained and Flickr30K-adapted models perform on the Winoground compositionality benchmark?
 
 ## Methods
 
@@ -58,18 +58,6 @@ E2 adds a margin loss for captions with an eligible spatial expression. From a p
 
 where $`[a]_+=\max(a,0)`$ and $`m`$ is the margin. The model minimizes $`\mathcal L_{\mathrm{CLIP}}+\lambda\mathcal L_{\mathrm{margin}}`$, with $`\lambda`$ weighting the additional term. Batches without an eligible caption use the base objective. A small relation edit preserves most of the wording and the named entities. The margin term therefore encourages the model to use the changed relation when scoring the two captions. A rule-generated negative can be ambiguous when the original caption or relation has multiple plausible readings [3].
 
-### Shared PCA for image and text features
-
-The compression experiment uses E0 features. Let $`\overline v`$ and $`\overline t`$ be the image and caption means in the fitting partition. We define a shared mean $`\mu=(\overline v+\overline t)/2`$, then form a covariance with equal weight for each modality,
-
-![Equation (5). The shared covariance averages the centered outer products within each modality with equal weight.](equations/05-shared-covariance.svg)
-
-Here $`n_v`$ and $`n_t`$ are the numbers of fitting images and captions. Equal modality weights give the caption cloud the same total weight as the image cloud even though there are five descriptions for each image. Let $`U_d`$ contain the leading $`d`$ eigenvectors of $`\Sigma`$. Both modalities use the same transformed feature,
-
-![Equation (6). Project the centered vector onto the retained PCA axes and divide by its L2 norm.](equations/06-pca-projection.svg)
-
-Using shared axes keeps image and text features comparable in one compressed space. L2 re-normalization allows cosine ranking by dot product. We evaluate $`d\in\{64,128,256\}`$ and use the original 512-dimensional cosine embeddings as the reference. PCA optimizes a variance criterion on the development data. Relevance labels enter through the validation metric for selecting $`d`$, rather than through the covariance fit.
-
 ## Data and Experimental Setup
 
 ### Dataset and provenance
@@ -90,7 +78,7 @@ We count whitespace-delimited words in the original descriptions before CLIP tok
 
 We evaluate both directions at $`K\in\{1,5,10\}`$. For query $`q`$, let $`r_q`$ be the rank of its most highly ranked labeled positive. Over the query set $`Q`$, we compute
 
-![Equation (7). Recall at K is the fraction of queries whose highest-ranked labeled match is at rank K or better.](equations/07-recall-at-k.svg)
+![Equation (5). Recall at K is the fraction of queries whose highest-ranked labeled match is at rank K or better.](equations/05-recall-at-k.svg)
 
 T2I evaluates the 5,000 caption queries over a gallery of 1,000 images. I2T evaluates the 1,000 image queries over 5,000 captions. In the latter task a top-$`K`$ list succeeds when it contains at least one of the image's annotated captions. R@1 is the fraction of queries for which the first result is labeled relevant. This definition distinguishes the metric from a fraction of all relevant captions recovered.
 
@@ -101,12 +89,6 @@ Comparisons within each protocol share the candidate pool, manifest ordering, pr
 The local E0 and E1 evaluations use Apple MPS. E1 uses AdamW with learning rate $`10^{-5}`$, weight decay $`0.01`$, batch size 64, and seed 5489. It runs for three epochs, sampling one caption per image per batch. The training log records approximately 1,106 seconds after image encoding. We begin with the epoch-zero validation result and select the checkpoint with the largest sum of validation T2I and I2T R@1. The selected checkpoint is from epoch 3. The fixed test split supplies the final comparison of the selected checkpoint with E0.
 
 The archived comparison uses two CUDA runs with the same pretrained model, training and validation split sizes, learning rate, batch size, seed, and three-epoch schedule [3]. Both runs select epoch 3. The hard-negative run enables the margin term with $`m=0.10`$ and $`\lambda=0.50`$. Both checkpoints were evaluated on the same test manifest. We compare E2 with the E1 checkpoint from the cluster protocol.
-
-### Three-fold PCA model selection
-
-We sample 3,000 images from the training split using seed 5489 and retain their 15,000 captions. The three folds are disjoint in image ID. For each fold we fit PCA on 2,000 images and their captions and measure retrieval on the remaining 1,000 images and their captions. Each fold has its own estimated mean and projection axes. We compute the average of the two directional R@1 values per fold and select the dimension with the highest mean across folds among the compressed candidates. The 512-dimensional original representation is a comparison condition. The reported variability is the standard deviation across the three fold scores in percentage points (pp).
-
-After selecting a dimension, we refit the transform on all 3,000 development images and their captions. We then apply the fitted transform to the independent 1,000-image test set. The PCA experiment uses local Apple MPS feature encoding. Cross-validation selects the PCA dimension, and the fixed validation split selects the E1 checkpoint.
 
 ## Experimental Results
 
@@ -167,30 +149,6 @@ We re-scored archived CUDA similarities for E0 and the same E1 and E2 checkpoint
 
 #### Analysis
 
-### Shared PCA model selection and test performance
-
-Table 5 reports cross-validation. The mean directional R@1 improves as more components are retained. Of the compressed conditions, the 256-dimensional representation performs best at $`44.60\%\pm0.77`$ pp. The original 512-dimensional representation is stronger at $`70.84\%\pm0.62`$ pp.
-
-**Table 5.** PCA selection on 3,000 development images. The score averages directional R@1 values. Variability is the sample standard deviation across folds.
-
-| Representation | Mean R@1 | SD (pp) |
-| --- | ---: | ---: |
-| Original 512-D | 70.84% | 0.62 |
-| Shared PCA 64-D | 24.35% | 0.86 |
-| Shared PCA 128-D | 37.43% | 0.58 |
-| Shared PCA 256-D (selected) | 44.60% | 0.77 |
-
-**Table 6.** Held-out retrieval with the original and PCA-compressed E0 features. All scores are percentages. The 256-D projection retains 93.09% of explained development variance.
-
-| Representation | Direction | R@1 | R@5 | R@10 |
-| --- | --- | ---: | ---: | ---: |
-| Original 512-D | T2I | 59.34 | 84.08 | 90.28 |
-| Shared PCA 256-D | T2I | 48.40 | 73.80 | 81.60 |
-| Original 512-D | I2T | 78.50 | 95.00 | 98.30 |
-| Shared PCA 256-D | I2T | 39.80 | 62.90 | 73.30 |
-
-On the independent test gallery, the original condition reproduces the six E0 metrics in Table 2. The selected projection retains 93.09% of the development variance and uses half as many feature dimensions. Nevertheless, T2I R@1 falls by 10.94 pp and I2T R@1 by 38.70 pp, and both directions show lower R@5 and R@10. Table 6 reports the full comparison. It tests the effect of the complete shared centering, projection, and re-normalization pipeline.
-
 ## Discussion and Limitations
 
 ### Text adaptation yields the largest gains at rank one
@@ -209,29 +167,9 @@ The additional loss directly compares a photograph with its true description and
 
 The margin term acts only on eligible phrases, so it provides uneven supervision across caption types. A frozen global image embedding may represent the entities in a scene strongly while encoding a spatial contrast weakly. In such cases a text-side margin can alter score ordering while the image feature still offers limited evidence for the relationship. Rule-generated negatives can also be noisy when a reversal does not clearly contradict the scene. Evaluating dedicated relation pairs would help separate relational discrimination from overall retrieval changes.
 
-### High retained variance can coexist with large recall losses
-
-The PCA objective depends on the distribution of features rather than the differences between scores for a labeled match and a competitive distractor. A component with low variance across all data can resolve a close ranking decision. Conversely, a direction that explains a large amount of variation can describe an attribute common to unrelated images or a systematic difference between the two modalities. Both cases weaken the connection between explained variance and retrieval.
-
-The covariance decomposition makes the modality effect explicit. If $`\Sigma_v`$ and $`\Sigma_t`$ are the within-modality centered covariances, the shared covariance can also be written as
-
-![Equation (8). The shared covariance is half of each within-modality covariance plus one quarter of the outer product of the mean difference.](equations/08-covariance-decomposition.svg)
-
-The last term can favor axes associated with separation between modality means. Equal modality weights balance their contributions to fitting, while shared centering still leaves residual offsets for the two modality clouds. The weight assigned to between-modality directions in any particular basis is an empirical question. The algebra explains why optimizing joint variance gives no direct constraint on matching neighborhoods.
-
-In the original representation the score is $`v^\top t`$. After PCA with $`P_d=U_dU_d^\top`$, the score is
-
-![Equation (9). After projection, the cosine score is the centered projected inner product divided by the product of the two projected norms.](equations/09-projected-cosine.svg)
-
-Centering changes pairwise angles, projection removes components, and normalization rescales each retained vector separately. As a result, even a high variance-retention ratio does not bound the change in rank for an annotated match. A small change in relative similarity can reverse the order when the original score margin is narrow. The experiment combines these transformations, so the observed recall drop describes the pipeline. A full-dimensional centered control would help isolate centering, and additional projections could test whether label-aware compression better preserves the desired ordering.
-
-The I2T loss at R@1 is much larger than the T2I loss. The two tasks rank different conditional sets despite sharing a score matrix. Each image query competes over 5,000 captions, while each text query competes over 1,000 images. A larger gallery provides more opportunities for an unrelated item to attain a high score. Five relevant captions per image provide multiple chances to succeed, which can offset some of that effect. Changes to modality-specific norms and within-modality competition after projection could influence the two directions differently. Gallery size and modality-gap geometry are plausible contributors to the asymmetry. The present study holds both fixed and cannot identify their individual effects.
-
-The selected 256-dimensional pipeline halves the number of stored feature values per embedding. A storage, memory, or latency profile would be needed to turn that structural reduction into a measured deployment benefit. With the observed loss at every cutoff, the original features are the better-supported choice when retrieval quality is the primary objective.
-
 ### Threats to validity
 
-The local E1 result is based on a single fixed split and seed 5489. Candidate pools are identical across models, and the test set is independent of training and checkpoint selection. Training randomness and performance across alternative splits remain unmeasured. The PCA standard deviation describes differences among the three validation folds used for dimension selection. It provides neither uncertainty for E1 nor a confidence interval for future test performance. The cluster comparison supplies complementary evidence under its own protocol.
+The local E1 result is based on a single fixed split and seed 5489. Candidate pools are identical across models, and the test set is independent of training and checkpoint selection. Training randomness and performance across alternative splits remain unmeasured. The cluster comparison supplies complementary evidence under its own protocol.
 
 The Flickr30K measurements characterize ranking under the supplied image-level annotations. They cannot establish general visual reasoning or the transfer of the same fine-tuning hyperparameters across domains. Image-ID disjointness establishes independence from the project fine-tuning set. The web data used to pretrain the published checkpoint are outside the scope of this overlap check.
 
@@ -241,11 +179,11 @@ The repository implements inference and evaluation under `src/clip_retrieval/` [
 
 A YAML configuration controls paths, models, devices, and evaluation parameters. Each evaluation can write `run.json` with resolved inputs, the manifest SHA-256, the checkpoint SHA-256 when supplying a local checkpoint, model and preprocessing metadata, and the software environment. The run artifacts retain the ordering used to construct the query and gallery correspondence. Stable ranking and explicit image–caption links allow paired error analysis across configurations. Feature caches can be rebuilt when weights change. The test manifest digest verifies manifest identity. The pinned dataset revision and extraction procedure establish the source of the image assets.
 
-The setup script `scripts/setup_project.py` installs the evaluation environment. The main evaluator loads the complete E1 checkpoint and reproduced all six local test recalls computed by the archived evaluator. The main branch also provides the PCA cross-validation script, result JSON files, and paired rank-change figure [7]. The archived experiment revision contains the training script `train_plain.py` and the standalone Gradio application `app.py`. They reside in `cs5489_sanitized/project/` in that revision. The application exposes both search directions for local use [3]. The main repository recorded 49 passing pytest tests and a passing Ruff check. Fixture-based smoke tests verify the execution paths separately from the Flickr30K benchmark.
+The setup script `scripts/setup_project.py` installs the evaluation environment. The main evaluator loads the complete E1 checkpoint and reproduced all six local test recalls computed by the archived evaluator. The main branch provides the result files and paired rank-change figure [7]. The archived experiment revision contains the training script `train_plain.py` and the standalone Gradio application `app.py`. They reside in `cs5489_sanitized/project/` in that revision. The application exposes both search directions for local use [3]. The main repository recorded 49 passing pytest tests and a passing Ruff check. Fixture-based smoke tests verify the execution paths separately from the Flickr30K benchmark.
 
 ## Conclusion
 
-The pretrained CLIP space supports bidirectional retrieval with one cosine scoring function. In the local comparison with 512-dimensional features, plain text-tower adaptation improved all six held-out recalls over zero-shot CLIP. It raised R@1 by 9.26 pp for text-to-image and 8.20 pp for image-to-text. In the archived cluster comparison, adding the spatial-relation margin left text-to-image R@1 nearly unchanged and reduced image-to-text R@1 by 1.00 pp, with small gains at deeper cutoffs. In a separate comparison on zero-shot CLIP features, the shared 256-dimensional PCA projection retained 93.09% of development variance and reduced held-out recall at every cutoff compared with the original 512-dimensional space.
+The pretrained CLIP space supports bidirectional retrieval with one cosine scoring function. In the local comparison with 512-dimensional features, plain text-tower adaptation improved all six held-out recalls over zero-shot CLIP. It raised R@1 by 9.26 pp for text-to-image and 8.20 pp for image-to-text. In the archived cluster comparison, adding the spatial-relation margin left text-to-image R@1 nearly unchanged and reduced image-to-text R@1 by 1.00 pp, with small gains at deeper cutoffs.
 
 ### Team contributions
 
@@ -272,10 +210,7 @@ The held-out Flickr30K manifest SHA-256 is `b0b1c667fce3c1c1c01bb67bb524ebcd8389
 
 The pinned mirror revision is `4e67dafc9f603fe99c42776c9c3e199d993c7872`.
 
-In the current repository layout,
-`docs/experiments/` contains the manifest and checkpoint digests in
-[`flickr30k_results.json`](flickr30k_results.json) and the PCA fold and test records in
-[`flickr30k_pca_cv_results.json`](flickr30k_pca_cv_results.json).
+The manifest and checkpoint digests are available with the [Flickr30K results](flickr30k_results.json).
 
 Use the archived project environment with the pinned manifests `data/flickr30k/train.json`, `data/flickr30k/validation.json`, and `data/flickr30k/test.json` and their referenced images. The local report records PyTorch 2.14.1, OpenCLIP 4.2.2, and Pillow 12.3.0. From `cs5489_sanitized/project/`, the following commands run the local protocol on Apple MPS and rebuild evaluation embeddings.
 
@@ -291,15 +226,4 @@ python train_plain.py --device mps \
 python baseline.py flickr --device mps \
   --batch-size 32 --rebuild \
   --checkpoint "$checkpoint"
-```
-
-The main repository setup installs the evaluation and feature comparison utilities. From its repository root, point the PCA script at the experiment directory containing the prepared Flickr30K assets.
-
-```bash
-python scripts/setup_project.py
-.venv/bin/python scripts/flickr30k_pca_cv.py \
-  --project /path/to/experiment/project \
-  --device mps --sample-size 3000 \
-  --seed 5489 \
-  --output output/flickr30k-pca.json
 ```
