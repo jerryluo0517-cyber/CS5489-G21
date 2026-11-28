@@ -244,16 +244,14 @@ Plain text fine-tuning gave the clearest improvement across both retrieval direc
 
 # **References**
 
-1\. A. Radford et al., “Learning transferable visual models from natural language supervision,” in Proceedings of the 38th International Conference on Machine Learning, PMLR, vol. 139, pp. 8748–8763, 2021\. [\[Online version\]](https://proceedings.mlr.press/v139/radford21a.html)  
-2\. ML Foundations, OpenCLIP, open-source software. [\[Online version\]](https://github.com/mlfoundations/open_clip)  
-3\. CS5489 project team, CS5489-G21, archived experiment code and cluster evaluation, commit 8809f0e. [\[Online version\]](https://github.com/jerryluo0517-cyber/CS5489-G21/tree/8809f0e753c03579b738243e9eb73cac72d3e41e/cs5489_sanitized/project)  
-4\. P. Young, A. Lai, M. Hodosh, and J. Hockenmaier, “From image descriptions to visual denotations: New similarity metrics for semantic inference over event descriptions,” Transactions of the Association for Computational Linguistics, vol. 2, pp. 67–78, 2014\. [\[Online version\]](https://aclanthology.org/Q14-1006/)  
-5\. B. A. Plummer, L. Wang, C. M. Cervantes, J. C. Caicedo, J. Hockenmaier, and S. Lazebnik, “Flickr30k Entities: Collecting region-to-phrase correspondences for richer image-to-sentence models,” in Proceedings of the IEEE International Conference on Computer Vision, 2015, pp. 2641–2649. [\[Online version\]](https://openaccess.thecvf.com/content_iccv_2015/html/Plummer_Flickr30k_Entities_Collecting_ICCV_2015_paper.html)  
-6\. AnyModal, Flickr30K, Parquet mirror. [\[Online version\]](https://huggingface.co/datasets/AnyModal/flickr30k/tree/4e67dafc9f603fe99c42776c9c3e199d993c7872)  
-7\. CS5489 project team, CS5489-G21, implementation, experiment records, and course report, commit e1a89fd. [\[Online version\]](https://github.com/jerryluo0517-cyber/CS5489-G21/tree/e1a89fd9c6fc69eea402eb3ba6d498bee376fa2c)  
-8\. T. Thrush et al., “Winoground: Probing vision and language models for visio-linguistic compositionality,” in Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, 2022, pp. 5238–5248. [\[Online version\]](https://openaccess.thecvf.com/content/CVPR2022/papers/Thrush_Winoground_Probing_Vision_and_Language_Models_for_Visio-Linguistic_Compositionality_CVPR_2022_paper.pdf)
-
-9\. E. J. Hu et al., “LoRA: Low-rank adaptation of large language models,” arXiv:2106.09685, 2021. [\[Online version\]](https://arxiv.org/abs/2106.09685)
+1. A. Radford et al., “Learning transferable visual models from natural language supervision,” in *Proceedings of the 38th International Conference on Machine Learning*, PMLR, vol. 139, pp. 8748–8763, 2021. [PMLR](https://proceedings.mlr.press/v139/radford21a.html)
+2. ML Foundations, *OpenCLIP*, version 4.2.2. [Source code](https://github.com/mlfoundations/open_clip) · [PyPI release](https://pypi.org/project/open-clip-torch/4.2.2/)
+3. CS5489 project team, *CS5489-G21*, archived experiment code and cluster evaluation, commit 8809f0e. [Archived experiment](https://github.com/jerryluo0517-cyber/CS5489-G21/tree/8809f0e753c03579b738243e9eb73cac72d3e41e/cs5489_sanitized/project)
+4. P. Young, A. Lai, M. Hodosh, and J. Hockenmaier, “From image descriptions to visual denotations: New similarity metrics for semantic inference over event descriptions,” *Transactions of the Association for Computational Linguistics*, vol. 2, pp. 67–78, 2014. [ACL Anthology](https://aclanthology.org/Q14-1006/)
+5. AnyModal, *Flickr30K* Parquet mirror, revision 4e67daf. [Pinned dataset](https://huggingface.co/datasets/AnyModal/flickr30k/tree/4e67dafc9f603fe99c42776c9c3e199d993c7872)
+6. CS5489 project team, *CS5489-G21*, source code, experiment records, and course report, commit d299e01. [Pinned project version](https://github.com/jerryluo0517-cyber/CS5489-G21/tree/d299e0120962b980b35d12d6abf2926fba21d343)
+7. T. Thrush et al., “Winoground: Probing vision and language models for visio-linguistic compositionality,” in *Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition*, pp. 5238–5248, 2022. [CVF paper](https://openaccess.thecvf.com/content/CVPR2022/papers/Thrush_Winoground_Probing_Vision_and_Language_Models_for_Visio-Linguistic_Compositionality_CVPR_2022_paper.pdf)
+8. E. J. Hu et al., “LoRA: Low-rank adaptation of large language models,” arXiv:2106.09685, 2021. [arXiv](https://arxiv.org/abs/2106.09685)
 
 # **Appendix. Data and Reproduction Commands**
 
