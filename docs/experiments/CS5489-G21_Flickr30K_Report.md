@@ -10,7 +10,7 @@ Machine Learning: Algorithms and Applications · City University of Hong Kong, 2
 
 We built a system that finds images from a written description and captions for a given image. Both searches use pretrained OpenAI CLIP features. We fine-tuned the text encoder while keeping the image encoder fixed. On the Flickr30K test set, the share of queries with a correct first result (Recall@1) rose from 59.34% to 68.60% for text-to-image search and from 78.50% to 86.70% for image-to-text search.
 
-Two additional experiments explored changes to the training objective and feature representation. In the archived cluster runs, spatial hard negatives gave small gains at Recall@5 and Recall@10 and lowered Recall@1. In a separate test on zero-shot features, shared PCA retained 93.09% of development variance at 256 dimensions. That compression lowered Recall@1 by 10.94 percentage points for text-to-image search and 38.70 for image-to-text search.
+In the archived cluster runs, spatial hard negatives gave small gains at Recall@5 and Recall@10 and lowered Recall@1 on Flickr30K. On Winoground, both directional scores rose relative to plain fine-tuning, while Group changed from 6.75% to 6.50%. In a separate test on zero-shot features, shared PCA retained 93.09% of development variance at 256 dimensions. That compression lowered Recall@1 by 10.94 percentage points for text-to-image search and 38.70 for image-to-text search.
 
 ## Project Goals and Retrieval Task
 
@@ -153,11 +153,31 @@ Table 3 compares E1 and E2 within the archived cluster evaluation. In T2I, E2 ch
 | E1 | I2T | 86.70 | 96.80 | 98.90 |
 | E2 | I2T | 85.70 | 97.00 | 99.00 |
 
+### Transfer to Winoground
+
+We re-scored archived CUDA similarities for E0 and the same E1 and E2 checkpoints on all 400 groups of the official Winoground test split [3, 8]. Both fine-tuned checkpoints were trained and selected on Flickr30K. Each Winoground group has two images and two captions. Text passes when both images rank their correct caption higher, and Image passes when both captions rank their correct image higher. Group requires both conditions on the same example. All comparisons use strict inequalities. The re-scored values match the original runs. [Scores and provenance](winoground_results.json)
+
+**Table 4.** Winoground results from archived CUDA predictions. Each value includes the number of passing groups out of 400.
+
+| Model | Text | Image | Group |
+| --- | ---: | ---: | ---: |
+| E0 (pretrained CLIP) | 31.25% (125) | 11.00% (44) | 8.75% (35) |
+| E1 (plain fine-tuning) | 32.00% (128) | 9.25% (37) | 6.75% (27) |
+| E2 (spatial hard negatives) | 32.75% (131) | 10.75% (43) | 6.50% (26) |
+
+Relative to E1, E2 passed 3 more groups on Text and 6 more on Image. On Group, 5 examples changed from fail to pass and 6 changed from pass to fail. The net loss was one group, or 0.25 percentage points. The exact two-sided McNemar test on those 11 changed Group outcomes gives *p* = 1.00.
+
+#### Why the Group score stayed roughly flat
+
+The number of groups passing only one direction increased. From E1 to E2, the number passing only Text rose from 101 to 105, and the number passing only Image rose from 10 to 17. Group measures the overlap between the two sets of successes, which changed from 27 to 26 groups. [Paired group counts](winoground_results.json)
+
+Two properties of the training signal may limit its transfer. First, the archived E2 rule could generate an edit for 9,857 of the 145,000 Flickr30K training descriptions (6.80%). This measures eligibility under the rule. The captions actually used depend on which description was sampled for each image during training. Second, the added margin teaches one image to prefer its original caption to a spatial-word substitution, such as “above” changed to “below.” Winoground uses the same words or morphemes in different orders and requires matching in both directions, including cases that change who performs an action or which object has an attribute [3, 8]. The restricted coverage and difference in training signal are plausible explanations. The small Group difference from one training seed leaves their individual effects unresolved.
+
 ### Shared PCA model selection and test performance
 
-Table 4 reports cross-validation. The mean directional R@1 improves as more components are retained. Of the compressed conditions, the 256-dimensional representation performs best at $`44.60\%\pm0.77`$ pp. The original 512-dimensional representation is stronger at $`70.84\%\pm0.62`$ pp.
+Table 5 reports cross-validation. The mean directional R@1 improves as more components are retained. Of the compressed conditions, the 256-dimensional representation performs best at $`44.60\%\pm0.77`$ pp. The original 512-dimensional representation is stronger at $`70.84\%\pm0.62`$ pp.
 
-**Table 4.** PCA selection on 3,000 development images. The score averages directional R@1 values. Variability is the sample standard deviation across folds.
+**Table 5.** PCA selection on 3,000 development images. The score averages directional R@1 values. Variability is the sample standard deviation across folds.
 
 | Representation | Mean R@1 | SD (pp) |
 | --- | ---: | ---: |
@@ -166,7 +186,7 @@ Table 4 reports cross-validation. The mean directional R@1 improves as more comp
 | Shared PCA 128-D | 37.43% | 0.58 |
 | Shared PCA 256-D (selected) | 44.60% | 0.77 |
 
-**Table 5.** Held-out retrieval with the original and PCA-compressed E0 features. All scores are percentages. The 256-D projection retains 93.09% of explained development variance.
+**Table 6.** Held-out retrieval with the original and PCA-compressed E0 features. All scores are percentages. The 256-D projection retains 93.09% of explained development variance.
 
 | Representation | Direction | R@1 | R@5 | R@10 |
 | --- | --- | ---: | ---: | ---: |
@@ -175,7 +195,7 @@ Table 4 reports cross-validation. The mean directional R@1 improves as more comp
 | Original 512-D | I2T | 78.50 | 95.00 | 98.30 |
 | Shared PCA 256-D | I2T | 39.80 | 62.90 | 73.30 |
 
-On the independent test gallery, the original condition reproduces the six E0 metrics in Table 2. The selected projection retains 93.09% of the development variance and uses half as many feature dimensions. Nevertheless, T2I R@1 falls by 10.94 pp and I2T R@1 by 38.70 pp, and both directions show lower R@5 and R@10. Table 5 reports the full comparison. It tests the effect of the complete shared centering, projection, and re-normalization pipeline.
+On the independent test gallery, the original condition reproduces the six E0 metrics in Table 2. The selected projection retains 93.09% of the development variance and uses half as many feature dimensions. Nevertheless, T2I R@1 falls by 10.94 pp and I2T R@1 by 38.70 pp, and both directions show lower R@5 and R@10. Table 6 reports the full comparison. It tests the effect of the complete shared centering, projection, and re-normalization pipeline.
 
 ## Discussion and Limitations
 
@@ -194,8 +214,6 @@ Flickr30K supplies reference matches for scoring. More than one gallery image ca
 The additional loss directly compares a photograph with its true description and a synthetic relation reversal. This changes the training signal for those pairs. The Flickr30K test ranks original captions and photographs, so the extra loss can influence these rankings indirectly. Changing the relative positions of closely matched items could admit some positives to a short list while displacing other positives from first rank. Aggregate recall supports the existence of a cutoff trade-off under this configuration. Query-level results for both cluster checkpoints would be needed to trace those changes to individual examples.
 
 The margin term acts only on eligible phrases, so it provides uneven supervision across caption types. A frozen global image embedding may represent the entities in a scene strongly while encoding a spatial contrast weakly. In such cases a text-side margin can alter score ordering while the image feature still offers limited evidence for the relationship. Rule-generated negatives can also be noisy when a reversal does not clearly contradict the scene. Evaluating dedicated relation pairs would help separate relational discrimination from overall retrieval changes.
-
-The observed differences favor the plain E1 configuration for an application that emphasizes the first returned answer. Repeats across seeds or datasets would be needed to establish a stable ordering between the training objectives.
 
 ### High retained variance can coexist with large recall losses
 

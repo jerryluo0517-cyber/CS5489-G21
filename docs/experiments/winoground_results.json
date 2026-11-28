@@ -1,0 +1,99 @@
+{
+  "dataset": "facebook/winoground",
+  "split": "test",
+  "num_groups": 400,
+  "model": "OpenAI CLIP ViT-B-32-quickgelu",
+  "display_scores_as": "fractions",
+  "inference_source": "archived CUDA runs; current scoring code rerun on saved similarities",
+  "archive_commit": "8809f0e753c03579b738243e9eb73cac72d3e41e",
+  "archive_project_path": "cs5489_sanitized/project",
+  "models": {
+    "E0": {
+      "checkpoint": null,
+      "original_result": "runs/winoground_20261114_233815_207235/results/winoground_baseline.json",
+      "archived_predictions": "runs/significance_predictions_20261116_095035_432153/predictions/E0_predictions.json",
+      "predictions_sha256": "a949272f262177f508218318122da1b146576757c925d15a3cc2b473555662f0",
+      "num_groups": 400,
+      "text_correct": 125,
+      "text_score": 0.3125,
+      "image_correct": 44,
+      "image_score": 0.11,
+      "group_correct": 35,
+      "group_score": 0.0875
+    },
+    "E1": {
+      "checkpoint": "runs/plain_20261114_224953_199723/checkpoints/plain_text_tower_best.pt",
+      "original_result": "runs/winoground_20261114_233530_206759/results/winoground_plain_text_tower_best.json",
+      "archived_predictions": "runs/significance_predictions_20261116_095035_432153/predictions/E1_predictions.json",
+      "predictions_sha256": "c0ccba473efab7096b6266e33f4b41925a937df257b983184c1d83ea400da793",
+      "num_groups": 400,
+      "text_correct": 128,
+      "text_score": 0.32,
+      "image_correct": 37,
+      "image_score": 0.0925,
+      "group_correct": 27,
+      "group_score": 0.0675
+    },
+    "E2": {
+      "checkpoint": "runs/hard_20261114_234636_208593/checkpoints/hard_text_tower_best.pt",
+      "original_result": "runs/winoground_20261115_003255_214603/results/winoground_hard_text_tower_best.json",
+      "archived_predictions": "runs/significance_predictions_20261116_095035_432153/predictions/E2_predictions.json",
+      "predictions_sha256": "15b398df6c8e8a4c5a573e65057dfd618ab826137e7853572fd3d33510e3de78",
+      "num_groups": 400,
+      "text_correct": 131,
+      "text_score": 0.3275,
+      "image_correct": 43,
+      "image_score": 0.1075,
+      "group_correct": 26,
+      "group_score": 0.065
+    }
+  },
+  "paired_E1_to_E2": {
+    "text": {
+      "both_pass": 116,
+      "miss_to_pass": 15,
+      "pass_to_miss": 12,
+      "both_miss": 257,
+      "delta_percentage_points": 0.75
+    },
+    "image": {
+      "both_pass": 29,
+      "miss_to_pass": 14,
+      "pass_to_miss": 8,
+      "both_miss": 349,
+      "delta_percentage_points": 1.5
+    },
+    "group": {
+      "both_pass": 21,
+      "miss_to_pass": 5,
+      "pass_to_miss": 6,
+      "both_miss": 368,
+      "delta_percentage_points": -0.25,
+      "exact_mcnemar_p_two_sided": 1.0
+    }
+  },
+  "joint_text_image_pass_counts": {
+    "E1": {
+      "text_only": 101,
+      "image_only": 10,
+      "both": 27,
+      "neither": 262
+    },
+    "E2": {
+      "text_only": 105,
+      "image_only": 17,
+      "both": 26,
+      "neither": 252
+    }
+  },
+  "E2_flickr30k_rule_coverage": {
+    "training_images": 29000,
+    "training_captions": 145000,
+    "eligible_captions": 9857,
+    "eligible_images": 7095,
+    "eligible_caption_fraction": 0.06797931034482758,
+    "training_manifest_sha256": "d5dd50ad4258d494ca1caed9283a02179939f3351f4ec83d81e54fe363cb0b19",
+    "archived_rule_source": "runs/hard_20261114_234636_208593/train_plain.py",
+    "quantity_measured": "captions eligible for a rule-based edit; this is coverage, not exposure or label accuracy"
+  }
+}
