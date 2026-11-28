@@ -8,7 +8,9 @@ CS5489-G21 Course Project Report \| Machine Learning: Algorithms and Application
 
 We built a bidirectional image–text retrieval system using pretrained OpenAI CLIP features, fine-tuning the text encoder while keeping the image encoder frozen. On the Flickr30K test set, Recall@1 rose from 59.34% to 68.60% for text-to-image (T2I) search and from 78.50% to 86.70% for image-to-text (I2T) search.
 
-In archived cluster runs, adding a spatial-relation hard-negative margin yielded slight gains at Recall@5 and Recall@10 while lowering Recall@1 on Flickr30K. On Winoground, neither adapted model improves overall Group accuracy (dropping from 8.75% to 6.75% and 6.50%).
+In archived cluster runs, adding a spatial-relation hard-negative margin yielded slight gains at Recall@5 and Recall@10 while lowering Recall@1 on Flickr30K. On Winoground, neither E1 nor E2 improves overall Group accuracy (dropping from 8.75% to 6.75% and 6.50%).
+
+A smaller Flickr30K validation experiment compares ordinary text fine-tuning with low-rank adaptation (LoRA). LoRA uses 0.31% as many trainable parameters and yields similar T2I R@1 with lower I2T R@1.
 
 # **Project Goals and Retrieval Task**
 
@@ -21,6 +23,7 @@ Using the published OpenAI checkpoint as our zero-shot baseline and initializati
 1. Can text-only fine-tuning adapt CLIP to Flickr30K while the image encoder remains fixed?  
 2. How does a spatial-relation margin loss affect Recall@1 versus deeper cutoffs (Recall@5, Recall@10)?  
 3. How do the pretrained and Flickr30K-adapted models transfer to the Winoground compositionality benchmark?
+4. How much retrieval performance does text-side LoRA retain with fewer trainable parameters?
 
 # **Methods**
 
@@ -52,6 +55,10 @@ While α sharpens the softmax distribution and its gradients during training, it
 ![Equation (4). The spatial margin loss averages the positive part of the margin minus the matched score plus the reversed-caption score.](equations/04-spatial-margin.svg)
 
 where \[a\]₊ \= max(a, 0\) and m is the margin. The total objective is L\_CLIP \+ λ L\_margin; when H is empty, the margin term is omitted. Preserving entities and phrasing forces the model to rely on the altered spatial relation, though rule-based reversals can introduce ambiguity when both readings are plausible ([CS5489-G21 archived experiment code](https://github.com/jerryluo0517-cyber/CS5489-G21/tree/8809f0e753c03579b738243e9eb73cac72d3e41e/cs5489_sanitized/project)).
+
+## **Text-side low-rank adaptation**
+
+Low-rank adaptation (LoRA) freezes the pretrained weights and learns a low-rank update to selected weight matrices. We add separate rank-8 updates to the query and value projections in each CLIP text attention block and scale the updates by alpha divided by rank, with alpha set to 16. We train the low-rank weights and the logit scale. The pretrained image and text weights stay fixed. This tests whether a smaller set of trainable parameters can adapt retrieval to Flickr30K. [LoRA paper](https://arxiv.org/abs/2106.09685)
 
 # **Data and Experimental Setup**
 
@@ -138,6 +145,17 @@ We re-scored archived CUDA similarity matrices for E0, E1, and E2 across all 400
 
 #### ***Analysis***
 
+## **Text-side LoRA pilot**
+
+We compared LoRA with ordinary text-encoder fine-tuning on Apple MPS. Both runs started from the same pretrained checkpoint, kept the image encoder frozen, and used the same 3,000 training images and 15,000 captions. Each run used seed 5489, one epoch, 188 AdamW updates, weight decay 0.01, and equal weights for the two contrastive directions. Both encoded all five captions per image and computed the image-to-text cross-entropy separately for each caption position, with one correct caption per image in each position. The learning rate was 1e-5 for ordinary fine-tuning and 1e-4 for LoRA.
+
+**Table 5.** LoRA pilot on the fixed Flickr30K validation split with 1,014 images and 5,070 captions. Each recall cell reports R@1, R@5, and R@10, in that order.
+
+| Method | Trainable parameters | T2I recall | I2T recall |
+| --- | ---: | ---: | ---: |
+| Ordinary text fine-tuning | 63,428,097 | 65.94% / 87.95% / 93.14% | 84.91% / 97.44% / 98.82% |
+| Text-side LoRA | 196,609 | 66.27% / 88.15% / 93.23% | 82.84% / 96.94% / 98.72% |
+
 # **Discussion and Limitations**
 
 ## **Text adaptation drives R@1 gains with query-level turnover**
@@ -148,6 +166,10 @@ Individual examples illustrate the turnover in Fig. 2: a query describing pedest
 ## **Spatial hard negatives trade R@1 for deeper recall**
 
 Adding the spatial-relation margin alters local score ordering for closely matched candidates, lifting R@5 and R@10 slightly at the expense of R@1. Two factors limit this approach: the margin applies only to captions with reversible spatial phrases, and a frozen global image embedding often captures object identities more strongly than fine-grained spatial relations. In addition, rule-based reversals can be noisy when the reversed caption remains visually plausible.
+
+## **Parameter efficiency and retrieval trade-off**
+
+LoRA updated 0.31% as many parameters as ordinary text fine-tuning. Its validation R@1 changed by +0.34 percentage points for T2I and −2.07 points for I2T relative to the pilot control. This comparison reflects the specific learning rates used for the two methods and one training seed. The pilot scores describe validation performance after one epoch on the training subset.
 
 ## **Scope and limitations**
 
@@ -160,7 +182,7 @@ The environment setup script (scripts/setup\_project.py), unit test suite (49 pa
 
 # **Conclusion**
 
-Text-only fine-tuning of CLIP on Flickr30K improves held-out retrieval across all evaluated cutoffs, raising R@1 by 9.26 pp for T2I and 8.20 pp for I2T. Adding a spatial-relation hard-negative margin produces small gains at R@5 and R@10 but lowers R@1 on Flickr30K, and neither adapted model improves overall Group accuracy on Winoground.
+Text-only fine-tuning of CLIP on Flickr30K improves held-out retrieval across all evaluated cutoffs, raising R@1 by 9.26 pp for T2I and 8.20 pp for I2T. Adding a spatial-relation hard-negative margin produces small gains at R@5 and R@10 but lowers R@1 on Flickr30K, and neither E1 nor E2 improves overall Group accuracy on Winoground. The LoRA pilot retained similar text-to-image recall with fewer trainable parameters and showed a larger drop in image-to-text R@1.
 
 ## **Team contributions**
 
@@ -179,6 +201,8 @@ Text-only fine-tuning of CLIP on Flickr30K improves held-out retrieval across al
 6\. AnyModal, Flickr30K, Parquet mirror. [\[Online version\]](https://huggingface.co/datasets/AnyModal/flickr30k/tree/4e67dafc9f603fe99c42776c9c3e199d993c7872)  
 7\. CS5489 project team, CS5489-G21, implementation, experiment records, and course report, commit e1a89fd. [\[Online version\]](https://github.com/jerryluo0517-cyber/CS5489-G21/tree/e1a89fd9c6fc69eea402eb3ba6d498bee376fa2c)  
 8\. T. Thrush et al., “Winoground: Probing vision and language models for visio-linguistic compositionality,” in Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, 2022, pp. 5238–5248. [\[Online version\]](https://openaccess.thecvf.com/content/CVPR2022/papers/Thrush_Winoground_Probing_Vision_and_Language_Models_for_Visio-Linguistic_Compositionality_CVPR_2022_paper.pdf)
+
+9\. E. J. Hu et al., “LoRA: Low-rank adaptation of large language models,” arXiv:2106.09685, 2021. [\[Online version\]](https://arxiv.org/abs/2106.09685)
 
 # **Appendix. Data and Reproduction Commands**
 
