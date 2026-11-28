@@ -8,9 +8,9 @@ CS5489-G21 Course Project Report \| Machine Learning: Algorithms and Application
 
 We built a bidirectional image–text retrieval system using pretrained OpenAI CLIP features, fine-tuning the text encoder while keeping the image encoder frozen. On the Flickr30K test set, Recall@1 rose from 59.34% to 68.60% for text-to-image (T2I) search and from 78.50% to 86.70% for image-to-text (I2T) search.
 
-In archived cluster runs, adding a spatial-relation hard-negative margin yielded slight gains at Recall@5 and Recall@10 while lowering Recall@1 on Flickr30K. On Winoground, neither E1 nor E2 improves overall Group accuracy (dropping from 8.75% to 6.75% and 6.50%).
+Spatial-relation hard negatives (E2) yielded small gains at R@5 and R@10 in the archived Flickr30K comparison, with lower R@1. A separate validation pilot found that LoRA used 0.31% as many trainable parameters as ordinary text fine-tuning, with a 0.34 percentage-point gain in T2I R@1 and a 2.07-point decline in I2T R@1. On Winoground, the Group scores for E0, E1, and E2 were 8.75%, 6.75%, and 6.50%.
 
-A smaller Flickr30K validation experiment compares ordinary text fine-tuning with low-rank adaptation (LoRA). LoRA uses 0.31% as many trainable parameters and yields similar T2I R@1 with lower I2T R@1.
+Three-fold cross-validation on 3,000 training images selected a learning rate of 5e-6 for the one-epoch E1 setting. On Flickr30K, E1 improved T2I R@1 across all eight image clusters. Fusing the original and fine-tuned text vectors improved T2I R@1 by 0.70 percentage points over full E1 and lowered I2T R@1 by 0.10 points.
 
 # **Project Goals and Retrieval Task**
 
@@ -18,7 +18,7 @@ Dual-encoder models like [CLIP](https://proceedings.mlr.press/v139/radford21a.ht
 
 Let the gallery contain M unique images x₁, …, x\_M, each paired with five human-written captions Cᵢ \= {c\_{i1}, …, c\_{i5}}. For a T2I query c\_{ij}, the ground truth is xᵢ; for an I2T query xᵢ, all five captions in Cᵢ are positives. Rows represent images and columns represent captions. T2I ranks images within the query caption’s column, and I2T ranks captions within the query image’s row.
 
-Using the published OpenAI checkpoint as our zero-shot baseline and initialization, we investigate three questions:
+Using the published OpenAI checkpoint as our zero-shot baseline and initialization, we investigate four questions:
 
 1. Can text-only fine-tuning adapt CLIP to Flickr30K while the image encoder remains fixed?  
 2. How does a spatial-relation margin loss affect Recall@1 versus deeper cutoffs (Recall@5, Recall@10)?  
@@ -54,7 +54,7 @@ While α sharpens the softmax distribution and its gradients during training, it
 
 ![Equation (4). The spatial margin loss averages the positive part of the margin minus the matched score plus the reversed-caption score.](equations/04-spatial-margin.svg)
 
-where \[a\]₊ \= max(a, 0\) and m is the margin. The total objective is L\_CLIP \+ λ L\_margin; when H is empty, the margin term is omitted. Preserving entities and phrasing forces the model to rely on the altered spatial relation, though rule-based reversals can introduce ambiguity when both readings are plausible ([CS5489-G21 archived experiment code](https://github.com/jerryluo0517-cyber/CS5489-G21/tree/8809f0e753c03579b738243e9eb73cac72d3e41e/cs5489_sanitized/project)).
+where \[a\]₊ \= max(a, 0\) and m is the margin. The total objective is L\_CLIP \+ λ L\_margin. The margin applies only to eligible descriptions. By holding the named entities and most of the wording fixed, the comparison tests whether explicit supervision on spatial relations improves ranking. A rule-generated reversal can still be ambiguous when both readings are plausible ([CS5489-G21 archived experiment code](https://github.com/jerryluo0517-cyber/CS5489-G21/tree/8809f0e753c03579b738243e9eb73cac72d3e41e/cs5489_sanitized/project)).
 
 ## **Text-side low-rank adaptation**
 
@@ -156,6 +156,8 @@ We compared LoRA with ordinary text-encoder fine-tuning on Apple MPS. Both runs 
 | Ordinary text fine-tuning | 63,428,097 | 65.94% / 87.95% / 93.14% | 84.91% / 97.44% / 98.82% |
 | Text-side LoRA | 196,609 | 66.27% / 88.15% / 93.23% | 82.84% / 96.94% / 98.72% |
 
+A rerun of both arms on Apple MPS reproduced all reported recall scores and trainable parameter counts. [Reproduction output](flickr30k_lora_pilot_results.json)
+
 ## **Retrieval performance across image clusters**
 
 We used K-means to examine where text fine-tuning helped. Using seed 5489, we sampled 3,000 Flickr30K training images, encoded them on CPU with the frozen OpenAI CLIP image encoder, and fitted eight clusters with ten initializations on the normalized 512-dimensional features. Each of the 1,000 test images was assigned to its nearest training cluster center. Both E0 and E1 used the same image features and cluster assignments. We ranked the full test gallery and then grouped the queries by the correct image for T2I and the input image for I2T.
@@ -224,16 +226,18 @@ LoRA updated 0.31% as many parameters as ordinary text fine-tuning. Its validati
 
 ## **Scope and limitations**
 
-Our local comparison uses a single train/validation/test split and one random seed (5489), and evaluates retrieval strictly under Flickr30K's image-level annotations rather than general visual reasoning.
+The full-data local comparison uses one fixed train/validation/test split and one training seed (5489). The three-fold experiment measures variation across folds of a training subset using the same seed. The retrieval results are specific to Flickr30K’s image-level annotations and candidate gallery.
 
 # **Implementation and Reproducibility**
 
 Inference and evaluation are implemented in src/clip\_retrieval/ ([CS5489-G21 repository](https://github.com/jerryluo0517-cyber/CS5489-G21/tree/e1a89fd9c6fc69eea402eb3ba6d498bee376fa2c)). A YAML configuration specifies paths, checkpoints, devices, and deterministic scoring; each run logs resolved inputs, manifest and checkpoint SHA-256 digests, and software versions to run.json. A separate module implements [Winoground](https://openaccess.thecvf.com/content/CVPR2022/papers/Thrush_Winoground_Probing_Vision_and_Language_Models_for_Visio-Linguistic_Compositionality_CVPR_2022_paper.pdf)'s Text, Image, and Group metrics.  
-The environment setup script (scripts/setup\_project.py), unit test suite (49 passing pytest tests), Ruff checks, and the paired transition figure live on the main branch ([CS5489-G21 repository](https://github.com/jerryluo0517-cyber/CS5489-G21/tree/e1a89fd9c6fc69eea402eb3ba6d498bee376fa2c)). The archived cluster revision (cs5489\_sanitized/project/) contains train\_plain.py and the interactive Gradio demo app.py ([archived experiment code](https://github.com/jerryluo0517-cyber/CS5489-G21/tree/8809f0e753c03579b738243e9eb73cac72d3e41e/cs5489_sanitized/project)). The local evaluator reproduces all six test recalls from the archived evaluator.
+The environment setup script (scripts/setup\_project.py), unit test suite (49 passing pytest tests), Ruff checks, and the paired transition figure live on the main branch ([CS5489-G21 repository](https://github.com/jerryluo0517-cyber/CS5489-G21/tree/e1a89fd9c6fc69eea402eb3ba6d498bee376fa2c)). The archived cluster revision (cs5489\_sanitized/project/) contains the full-run training script train\_plain.py ([archived experiment code](https://github.com/jerryluo0517-cyber/CS5489-G21/tree/8809f0e753c03579b738243e9eb73cac72d3e41e/cs5489_sanitized/project)). The local evaluator reproduces all six test recalls from the archived evaluator.
 
 # **Conclusion**
 
-Text-only fine-tuning of CLIP on Flickr30K improves held-out retrieval across all evaluated cutoffs, raising R@1 by 9.26 pp for T2I and 8.20 pp for I2T. Adding a spatial-relation hard-negative margin produces small gains at R@5 and R@10 but lowers R@1 on Flickr30K, and neither E1 nor E2 improves overall Group accuracy on Winoground. The LoRA pilot retained similar text-to-image recall with fewer trainable parameters and showed a larger drop in image-to-text R@1.
+Freezing the image encoder and fine-tuning the text encoder improved all six Flickr30K recall metrics. Full E1 raised R@1 by 9.26 percentage points for text-to-image retrieval and 8.20 points for image-to-text retrieval. The cluster analysis found T2I gains in all eight clusters, with the size of the gain varying across groups. Three-fold cross-validation favored 5e-6 over 1e-5 for the 3,000-image, one-epoch training setting used in that comparison.
+
+E2 improved recall at deeper cutoffs while lowering R@1 in the archived Flickr30K comparison. LoRA reduced the number of trainable parameters to 0.31% of the plain pilot and retained similar T2I R@1, with lower I2T R@1. The validation-selected text mixture raised test T2I R@1 by 0.70 points over full E1 and lowered I2T R@1 by 0.10 points. It requires both text encoders at inference.
 
 ## **Team contributions**
 
@@ -257,4 +261,4 @@ Text-only fine-tuning of CLIP on Flickr30K improves held-out retrieval across al
 
 # **Appendix. Data and Reproduction Commands**
 
-The reproduction guide starts from a clean checkout and lists the pinned data preparation, checkpoint verification, full E0 and E1 runs, three-fold experiment, and feature analyses. The exporter regenerated all three manifests in a clean directory from the original Parquet shards. Their SHA-256 values match the recorded splits. [Reproduction guide](FLICKR30K_REPRODUCTION.md) · [Full-run data and checkpoint digests](flickr30k_results.json)
+The reproduction guide starts from a clean checkout and lists the pinned data preparation, checkpoint verification, full E0 and E1 runs, three-fold experiment, matched LoRA pilot, and feature analyses. The exporter regenerated all three manifests in a clean directory from the original Parquet shards. Their SHA-256 values match the recorded splits. [Reproduction guide](FLICKR30K_REPRODUCTION.md) · [Full-run data and checkpoint digests](flickr30k_results.json)

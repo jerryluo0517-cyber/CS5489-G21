@@ -42,6 +42,19 @@ PY
 )" && export CS5489_INITIAL_CHECKPOINT
 ```
 
+## Reproduce the text-side LoRA pilot
+
+Run this from the main checkout after preparing the data and initial checkpoint. The script trains the ordinary text encoder at 1e-5 and the rank-8 query/value LoRA adapters at 1e-4, starting both from the pinned OpenAI checkpoint. Both arms use the same 3,000 training images, 15,000 captions, 188 updates, and the fixed 1,014-image validation split.
+
+```sh
+export PYTORCH_ENABLE_MPS_FALLBACK=1
+"$CS5489_PYTHON" scripts/flickr30k_lora_pilot.py \
+  --project "$CS5489_PROJECT" --initial-checkpoint "$CS5489_INITIAL_CHECKPOINT" \
+  --device auto --output output/flickr30k-lora-pilot/reproduction.json
+```
+
+Use `--device mps` to match the original Apple GPU runs. The JSON records the trainable parameter counts, bidirectional R@1/5/10, checkpoint hash, manifest hashes, and sampling seed. [LoRA runner](../../scripts/flickr30k_lora_pilot.py) · [Verified Apple MPS results](flickr30k_lora_pilot_results.json)
+
 ## Reproduce the full E0 and E1 baseline experiment
 
 The three epochs in this section reproduce the original full training run. Use the same device for both evaluations. Set the device to MPS for the original local hardware or use automatic device selection.

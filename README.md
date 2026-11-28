@@ -196,6 +196,7 @@ scripts/
 ├── setup_environment.sh
 ├── prepare_flickr30k.py
 ├── flickr30k_e1_cv.py
+├── flickr30k_lora_pilot.py
 ├── flickr30k_cluster.py
 ├── flickr30k_text_fusion.py
 ├── flickr30k_pca_cv.py

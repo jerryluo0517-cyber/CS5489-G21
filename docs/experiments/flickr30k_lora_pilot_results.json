@@ -1,0 +1,50 @@
+{
+  "model": "OpenAI CLIP ViT-B-32-quickgelu",
+  "device": "mps",
+  "torch_version": "2.14.1",
+  "open_clip_version": "4.2.2",
+  "initial_checkpoint_sha256": "e6d1bd7789aa45192b3bf90570a789b478bae1b74ebcce7eddd908e83a2b7c31",
+  "train_manifest_sha256": "d5dd50ad4258d494ca1caed9283a02179939f3351f4ec83d81e54fe363cb0b19",
+  "validation_manifest_sha256": "ee6f701c58f331be39576cba5ee30878831743aa794cb9ed44e72884be5ac12d",
+  "sampled_ids_sha256": "e32c523149dcb5cba9f3fceb84f9422f62d1bb8dab306ea255b550a9c444e73a",
+  "seed": 5489,
+  "training_images": 3000,
+  "training_captions_per_arm": 15000,
+  "validation_images": 1014,
+  "validation_captions": 5070,
+  "epochs": 1,
+  "optimizer": "AdamW",
+  "weight_decay": 0.01,
+  "max_images_per_batch": 16,
+  "updates_per_arm": 188,
+  "lora": {
+    "rank": 8,
+    "alpha": 16,
+    "targets": [
+      "query",
+      "value"
+    ]
+  },
+  "validation": {
+    "plain": {
+      "learning_rate": 1e-05,
+      "trainable_parameters": 63428097,
+      "text_to_image_R@1": 65.93688362919133,
+      "text_to_image_R@5": 87.94871794871794,
+      "text_to_image_R@10": 93.13609467455622,
+      "image_to_text_R@1": 84.91124260355029,
+      "image_to_text_R@5": 97.43589743589743,
+      "image_to_text_R@10": 98.81656804733728
+    },
+    "lora": {
+      "learning_rate": 0.0001,
+      "trainable_parameters": 196609,
+      "text_to_image_R@1": 66.27218934911244,
+      "text_to_image_R@5": 88.14595660749507,
+      "text_to_image_R@10": 93.23471400394477,
+      "image_to_text_R@1": 82.84023668639054,
+      "image_to_text_R@5": 96.94280078895463,
+      "image_to_text_R@10": 98.71794871794873
+    }
+  }
+}
