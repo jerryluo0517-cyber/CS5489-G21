@@ -22,19 +22,19 @@ We use the same OpenAI checkpoint for zero-shot retrieval and as the starting po
 
 # **CLIP contrastive pretraining**
 
-OpenAI pretrained CLIP on 400 million web image–text pairs. For a batch of N pairs (xᵢ, cᵢ), the image encoder f\_θ and text encoder g\_φ produce unit vectors. [CLIP paper](https://proceedings.mlr.press/v139/radford21a.html)
+OpenAI pretrained CLIP on 400 million web image–text pairs. For a batch of $`N`$ image–caption pairs $`\{(x_i, c_i)\}_{i=1}^{N}`$, the image encoder $`f_\theta`$ and text encoder $`g_\phi`$ produce unit vectors. [CLIP paper](https://proceedings.mlr.press/v139/radford21a.html)
 
 ![Equation (1). The image and caption embeddings are each divided by their Euclidean norm.](equations/01-normalized-embeddings.svg)
 
-The N × N matrix S contains a scaled cosine score for each image–caption pair in the batch.
+The $`N \times N`$ matrix $`S`$ contains a scaled cosine score for each image–caption pair in the batch.
 
 ![Equation (2). S_ij equals alpha times the dot product of v_i and t_j. Alpha equals exp(s) and 1 divided by tau.](equations/02-clip-logits.svg)
 
-The learned log-scale parameter is s and the temperature is τ. The diagonal contains matched pairs. The other entries serve as negatives. CLIP averages cross-entropy in both retrieval directions.
+The learned log-scale parameter is $`s`$ and the temperature is $`\tau`$. The diagonal contains matched pairs. The other entries serve as negatives. CLIP averages cross-entropy in both retrieval directions.
 
 ![Equation (3). The CLIP objective averages the image-to-text and text-to-image cross-entropy losses.](equations/03-contrastive-loss.svg)
 
-Increasing α sharpens the training softmax. At inference, applying the same positive scale to every score preserves the ranking.
+Increasing $`\alpha`$ sharpens the training softmax. At inference, applying the same positive scale to every score preserves the ranking.
 
 # **Zero-shot baseline and text-tower adaptation**
 
@@ -43,15 +43,15 @@ Increasing α sharpens the training softmax. At inference, applying the same pos
 
 # **Spatial-relation hard-negative loss**
 
-E2 adds a margin loss to Eq. (3). For each eligible caption cᵢ, we reverse a spatial term such as “above” or “below” to create cᵢ⁻, with normalized text feature tᵢ⁻. H is the set of edited captions in the batch.
+E2 adds a margin loss to Eq. (3). We reverse a spatial term such as “above” or “below” in each eligible caption $`c_i`$ to create the negative caption $`c_i^{-}`$. Its normalized text feature is $`t_i^{-}`$. The set $`H`$ contains the indices of the edited captions in the batch.
 
 ![Equation (4). The spatial margin loss averages the positive part of the margin minus the matched score plus the reversed-caption score.](equations/04-spatial-margin.svg)
 
-Here \[a\]₊ \= max(a, 0) and m is the margin. The full loss is L\_CLIP \+ λ L\_margin. Swapping the spatial term keeps the objects and most of the wording fixed, so the extra loss targets the edited relation. Some edits produce another plausible caption. [Archived training code](https://github.com/jerryluo0517-cyber/CS5489-G21/tree/8809f0e753c03579b738243e9eb73cac72d3e41e/cs5489_sanitized/project)
+Here $`[a]_+ = \max(a, 0)`$ and $`m`$ is the margin. The full loss is $`\mathcal{L}_{\mathrm{CLIP}} + \lambda\,\mathcal{L}_{\mathrm{margin}}`$, with $`\lambda`$ setting the margin weight. Swapping the spatial term keeps the objects and most of the wording fixed, so the extra loss targets the edited relation. Some edits produce another plausible caption. [Archived training code](https://github.com/jerryluo0517-cyber/CS5489-G21/tree/8809f0e753c03579b738243e9eb73cac72d3e41e/cs5489_sanitized/project)
 
 ## **Text-side low-rank adaptation**
 
-To train fewer parameters, we freeze the pretrained weights and add rank-8 updates to the query and value projections in each text attention block. We scale the updates by α/r with α = 16. We train the low-rank weights and logit scale. [LoRA paper](https://arxiv.org/abs/2106.09685)
+To train fewer parameters, we freeze the pretrained weights and add low-rank updates to the query and value projections in each text attention block. We scale them by $`\alpha_{\mathrm{LoRA}}/r`$ with $`r = 8`$ and $`\alpha_{\mathrm{LoRA}} = 16`$. We train the low-rank weights and logit scale. [LoRA paper](https://arxiv.org/abs/2106.09685)
 
 # **Data and Experimental Setup**
 
@@ -71,7 +71,7 @@ Before tokenization, captions have a median of 11 words in each split. The middl
 
 ## **Evaluation protocol**
 
-We report R@1, R@5, and R@10. For query q in Q, r\_q is the rank of its first labeled match.
+We report R@1, R@5, and R@10. For each query $`q \in Q`$, $`r_q`$ is the rank of its first labeled match.
 
 ![Equation (5). Recall at K is the fraction of queries with a labeled match at rank K or better.](equations/05-recall-at-k.svg)
 
@@ -81,7 +81,7 @@ T2I ranks 1,000 images for each of 5,000 captions. I2T ranks 5,000 captions for 
 
 We evaluated E0 and E1 on Apple MPS. We trained E1 for three epochs with AdamW, learning rate 1e-5, weight decay 0.01, batch size 64, and seed 5489. Training took about 1,106 seconds after image features were cached. We chose epoch 3 by the sum of validation T2I and I2T R@1.
 
-In the archived CUDA comparison, E1 and E2 shared the model, splits, learning rate, batch size, seed, and three-epoch schedule. Both used epoch 3. E2 used m = 0.10 and λ = 0.50. [Archived runs](https://github.com/jerryluo0517-cyber/CS5489-G21/tree/8809f0e753c03579b738243e9eb73cac72d3e41e/cs5489_sanitized/project)
+In the archived CUDA comparison, E1 and E2 shared the model, splits, learning rate, batch size, seed, and three-epoch schedule. Both used epoch 3. E2 used $`m = 0.10`$ and $`\lambda = 0.50`$. [Archived runs](https://github.com/jerryluo0517-cyber/CS5489-G21/tree/8809f0e753c03579b738243e9eb73cac72d3e41e/cs5489_sanitized/project)
 
 # **Experimental Results**
 
