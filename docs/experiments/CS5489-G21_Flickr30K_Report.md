@@ -28,15 +28,15 @@ Using the published OpenAI checkpoint as our zero-shot baseline and initializati
 
 [CLIP](https://proceedings.mlr.press/v139/radford21a.html) jointly trains an image encoder f\_θ and a text encoder g\_φ on 400 million web image–text pairs. Given a minibatch of N matched pairs {(xᵢ, cᵢ)} for i \= 1, …, N, their L2-normalized embeddings are:
 
-vᵢ \= f\_θ(xᵢ) / ‖f\_θ(xᵢ)‖₂,   tᵢ \= g\_φ(cᵢ) / ‖g\_φ(cᵢ)‖₂   (1)
+![Equation (1). The image and caption embeddings are each divided by their Euclidean norm.](equations/01-normalized-embeddings.svg)
 
 The N × N logit matrix S has entries:
 
-Sᵢⱼ \= α · (vᵢᵀ tⱼ),   α \= exp(s) \= 1 / τ   (2)
+![Equation (2). S_ij equals alpha times the dot product of v_i and t_j. Alpha equals exp(s) and 1 divided by tau.](equations/02-clip-logits.svg)
 
 where s is a learnable logit-scale parameter and τ is the temperature. Diagonal entries represent matched pairs and off-diagonal entries act as in-batch negatives. The symmetric cross-entropy loss is:
 
-L\_CLIP \= (1 / 2N) Σᵢ₌₁ᴺ \[ −log( exp(Sᵢᵢ) / Σⱼ₌₁ᴺ exp(Sᵢⱼ) ) − log( exp(Sᵢᵢ) / Σⱼ₌₁ᴺ exp(Sⱼᵢ) ) \]   (3)
+![Equation (3). The CLIP objective averages the image-to-text and text-to-image cross-entropy losses.](equations/03-contrastive-loss.svg)
 
 While α sharpens the softmax distribution and its gradients during training, it does not affect inference-time cosine rankings.
 
@@ -49,7 +49,8 @@ While α sharpens the softmax distribution and its gradients during training, it
 
 * **E2 (Spatial margin):** Augments Eq. (3) with a margin loss on captions containing reversible spatial relations (e.g., above vs. below). For each eligible caption cᵢ, the training script generates a minimally edited negative cᵢ⁻ with normalized embedding tᵢ⁻. Over the eligible subset H in a batch, the margin term is:
 
-L\_margin \= (1 / \|H\|) Σ\_{i ∈ H} \[ m − vᵢᵀ tᵢ \+ vᵢᵀ tᵢ⁻ \]₊   (4)  
+![Equation (4). The spatial margin loss averages the positive part of the margin minus the matched score plus the reversed-caption score.](equations/04-spatial-margin.svg)
+
 where \[a\]₊ \= max(a, 0\) and m is the margin. The total objective is L\_CLIP \+ λ L\_margin; when H is empty, the margin term is omitted. Preserving entities and phrasing forces the model to rely on the altered spatial relation, though rule-based reversals can introduce ambiguity when both readings are plausible ([CS5489-G21 archived experiment code](https://github.com/jerryluo0517-cyber/CS5489-G21/tree/8809f0e753c03579b738243e9eb73cac72d3e41e/cs5489_sanitized/project)).
 
 # **Data and Experimental Setup**
@@ -70,8 +71,10 @@ Pre-tokenization word counts are consistent across splits: median 11 words (IQR 
 
 ## **Evaluation protocol**
 
-We report Recall@K for K ∈ {1, 5, 10}. For query q, let r\_q be the rank of its highest-ranked ground-truth match; over query set Q,  
-Recall@K \= (1 / \|Q\|) Σ\_{q ∈ Q} 𝟙(r\_q ≤ K)   (5)  
+We report Recall@K for K ∈ {1, 5, 10}. For query q, let r\_q be the rank of its highest-ranked ground-truth match; over query set Q, we compute
+
+![Equation (5). Recall at K is the fraction of queries with a labeled match at rank K or better.](equations/05-recall-at-k.svg)
+
 T2I evaluates 5,000 caption queries against 1,000 images; I2T evaluates 1,000 image queries against 5,000 captions, succeeding when any of the image's five captions appears in the top K. All comparisons share the exact candidate pool, preprocessing, tokenizer, and deterministic tie handling.
 
 ## **Training and checkpoint selection**
