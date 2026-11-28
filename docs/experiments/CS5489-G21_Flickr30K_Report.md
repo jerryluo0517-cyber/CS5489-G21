@@ -10,7 +10,7 @@ Machine Learning: Algorithms and Applications · City University of Hong Kong, 2
 
 We built a system that finds images from a written description and captions for a given image. Both searches use pretrained OpenAI CLIP features. We fine-tuned the text encoder while keeping the image encoder fixed. On the Flickr30K test set, the share of queries with a correct first result (Recall@1) rose from 59.34% to 68.60% for text-to-image search and from 78.50% to 86.70% for image-to-text search.
 
-In the archived cluster runs, spatial hard negatives gave small gains at Recall@5 and Recall@10 and lowered Recall@1 on Flickr30K. On Winoground, both directional scores rose relative to plain fine-tuning, while Group changed from 6.75% to 6.50%. In a separate test on zero-shot features, shared PCA retained 93.09% of development variance at 256 dimensions. That compression lowered Recall@1 by 10.94 percentage points for text-to-image search and 38.70 for image-to-text search.
+In the archived cluster runs, spatial hard negatives gave small gains at Recall@5 and Recall@10 and lowered Recall@1 on Flickr30K. In a separate test on zero-shot features, shared PCA retained 93.09% of development variance at 256 dimensions. That compression lowered Recall@1 by 10.94 percentage points for text-to-image search and 38.70 for image-to-text search.
 
 ## Project Goals and Retrieval Task
 
@@ -165,13 +165,7 @@ We re-scored archived CUDA similarities for E0 and the same E1 and E2 checkpoint
 | E1 (plain fine-tuning) | 32.00% (128) | 9.25% (37) | 6.75% (27) |
 | E2 (spatial hard negatives) | 32.75% (131) | 10.75% (43) | 6.50% (26) |
 
-Relative to E1, E2 passed 3 more groups on Text and 6 more on Image. On Group, 5 examples changed from fail to pass and 6 changed from pass to fail. The net loss was one group, or 0.25 percentage points. The exact two-sided McNemar test on those 11 changed Group outcomes gives *p* = 1.00.
-
-#### Why the Group score stayed roughly flat
-
-The number of groups passing only one direction increased. From E1 to E2, the number passing only Text rose from 101 to 105, and the number passing only Image rose from 10 to 17. Group measures the overlap between the two sets of successes, which changed from 27 to 26 groups. [Paired group counts](winoground_results.json)
-
-Two properties of the training signal may limit its transfer. First, the archived E2 rule could generate an edit for 9,857 of the 145,000 Flickr30K training descriptions (6.80%). This measures eligibility under the rule. The captions actually used depend on which description was sampled for each image during training. Second, the added margin teaches one image to prefer its original caption to a spatial-word substitution, such as “above” changed to “below.” Winoground uses the same words or morphemes in different orders and requires matching in both directions, including cases that change who performs an action or which object has an attribute [3, 8]. The restricted coverage and difference in training signal are plausible explanations. The small Group difference from one training seed leaves their individual effects unresolved.
+#### Analysis
 
 ### Shared PCA model selection and test performance
 
