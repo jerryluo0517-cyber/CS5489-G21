@@ -333,6 +333,7 @@ Pretrained CLIP remained ahead on Winoground Group in both comparisons. The loca
 | Name | EID | Contribution | Share |
 | :---- | :---- | :---- | ----: |
 | Chen_Junjie |  | E3 method design, training, validation, and analysis |  |
+| Junyi LUO | junyiluo2 | Bidirectional retrieval implementation using pretrained CLIP, full-data E1 reproduction and evaluation, cross-validation, LoRA and feature analysis, report writing, and code packaging. |  |
 | **Total** |  |  |  |
 
 ## References
