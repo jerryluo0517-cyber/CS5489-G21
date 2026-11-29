@@ -4,11 +4,13 @@
 
 CS5489-G21 Course Project Report \| Machine Learning: Algorithms and Applications · City University of Hong Kong, 2026/27 Semester A
 
-## Summary
+## Abstract
 
 On Flickr30K, fine-tuning CLIP’s text encoder raised first-result recall (R@1) from **59.34% to 68.60%** for text-to-image (T2I) and from **78.50% to 86.70%** for image-to-text (I2T). Text-to-image R@1 rose in all eight image clusters.
 
 Pretrained CLIP passed **35 of 400 groups** in the archived Winoground comparison. Plain fine-tuning brought that count to 27. Adding spatial hard negatives improved Flickr30K recall at ranks 5 and 10 and raised Winoground’s Text and Image scores. The Group count fell to 26.
+
+**Keywords** CLIP, cross-modal retrieval, contrastive pretraining, text-tower fine-tuning, Flickr30K, Winoground
 
 ## Project Goals and Retrieval Task
 
@@ -340,13 +342,13 @@ Pretrained CLIP remained ahead on Winoground Group in both comparisons. The loca
 
 1. A. Radford et al., “Learning transferable visual models from natural language supervision,” in *Proceedings of the 38th International Conference on Machine Learning*, PMLR, vol. 139, pp. 8748–8763, 2021. [PMLR](https://proceedings.mlr.press/v139/radford21a.html)
 2. ML Foundations, *OpenCLIP*, version 4.2.2. [Source code](https://github.com/mlfoundations/open_clip) · [PyPI release](https://pypi.org/project/open-clip-torch/4.2.2/)
-3. CS5489 project team, *CS5489-G21*, archived experiment code and cluster evaluation, commit 8809f0e. [Archived experiment](https://github.com/jerryluo0517-cyber/CS5489-G21/tree/8809f0e753c03579b738243e9eb73cac72d3e41e/cs5489_sanitized/project)
+3. CS5489 project team, *CS5489-G21*, archived CUDA training code and evaluation records, commit 8809f0e. [Archived experiment](https://github.com/jerryluo0517-cyber/CS5489-G21/tree/8809f0e753c03579b738243e9eb73cac72d3e41e/cs5489_sanitized/project)
 4. P. Young, A. Lai, M. Hodosh, and J. Hockenmaier, “From image descriptions to visual denotations: New similarity metrics for semantic inference over event descriptions,” *Transactions of the Association for Computational Linguistics*, vol. 2, pp. 67–78, 2014. [ACL Anthology](https://aclanthology.org/Q14-1006/)
 5. AnyModal, *Flickr30K* Parquet mirror, revision 4e67daf. [Pinned dataset](https://huggingface.co/datasets/AnyModal/flickr30k/tree/4e67dafc9f603fe99c42776c9c3e199d993c7872)
-6. CS5489 project team, *CS5489-G21*, source code, experiment records, and course report, commit d299e01. [Pinned project version](https://github.com/jerryluo0517-cyber/CS5489-G21/tree/d299e0120962b980b35d12d6abf2926fba21d343)
-7. T. Thrush et al., “Winoground: Probing vision and language models for visio-linguistic compositionality,” in *Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition*, pp. 5238–5248, 2022. [CVF paper](https://openaccess.thecvf.com/content/CVPR2022/papers/Thrush_Winoground_Probing_Vision_and_Language_Models_for_Visio-Linguistic_Compositionality_CVPR_2022_paper.pdf)
-8. E. J. Hu et al., “LoRA: Low-rank adaptation of large language models,” arXiv:2106.09685, 2021. [arXiv](https://arxiv.org/abs/2106.09685)
-9. A. Peleg, N. D. Singh, and M. Hein, “Advancing compositional awareness in CLIP with efficient fine-tuning,” arXiv:2505.24424v2, 2025. [arXiv](https://arxiv.org/abs/2505.24424v2)
+6. CS5489 project team, *CS5489-G21*, application code, experiment records, and reproduction scripts, commit 19e9dc0. [Code submission snapshot](https://github.com/jerryluo0517-cyber/CS5489-G21/tree/19e9dc0fb99acfe5c3d746da8f31c3a9f03d3cb0)
+7. T. Thrush et al., “Winoground: Probing vision and language models for visio-linguistic compositionality,” in *Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition*, pp. 5238–5248, 2022. [CVF paper](https://openaccess.thecvf.com/content/CVPR2022/papers/Thrush_Winoground_Probing_Vision_and_Language_Models_for_Visio-Linguistic_Compositionality_CVPR_2022_paper.pdf) · [arXiv](https://arxiv.org/abs/2204.03162)
+8. E. J. Hu et al., “LoRA: Low-Rank Adaptation of Large Language Models,” in *International Conference on Learning Representations*, 2022. [Author record](https://www.microsoft.com/en-us/research/publication/lora-low-rank-adaptation-of-large-language-models/) · [arXiv](https://arxiv.org/abs/2106.09685)
+9. A. Peleg, N. D. Singh, and M. Hein, “Advancing Compositional Awareness in CLIP with Efficient Fine-Tuning,” in *Advances in Neural Information Processing Systems*, vol. 38, 2025. [NeurIPS proceedings](https://proceedings.neurips.cc/paper_files/paper/2025/hash/526bed91b080ef0cf7f23747215e6353-Abstract-Conference.html) · [arXiv v2](https://arxiv.org/abs/2505.24424v2)
 
 ## Appendix. Data and Reproduction Commands
 
