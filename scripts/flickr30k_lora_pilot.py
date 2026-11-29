@@ -10,7 +10,7 @@ from pathlib import Path
 import numpy as np
 import open_clip
 import torch
-from flickr30k_pca_cv import CAPTIONS_PER_IMAGE, evaluate, load_rows
+from flickr30k_common import CAPTIONS_PER_IMAGE, evaluate, load_rows
 from torch import nn
 from torch.nn import functional as F
 from torch.nn.utils import parametrize

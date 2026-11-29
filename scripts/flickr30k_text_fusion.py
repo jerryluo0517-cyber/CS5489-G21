@@ -7,7 +7,7 @@ from pathlib import Path
 
 import numpy as np
 from flickr30k_cluster import load_features
-from flickr30k_pca_cv import evaluate, load_rows, mean_r1
+from flickr30k_common import evaluate, load_rows, mean_r1
 
 from clip_retrieval.encoder import ClipEncoder
 from clip_retrieval.experiment import hash_file, write_json

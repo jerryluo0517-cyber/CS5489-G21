@@ -7,7 +7,7 @@ import hashlib
 from pathlib import Path
 
 import numpy as np
-from flickr30k_pca_cv import CAPTIONS_PER_IMAGE, load_rows
+from flickr30k_common import CAPTIONS_PER_IMAGE, load_rows
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 from sklearn.cluster import KMeans
 from threadpoolctl import threadpool_limits

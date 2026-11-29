@@ -11,7 +11,7 @@ from pathlib import Path
 
 import numpy as np
 import torch
-from flickr30k_pca_cv import evaluate, load_rows
+from flickr30k_common import evaluate, load_rows
 from torch.nn import functional as F
 
 from clip_retrieval.encoder import ClipEncoder

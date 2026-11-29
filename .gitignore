@@ -16,4 +16,3 @@ output/*
 !output/minimal_clip/
 !output/minimal_clip/metrics.json
 !output/minimal_clip/retrieval_grid.jpg
-!output/pdf/

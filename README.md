@@ -1,8 +1,8 @@
 # CS5489-G21：基于 CLIP 的自然语言图像检索
 
-本项目使用预训练 CLIP 将图像和自然语言描述映射到同一特征空间，通过余弦相似度实现双向检索。Flickr30K 实验比较了原始 CLIP 和冻结图像编码器、微调文本编码器后的模型。
+本项目使用预训练 CLIP 将图像和自然语言描述映射到同一特征空间，通过余弦相似度实现双向检索。实验用 Flickr30K 评估检索，用 Winoground 检验模型区分关系和词序变化的能力。
 
-[报告摘要](docs/experiments/FLICKR30K_REPORT.md#报告摘要) · [完整实验记录](docs/experiments/FLICKR30K_REPORT.md) · [最新英文课程报告（Markdown）](docs/experiments/CS5489-G21_Flickr30K_Report.md) · [Flickr30K 复现指南](docs/experiments/FLICKR30K_REPRODUCTION.md)
+[报告摘要](docs/experiments/FLICKR30K_REPORT.md#报告摘要) · [完整实验记录](docs/experiments/FLICKR30K_REPORT.md) · [课程报告 Version 1](docs/experiments/CS5489-G21_Flickr30K_Report_v1.md) · [Flickr30K 复现指南](docs/experiments/FLICKR30K_REPRODUCTION.md)
 
 ## 仓库导航
 
@@ -10,11 +10,10 @@
 |---|---|
 | 安装和评估 | [快速开始](docs/QUICKSTART.md) · [评估配置与命令](docs/EVALUATION.md) |
 | 课程资料 | [项目要求](docs/course/COURSE_REQUIREMENTS.md) · [评分表](docs/course/COURSE_RUBRIC.md) |
-| 项目资料 | [当前进度](docs/project/PROJECT_STATUS.md) · [CLIP 优化说明](docs/project/CLIP_OPTIMIZATION_GUIDE.md) |
+| 项目资料 | [当前进度](docs/project/PROJECT_STATUS.md) |
 | 实验记录 | [Flickr30K 实验与原始指标](docs/experiments/) · [8 图流程验证](docs/experiments/MINIMAL_CLIP_RESULTS.md) |
 | 代码 | [检索实现](src/clip_retrieval/) · [运行脚本](scripts/) · [配置](configs/) · [测试](tests/) |
-| 报告和示例输出 | [报告配图](output/pdf/) · [8 图输出](output/minimal_clip/) |
-| 历史资料 | [早期方案与旧课程记录](docs/archive/) |
+| 示例输出 | [8 图输出](output/minimal_clip/) |
 
 ## 功能
 
@@ -66,7 +65,6 @@ Windows 在项目目录使用 `py -3.12 scripts/setup_project.py`。
 
 本机模式创建 `.venv`；`--inplace` 安装到 Colab 当前运行时。两种模式生成相同格式的
 本地配置并执行相同检查，后续使用相同的评估参数。
-
 
 脚本安装依赖与测试工具、生成 `configs/local.yaml`，并执行测试、
 依赖检查及设备检测。设备默认自动选择 CUDA、Apple MPS 或 CPU。
@@ -169,60 +167,13 @@ mAP。主流程通过图片索引生成相关性矩阵，同一图片对应的�
 
 ## 代码结构
 
-```text
-configs/
-├── minimal.yaml
-├── minimal_pairs.yaml
-├── evaluate.yaml
-├── clips.yaml
-└── clic_clips.yaml
-src/clip_retrieval/
-├── config.py
-├── data.py
-├── device.py
-├── encoder.py
-├── metrics.py
-├── model_loader.py
-├── evaluation.py
-├── experiment.py
-├── winoground.py
-├── export_winoground.py
-├── retrieval.py
-├── results.py
-├── visualization.py
-└── minimal.py
-scripts/
-├── setup_project.py
-├── setup_environment.sh
-├── prepare_flickr30k.py
-├── flickr30k_e1_cv.py
-├── flickr30k_lora_pilot.py
-├── flickr30k_cluster.py
-├── flickr30k_text_fusion.py
-├── flickr30k_pca_cv.py
-└── run_minimal.sh
-tests/
-├── test_data.py
-├── test_metrics.py
-├── test_pipeline.py
-├── test_model_loader.py
-├── test_winoground.py
-├── test_config.py
-└── test_retrieval.py
-```
-
-阅读顺序建议：`data.py`（图片与 caption 对应关系）→ `model_loader.py`（模型与分词器）→
-`encoder.py`（冻结图文编码）→
-`retrieval.py`（余弦相似度与排序）→ `metrics.py`（指标）→ `results.py`（导出）。
-`minimal.py` 按“读取 → 编码 → 排序 → 评估 → 保存”的顺序串联这些模块。
-
-代码规范：
-
-- Python 变量、函数和文件名使用英文 `snake_case`；
-- 公开函数提供类型标注和简短英文 docstring；
-- 数据路径、模型、设备与 batch size 不写死在代码中；
-- Notebook 用于探索和展示，可复用的逻辑放在 `src/` 中；
-- 输出以小体积 JSON、图片和日志为主，不提交大型数据与权重。
+| 用途 | 入口 |
+|---|---|
+| 图文编码、排序、评分与结果导出 | [检索与评估包](src/clip_retrieval/) · [模型和数据配置](configs/) |
+| Flickr30K 数据准备与训练 | [数据准备](scripts/prepare_flickr30k.py) · [训练与复现指南](docs/experiments/FLICKR30K_REPRODUCTION.md) |
+| Flickr30K 分析 | [学习率交叉验证](scripts/flickr30k_e1_cv.py) · [LoRA](scripts/flickr30k_lora_pilot.py) · [聚类](scripts/flickr30k_cluster.py) · [文本特征融合](scripts/flickr30k_text_fusion.py) |
+| Winoground 配对比较与角色互换 | [复现指南](docs/experiments/WINOGROUND_REPRODUCTION.md) |
+| 自动检查 | [测试](tests/) |
 
 ## 实验结果
 
@@ -235,21 +186,15 @@ tests/
 
 微调配置、逐查询排名变化及复现步骤见 [Flickr30K 实验报告](docs/experiments/FLICKR30K_REPORT.md)。安装流程中的 8 图示例用于检查检索链路，见 [8 图运行记录](docs/experiments/MINIMAL_CLIP_RESULTS.md)。
 
-## 数据集选择
+## 数据集
 
-| 用途 | 数据集 | 适合研究的能力 |
-|---|---|---|
-| 主训练与检索评估 | [Flickr30K](https://shannon.cs.illinois.edu/DenotationGraph/)、[COCO Captions](https://cocodataset.org/#download) | 通用图文匹配、多 caption 对齐与检索适配 |
-| 密集描述训练扩展 | [PixelProse-RedCaps](https://huggingface.co/datasets/tomg-group-umd/pixelprose) | 多正例、细粒度描述及 CLIC-inspired 训练 |
-| 关系／属性训练扩展 | [Visual Genome](https://homes.cs.washington.edu/~ranjay/visualgenome/api.html) | 关系、属性绑定与区域语义 |
-| 组合性评估 | [Winoground](https://huggingface.co/datasets/facebook/winoground)、[SugarCrepe++](https://github.com/Sri-Harsha/scpp)、[ARO](https://github.com/mertyg/vision-language-models-are-bows) | 词序、关系交换、属性与语义改写 |
-
-优先使用一个主训练源并固定独立测试集；挑战性评估集用于检验泛化，不能混入训练后仍当作独立测试。
-当前支持整理后的 YAML 图文清单和 Winoground JSONL，其他原始标注／评估协议需适配。
-数据获取、处理成本与建议规模见[优化说明的数据集章节](docs/project/CLIP_OPTIMIZATION_GUIDE.md#11-可选择的训练数据与挑战性评估集)。
+| 数据集 | 项目用途 |
+|---|---|
+| [Flickr30K](https://shannon.cs.illinois.edu/DenotationGraph/) | 按图片划分训练、验证和测试，使用同图的五条描述评估双向检索 |
+| [Winoground](https://huggingface.co/datasets/facebook/winoground) | 在 400 个完整组上评估组合性匹配，报告 Text、Image 和 Group 分数 |
 
 ## 参考资料
 
-- [CLIP 图文检索与组合性优化说明](docs/project/CLIP_OPTIMIZATION_GUIDE.md)
-- [CLIP：Learning Transferable Visual Models From Natural Language Supervision](https://arxiv.org/pdf/2103.00020)
+- [CLIP](https://arxiv.org/pdf/2103.00020)
+- [Winoground](https://arxiv.org/pdf/2204.03162)
 - [OpenCLIP](https://github.com/mlfoundations/open_clip)
