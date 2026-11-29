@@ -1,9 +1,11 @@
 """Reproducible zero-shot CLIP retrieval on Flickr30k and Winoground."""
 
 import argparse
+import hashlib
 import json
 import time
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 import numpy as np
 import open_clip
@@ -113,7 +115,8 @@ def recall(query, gallery, correct_ids, gallery_ids, ks=(1, 5, 10), chunk=256):
 
 def flickr(args):
     manifest = extract_flickr()
-    records = json.loads(manifest.read_text())
+    manifest_bytes = manifest.read_bytes()
+    records = json.loads(manifest_bytes)
     paths = [ROOT / r["path"] for r in records]
     captions = [c for r in records for c in r["captions"]]
     caption_ids = np.array([r["id"] for r in records for _ in r["captions"]])
@@ -122,16 +125,45 @@ def flickr(args):
     CACHE.mkdir(exist_ok=True)
     tag = "baseline" if not args.checkpoint else Path(args.checkpoint).stem
     feature_path = CACHE / f"flickr30k_test_{MODEL}_{PRETRAINED}_{tag}.npz"
+    checkpoint_digest = None
+    if args.checkpoint:
+        with Path(args.checkpoint).open("rb") as checkpoint_file:
+            checkpoint_digest = hashlib.file_digest(checkpoint_file, "sha256").hexdigest()
+    cache_identity = json.dumps(
+        {
+            "manifest_sha256": hashlib.sha256(manifest_bytes).hexdigest(),
+            "checkpoint_sha256": checkpoint_digest,
+            "model": MODEL,
+            "pretrained": PRETRAINED,
+            "open_clip_version": open_clip.__version__,
+            "torch_version": torch.__version__,
+            "device": dev,
+            "batch_size": args.batch_size,
+        },
+        sort_keys=True,
+    )
     t0 = time.perf_counter()
+    cached_features = None
     if feature_path.exists() and not args.rebuild:
-        saved = np.load(feature_path)
-        image_features, text_features = saved["images"], saved["texts"]
-        if len(image_features) != len(paths) or len(text_features) != len(captions):
-            raise RuntimeError("Feature cache length mismatch; rerun with --rebuild")
+        with np.load(feature_path, allow_pickle=False) as saved:
+            if "identity" in saved and saved["identity"].item() == cache_identity:
+                images, texts = saved["images"], saved["texts"]
+                if len(images) == len(paths) and len(texts) == len(captions):
+                    cached_features = images, texts
+    if cached_features is not None:
+        image_features, text_features = cached_features
     else:
         image_features = encode_images(model, preprocess, paths, dev, args.batch_size)
         text_features = encode_texts(model, tokenizer, captions, dev, args.batch_size)
-        np.savez(feature_path, images=image_features, texts=text_features)
+        with TemporaryDirectory(dir=CACHE) as temporary_dir:
+            temporary_cache = Path(temporary_dir) / "features.npz"
+            np.savez(
+                temporary_cache,
+                identity=cache_identity,
+                images=image_features,
+                texts=text_features,
+            )
+            temporary_cache.replace(feature_path)
     synchronize(dev)
     encoding_seconds = time.perf_counter() - t0
     t0 = time.perf_counter()

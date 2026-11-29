@@ -96,4 +96,6 @@ for model in plain_text_tower_best hard_text_tower_best clic_local_best; do
 done
 ```
 
+The Flickr30K evaluator reuses cached features when the manifest, local checkpoint, and encoding settings match. Use `--rebuild` after changing image files or preprocessing.
+
 The scripts write training histories and evaluation summaries to `results/`, cached test features to `cache/`, and selected weights to `checkpoints/` within the workspace. If you already have the original E3 checkpoint, its SHA-256 is `03b74f3bc493781be8d3d2f5a1b1a68a0cacf7e849a86c0591ac82d896619b1c`.

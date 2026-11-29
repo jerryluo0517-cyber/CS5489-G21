@@ -56,8 +56,8 @@ def joined_image(a, b, left_first, preprocess):
         return preprocess(canvas)
 
 
-def feature(model, x):
-    return torch.nn.functional.normalize(model.encode_text(x).float(), dim=-1)
+def encode_normalized_text(model, tokens):
+    return torch.nn.functional.normalize(model.encode_text(tokens).float(), dim=-1)
 
 
 def contrastive(model, images, text_vec):
@@ -133,6 +133,7 @@ def main():
         weight_decay=0.1,
     )
     checkpoint = ROOT / "checkpoints/clic_local_best.pt"
+    checkpoint.parent.mkdir(parents=True, exist_ok=True)
     RESULTS.mkdir(exist_ok=True)
     initial = validate(model, tokenizer, val_images, val_rows, dev, 64)
     best = initial["text_to_image"]["R@1"] + initial["image_to_text"]["R@1"]
@@ -148,31 +149,47 @@ def main():
                 continue
             model.train()
             optimizer.zero_grad(set_to_none=True)
-            img = torch.from_numpy(mosaic_features[ids]).to(dev)
-            pos = [
-                feature(model, tokenizer([texts[int(i)] for i in ids]).to(dev))
+            composite_image_features = torch.from_numpy(mosaic_features[ids]).to(dev)
+            positive_text_features = [
+                encode_normalized_text(model, tokenizer([texts[int(i)] for i in ids]).to(dev))
                 for texts in positives
             ]
-            cont = sum(contrastive(model, img, t) for t in pos) / 4
-            chosen = [j for j, i in enumerate(ids) if valid[int(i)]]
-            if chosen:
-                neg = feature(model, tokenizer([negatives[int(ids[j])] for j in chosen]).to(dev))
-                x = img[chosen]
-                neg_score = model.logit_scale.exp().clamp(max=100) * (x * neg).sum(-1)
-                sneg = (
+            multi_positive_loss = (
+                sum(
+                    contrastive(model, composite_image_features, text_features)
+                    for text_features in positive_text_features
+                )
+                / 4
+            )
+            valid_negative_positions = [j for j, i in enumerate(ids) if valid[int(i)]]
+            if valid_negative_positions:
+                negative_captions = [negatives[int(ids[j])] for j in valid_negative_positions]
+                negative_text_features = encode_normalized_text(
+                    model, tokenizer(negative_captions).to(dev)
+                )
+                matched_image_features = composite_image_features[valid_negative_positions]
+                negative_scores = model.logit_scale.exp().clamp(max=100) * (
+                    matched_image_features * negative_text_features
+                ).sum(-1)
+                negative_loss = (
                     sum(
                         torch.nn.functional.softplus(
-                            neg_score
-                            - model.logit_scale.exp().clamp(max=100) * (x * p[chosen]).sum(-1)
+                            negative_scores
+                            - model.logit_scale.exp().clamp(max=100)
+                            * (
+                                matched_image_features * text_features[valid_negative_positions]
+                            ).sum(-1)
                         ).mean()
-                        for p in pos
+                        for text_features in positive_text_features
                     )
                     / 4
                 )
             else:
-                sneg = torch.zeros((), device=dev)
-            uni = (pos[0] - pos[1]).norm(dim=-1).mean()
-            clic_loss = 0.5 * cont + 0.5 * sneg + uni
+                negative_loss = torch.zeros((), device=dev)
+            order_consistency_loss = (
+                (positive_text_features[0] - positive_text_features[1]).norm(dim=-1).mean()
+            )
+            clic_loss = 0.5 * multi_positive_loss + 0.5 * negative_loss + order_consistency_loss
             clic_loss.backward()
             optimizer.step()
             losses.append(float(clic_loss.detach().cpu()))
@@ -181,7 +198,8 @@ def main():
             original = [anchors[int(i)] for i in ids]
             single = torch.from_numpy(single_images[original]).to(dev)
             captions = [rows[j]["captions"][0] for j in original]
-            standard_loss = contrastive(model, single, feature(model, tokenizer(captions).to(dev)))
+            standard_text_features = encode_normalized_text(model, tokenizer(captions).to(dev))
+            standard_loss = contrastive(model, single, standard_text_features)
             standard_loss.backward()
             optimizer.step()
             losses.append(float(standard_loss.detach().cpu()))
