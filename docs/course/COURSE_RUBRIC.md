@@ -1,31 +1,31 @@
 # CS5489 Course Project Rubric (1)
 
-> 来源：用户于 2026-11-15 在本聊天中提供的评分表。以下为中文整理，保留档位、满分及所示 threshold。
+This table records the criteria, rating levels, and thresholds supplied on 15 November 2026.
 
-| 评分项 | 满分 | 档位说明 | 表中 threshold |
+| Criterion | Maximum | Rating levels | Listed threshold |
 |---|---:|---|---:|
-| Methods：尝试多种方法 | 15 | 15 充分探索；10 良好探索；5 只尝试一种；0 没有尝试 | 10 |
-| Experiment Setup：验证与交叉验证 | 10 | 10 使用训练/验证集并用交叉验证调参；5 单次训练/验证划分；0 在训练数据上训练并测试 | 7 |
-| Features：不同特征表示 | 10 | 10 充分探索；5 良好探索；0 仅使用给定特征 | 5 |
-| DimRed/Clustering：降维或聚类 | 5 | 5 使用降维/聚类；0 未使用 | 3 |
-| Data：数据可视化与探索 | 5 | 5 充分探索；3 尚可；0 没有探索 | 3 |
-| Extra Method：新方法 | 10 | 10 超过一种新方法；5 一种新方法；0 没有新方法 | 5 |
-| Extra Features：新特征表示 | 5 | 5 使用新特征表示；0 没有 | 5 |
-| Justification：方法理由 | 5 | 5 理由充分；3 尚可；0 没有解释 | 3 |
-| Report Descriptions：做了什么、为什么 | 9 | 9 深入描述；5 简略单行描述；3 仅注释代码；0 仅代码 | 7 |
-| Report Discussion：结果讨论 | 3 | 3 有洞察；1 有一些洞察；0 没有 | 3 |
-| Report Figures：图表 | 3 | 3 图表使用良好；2 一些图表；1 较差；0 没有 | 2 |
-| Presentation：展示质量 | 15 | 15 描述清晰且有洞察；10 描述方法与结果但有问题；5 简陋且问题较多；0 无展示 | 未列出 |
-| Code：代码 | 5 | 5 良好；3 尚可；0 没有代码 | 未列出 |
-| 合计 | 100 | | |
+| Methods | 15 | 15 thorough exploration · 10 good exploration · 5 one method · 0 no methods attempted | 10 |
+| Experiment Setup | 10 | 10 train and validation sets with cross-validation for tuning · 5 one train/validation split · 0 training and testing on the same data | 7 |
+| Features | 10 | 10 thorough exploration · 5 good exploration · 0 used the given features | 5 |
+| Dimensionality Reduction or Clustering | 5 | 5 used dimensionality reduction or clustering · 0 neither used | 3 |
+| Data Exploration | 5 | 5 thorough exploration · 3 adequate exploration · 0 no exploration | 3 |
+| Extra Method | 10 | 10 more than one new method · 5 one new method · 0 no new methods | 5 |
+| Extra Features | 5 | 5 new feature representation · 0 no new feature representation | 5 |
+| Justification | 5 | 5 excellent justification · 3 adequate justification · 0 no justification | 3 |
+| Report Descriptions | 9 | 9 detailed explanation of what was done and why · 5 sparse descriptions · 3 commented code · 0 code only | 7 |
+| Report Discussion | 3 | 3 insightful discussion · 1 some insight · 0 no insight | 3 |
+| Report Figures | 3 | 3 good use of figures · 2 some figures · 1 poor figures · 0 no figures | 2 |
+| Presentation | 15 | 15 clear description and insights · 10 describes methods and results with some problems · 5 minimal presentation · 0 no presentation | — |
+| Code | 5 | 5 good code · 3 adequate code · 0 no code | — |
+| Total | 100 | | |
 
-表中的 threshold 按原表记录，不将其解释为整份项目及格线，也不据此推导未提供的评分规则。
+The thresholds refer to individual rows as listed in the rubric.
 
-## 解读边界
+## Project interpretation
 
-- 想达到实验设置的最高档，应实际进行交叉验证调参；只做一次训练/验证划分对应表中 5 分档。表中未指定 3-fold，本组选择 3-fold 控制计算量。
-- 降维或聚类占 5 分。本组使用 K-means 聚类分析。
-- 新方法满档为超过一种，但没有定义“新”相对于课堂方法、给定基线还是其他范围。不把修改超参数、换随机种子自动视作新方法；也不声称必须提出文献层面的原创算法。是否满足该项由教师评定。
-- 该表确认展示占 15 分，但没有说明视频时长或平台，也没有给出截止日期和提交格式。
+- The highest Experiment Setup rating includes cross-validation for tuning. The project uses three folds.
+- The project uses K-means for the dimensionality reduction or clustering criterion.
+- More than one new method can receive the highest Extra Method rating. The instructor determines which methods qualify.
+- Presentation carries 15 points. Refer to the course submission instructions for logistics.
 
-本组实现与各项要求的对应见[项目要求](COURSE_REQUIREMENTS.md#4-本组实现与评分对应)。
+[Project implementation and rubric](COURSE_REQUIREMENTS.md#4-project-implementation-and-rubric)

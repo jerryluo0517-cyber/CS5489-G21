@@ -1,0 +1,12 @@
+{
+  "dataset": "facebook/winoground",
+  "split": "test",
+  "model": "ViT-B-32-quickgelu",
+  "pretrained": "openai",
+  "device": "mps",
+  "groups": 400,
+  "seconds": 16.741086000001815,
+  "text": 0.3125,
+  "image": 0.11,
+  "group": 0.0875
+}

@@ -1,111 +1,105 @@
-# CS5489-G21：Flickr30K 双向检索实验报告
+# CS5489-G21 · Flickr30K bidirectional retrieval
 
-## 报告摘要
+## Summary
 
-我们用预训练 CLIP 实现文字搜图和图片搜描述。
+We use pretrained CLIP for text-to-image and image-to-text retrieval. We froze the image encoder and fine-tuned the text encoder on 29,000 Flickr30K images. The 1,014-image validation split selected epoch 3. We evaluated on 1,000 test images and 5,000 captions. R@1 is the fraction of queries whose first result is a labeled match.
 
-我们在 Flickr30K 的 29,000 张训练图上微调文本编码器，固定图像编码器。用 1,014 张验证图选出第 3 轮权重，再在 1,000 张测试图和 5,000 条描述上评估。R@1 是正确结果排在首位的查询比例。
-
-| 检索方向 | 原始 CLIP R@1 | 微调后 R@1 | 提升 |
+| Direction | Pretrained CLIP R@1 | Fine-tuned CLIP R@1 | Gain |
 |---|---:|---:|---:|
-| 文本搜图 | 59.34% | **68.60%** | **9.26 个百分点** |
-| 图片搜描述 | 78.50% | **86.70%** | **8.20 个百分点** |
+| Text to image | 59.34% | **68.60%** | **9.26 percentage points** |
+| Image to text | 78.50% | **86.70%** | **8.20 percentage points** |
 
-- **E2 难负例**。在同一套集群实验中，E2 的双向 R@5 和 R@10 略升，R@1 下降。
-- **LoRA**。可训练参数为普通微调的 0.31%。验证集上的文本搜图 R@1 略升，图搜描述 R@1 下降。
+- In the archived CUDA comparison, spatial hard negatives raised R@5 and R@10 in both directions and reduced R@1.
+- LoRA trained 0.31% as many parameters as ordinary text fine-tuning. On validation, text-to-image R@1 rose slightly and image-to-text R@1 fell.
 
-三折交叉验证为 3,000 张图、训练一轮的设置选出 **5e-6**。E1 在 8 个簇的文本搜图 R@1 均有提升。与全量 E1 相比，融合文本特征后，文本搜图 R@1 提高 **0.70 个百分点**，图搜描述下降 **0.10 个百分点**。 [英文课程报告](CS5489-G21_Flickr30K_Report_v1.md)
+Three-fold cross-validation selected **5e-6** for one epoch on a 3,000-image subset. E1 improved text-to-image R@1 in all eight image clusters. Text feature fusion raised text-to-image R@1 by **0.70 percentage points** and reduced image-to-text R@1 by **0.10 points** relative to full-data E1. [Report Version 1](CS5489-G21_Flickr30K_Report_v1.md)
 
-## 对比预训练与检索
+## Contrastive pretraining and retrieval
 
-CLIP 用图像和文本编码器把一批图文对转换成单位向量，再计算所有配对的相似度。矩阵的行对应图像，列对应描述，对角线是正确配对。模型分别按行、按列计算交叉熵，取平均值，让正确配对的分数高于同批其他候选。检索时按图文余弦相似度排序。 [CLIP 原论文](https://arxiv.org/abs/2103.00020)
+CLIP's image and text encoders convert a batch of paired images and captions into unit vectors. The similarity matrix has images on rows, captions on columns, and correct pairs on the diagonal. CLIP averages row-wise and column-wise cross-entropy to raise the scores of correct pairs relative to other candidates in the batch. Retrieval ranks candidates by cosine similarity. [CLIP paper](https://arxiv.org/abs/2103.00020)
 
-## 数据与实验设置
+## Data and experimental setup
 
-全量 E1 于 2026 年 11 月 20 日运行。
+The full-data E1 run took place on 20 November 2026. We extracted images and `original_alt_text` captions from the AnyModal Flickr30K Parquet mirror, revision `4e67dafc9f603fe99c42776c9c3e199d993c7872`. Each image has five captions and belongs to one split. [Flickr30K](https://shannon.cs.illinois.edu/DenotationGraph/) · [Pinned mirror](https://huggingface.co/datasets/AnyModal/flickr30k/tree/4e67dafc9f603fe99c42776c9c3e199d993c7872)
 
-数据来自 AnyModal 的 Flickr30K 镜像，版本为 `4e67dafc9f603fe99c42776c9c3e199d993c7872`。我们从原始 Parquet 分片提取图片和 `original_alt_text`。每张图有五条人工描述，且只属于一个划分。 [Flickr30K](https://shannon.cs.illinois.edu/DenotationGraph/) · [镜像版本](https://huggingface.co/datasets/AnyModal/flickr30k/tree/4e67dafc9f603fe99c42776c9c3e199d993c7872)
-
-| 划分 | 图片 | 描述 | 用途 |
+| Split | Images | Captions | Purpose |
 |---|---:|---:|---|
-| 训练 | 29,000 | 145,000 | 微调文本编码器 |
-| 验证 | 1,014 | 5,070 | 按双向 R@1 之和选择权重 |
-| 测试 | 1,000 | 5,000 | 比较 E0 与 E1 |
+| Training | 29,000 | 145,000 | Fine-tune the text encoder |
+| Validation | 1,014 | 5,070 | Select weights by the sum of bidirectional R@1 |
+| Test | 1,000 | 5,000 | Compare E0 with E1 |
 
-- **E0** 使用 OpenAI CLIP `ViT-B-32-quickgelu` 的预训练权重提取图文特征。
-- **E1** 固定并缓存图像特征，训练文本编码器和相似度缩放参数。每步为每张图抽一条配对描述，计算双向对比损失。在 3 轮训练中使用 AdamW、学习率 1e-5、权重衰减 0.01、批次大小 64 和种子 5489。
+- **E0** uses pretrained OpenAI CLIP `ViT-B-32-quickgelu` to encode images and text.
+- **E1** caches the frozen image features and updates the text encoder and logit scale. At each step, it samples one paired caption per image and applies symmetric contrastive loss. Training uses three epochs, AdamW, learning rate 1e-5, weight decay 0.01, batch size 64, and seed 5489.
 
-文本搜图为每条描述排序 1,000 张图。图搜描述为每张图排序 5,000 条描述，任意一条标注描述命中即算正确。R@K 是正确结果进入前 K 名的查询比例。两组使用相同的候选库和预处理。
+Text-to-image retrieval ranks 1,000 images for each caption. Image-to-text retrieval ranks 5,000 captions for each image, with any labeled caption counting as a match. R@K measures the fraction of queries with a labeled match among the first K results. E0 and E1 share the candidate gallery and preprocessing.
 
-## 验证集与测试集结果
+## Validation and test results
 
-第 3 轮的双向验证 R@1 之和最高，我们用这轮权重做测试。
+Epoch 3 had the highest sum of bidirectional validation R@1.
 
-| 训练轮次 | 文本 → 图片 R@1 | 图片 → 文本 R@1 |
+| Epoch | Text → image R@1 | Image → text R@1 |
 |---|---:|---:|
-| 0（E0） | 61.30% | 79.88% |
+| 0 (E0) | 61.30% | 79.88% |
 | 1 | 68.54% | 84.81% |
 | 2 | 70.14% | 86.00% |
-| 3（选中） | **70.67%** | **86.49%** |
+| 3 (selected) | **70.67%** | **86.49%** |
 
-| 方向 | 指标 | E0 | E1 | 变化（百分点） |
+| Direction | Metric | E0 | E1 | Change (percentage points) |
 |---|---|---:|---:|---:|
-| 文本 → 图片 | R@1 | 59.34% | **68.60%** | +9.26 |
-| 文本 → 图片 | R@5 | 84.08% | **90.20%** | +6.12 |
-| 文本 → 图片 | R@10 | 90.28% | **94.86%** | +4.58 |
-| 图片 → 文本 | R@1 | 78.50% | **86.70%** | +8.20 |
-| 图片 → 文本 | R@5 | 95.00% | **96.80%** | +1.80 |
-| 图片 → 文本 | R@10 | 98.30% | **98.90%** | +0.60 |
+| Text → image | R@1 | 59.34% | **68.60%** | +9.26 |
+| Text → image | R@5 | 84.08% | **90.20%** | +6.12 |
+| Text → image | R@10 | 90.28% | **94.86%** | +4.58 |
+| Image → text | R@1 | 78.50% | **86.70%** | +8.20 |
+| Image → text | R@5 | 95.00% | **96.80%** | +1.80 |
+| Image → text | R@10 | 98.30% | **98.90%** | +0.60 |
 
-## 排名变化与结果解读
+## Query-level rank changes
 
-![微调前后从首位未命中变为命中、从首位命中变为未命中的查询比例](flickr30k_top1_transitions.png)
+![Queries that gained or lost a first-rank match after fine-tuning](flickr30k_top1_transitions.png)
 
-图中条形表示查询比例，标签给出查询数。文本搜图新增 744 条首位命中，失去 281 条，净增 463 条。图搜描述新增 120 条首位命中，失去 38 条，净增 82 条。
+Bars show query proportions and labels show counts. Text-to-image retrieval gained 744 and lost 281 first-rank hits, a net gain of 463. Image-to-text retrieval gained 120 and lost 38, a net gain of 82.
 
-搜“行人与街头艺人互动”时，正确图片从第 31 名升到第 1 名。搜“两个孩子坐在岸边牵手”时，正确图片从第 1 名降到第 10 名。
+For the description about people interacting with a street performer, the correct image moved from rank 31 to rank 1. For the description about two children holding hands on a bank, it fell from rank 1 to rank 10. The full-data local comparison used fixed splits and seed 5489. Each caption has one labeled image, so other images in the gallery may also fit the description.
 
-本机全量对照使用固定划分和种子 5489。每条描述只标注一张正确图片，图库中其他图片也可能符合描述。
+## Spatial-relation hard negatives
 
-## 空间关系难负例对照
+E2 rewrites a spatial expression in caption $`c_i`$, for example changing “above” to “below”, to create a hard negative $`c_i^{-}`$. A margin loss raises the matched caption's score relative to the rewritten caption. The E1 and E2 comparison uses the same CUDA environment and test set. [Archived comparison](https://github.com/jerryluo0517-cyber/CS5489-G21/blob/8809f0e753c03579b738243e9eb73cac72d3e41e/cs5489_sanitized/project/%E5%85%A8%E9%87%8F%E5%AE%9E%E9%AA%8C%E5%AF%B9%E6%AF%94.md)
 
-E2 反转描述 $`c_i`$ 中的空间词，例如把“上方”改成“下方”，生成难负例 $`c_i^{-}`$。边际损失让原描述获得更高的分数。E1、E2 在同一 CUDA 环境和测试集上比较。 [集群实验记录](https://github.com/jerryluo0517-cyber/CS5489-G21/blob/8809f0e753c03579b738243e9eb73cac72d3e41e/cs5489_sanitized/project/%E5%85%A8%E9%87%8F%E5%AE%9E%E9%AA%8C%E5%AF%B9%E6%AF%94.md)
-
-| 方法 | 文本搜图 R@1 / R@5 / R@10 | 图搜描述 R@1 / R@5 / R@10 |
+| Method | Text → image R@1 / R@5 / R@10 | Image → text R@1 / R@5 / R@10 |
 |---|---:|---:|
-| E1 普通微调 | 68.66% / 90.18% / 94.86% | 86.70% / 96.80% / 98.90% |
-| E2 增加空间关系难负例 | 68.60% / 90.34% / 95.16% | 85.70% / 97.00% / 99.00% |
+| E1 ordinary fine-tuning | 68.66% / 90.18% / 94.86% | 86.70% / 96.80% / 98.90% |
+| E2 with spatial-relation hard negatives | 68.60% / 90.34% / 95.16% | 85.70% / 97.00% / 99.00% |
 
-E2 的双向 R@5 和 R@10 略升。R@1 在文本搜图少命中 3 条（−0.06 个百分点），在图搜描述少命中 10 张（−1.00 个百分点）。空间规则可改写 145,000 条训练描述中的 9,857 条（6.80%），实际用到哪些负例取决于每轮抽到的描述。覆盖面有限可能是变化较小的原因。 [规则覆盖统计](winoground_results.json)
+E2 increased R@5 and R@10 in both directions. At rank one, it matched three fewer text queries (−0.06 points) and ten fewer image queries (−1.00 point). The spatial rules can edit 9,857 of 145,000 training captions (6.80%). The actual negatives depend on which captions are sampled. This limited coverage may explain the small changes. [Rule coverage](winoground_results.json)
 
-## Winoground 组合性对照
+## Winoground compositional evaluation
 
-我们用归档相似度重算了 Winoground 的全部 400 个测试组，结果与原记录一致。E1、E2 在 Flickr30K 上训练和选权。每组有两张图和两条描述。Text 要求两张图各自选对描述，Image 要求两条描述各自选对图片，Group 要求同一组同时通过两项。 [结果与来源](winoground_results.json)
+We recalculated results on all 400 test groups from archived similarities. E1 and E2 were trained and selected on Flickr30K. Each group contains two images and two captions. Text requires both images to select their matching captions. Image requires both captions to select their matching images. Group requires both conditions. [Results and provenance](winoground_results.json)
 
-| 模型 | Text | Image | Group |
+| Model | Text | Image | Group |
 |---|---:|---:|---:|
-| E0 原始 CLIP | 31.25%（125 组） | 11.00%（44 组） | 8.75%（35 组） |
-| E1 普通微调 | 32.00%（128 组） | 9.25%（37 组） | 6.75%（27 组） |
-| E2 空间关系难负例 | 32.75%（131 组） | 10.75%（43 组） | 6.50%（26 组） |
+| E0 pretrained CLIP | 31.25% (125) | 11.00% (44) | 8.75% (35) |
+| E1 ordinary fine-tuning | 32.00% (128) | 9.25% (37) | 6.75% (27) |
+| E2 spatial-relation hard negatives | 32.75% (131) | 10.75% (43) | 6.50% (26) |
 
-### 结果分析
+[Paired results and analysis](CS5489-G21_Flickr30K_Report_v1.md#transfer-to-winoground)
 
-## 文本侧 LoRA 验证对照
+## Text-side LoRA pilot
 
-LoRA 固定 CLIP 的预训练权重，在文本注意力的 Query 和 Value 投影中加入低秩更新，设 $`r = 8`$、$`\alpha_{\mathrm{LoRA}} = 16`$。训练只更新低秩权重和相似度缩放参数。两组在 Apple MPS 上使用同一组 3,000 张图、15,000 条描述和种子 5489，各训练一轮、更新 188 步。双向对比损失等权，普通微调和 LoRA 的学习率分别为 1e-5 和 1e-4。 [LoRA 原论文](https://arxiv.org/abs/2106.09685)
+LoRA freezes CLIP's pretrained weights and adds low-rank updates to the query and value projections in text attention. We set $`r = 8`$ and $`\alpha_{\mathrm{LoRA}} = 16`$ and trained the low-rank weights and logit scale. Both runs used the same 3,000 images, 15,000 captions, and seed 5489 on Apple MPS, with one epoch and 188 updates. The two directions contribute equally to the contrastive loss. The learning rates were 1e-5 for ordinary fine-tuning and 1e-4 for LoRA. [LoRA paper](https://arxiv.org/abs/2106.09685)
 
-| 方法 | 可训练参数 | 文本搜图 R@1 / R@5 / R@10 | 图搜描述 R@1 / R@5 / R@10 |
+| Method | Trainable parameters | Text → image R@1 / R@5 / R@10 | Image → text R@1 / R@5 / R@10 |
 |---|---:|---:|---:|
-| 普通文本微调 | 63,428,097 | 65.94% / 87.95% / 93.14% | 84.91% / 97.44% / 98.82% |
-| 文本侧 LoRA | 196,609 | 66.27% / 88.15% / 93.23% | 82.84% / 96.94% / 98.72% |
+| Ordinary text fine-tuning | 63,428,097 | 65.94% / 87.95% / 93.14% | 84.91% / 97.44% / 98.82% |
+| Text-side LoRA | 196,609 | 66.27% / 88.15% / 93.23% | 82.84% / 96.94% / 98.72% |
 
-在 1,014 张图和 5,070 条描述的验证集上，LoRA 的文本搜图 R@1 高 0.34 个百分点，图搜描述低 2.07 个百分点，可训练参数为普通微调的 0.31%。两组在 Apple MPS 重跑后复现了表中结果。 [复现结果](flickr30k_lora_pilot_results.json)
+On the 1,014-image validation split, LoRA gained 0.34 points in text-to-image R@1 and lost 2.07 points in image-to-text R@1. Rerunning both methods on Apple MPS reproduced the results. [Reproduction output](flickr30k_lora_pilot_results.json)
 
-## 按图像聚类分析检索结果
+## Retrieval by image cluster
 
-用种子 5489 抽取 3,000 张训练图，在 CPU 上提取固定的 512 维 CLIP 特征。K-means 以 10 次初始化拟合 8 个簇，再把 1,000 张测试图分配给最近的簇中心。E0 和 E1 都在完整候选库上检索。文本搜图按正确图片分簇，图搜描述按输入图片分簇。
+We sampled 3,000 training images with seed 5489 and encoded them on CPU into fixed 512-dimensional CLIP features. We fitted eight K-means clusters with ten initializations and assigned each of the 1,000 test images to its nearest center. E0 and E1 retrieved from the full gallery. Text queries were assigned by the labeled image and image queries by the query image.
 
-| 簇 | 测试图数 | 文本搜图 R@1（E0 → E1） | 变化（百分点） | 图搜描述 R@1（E0 → E1） | 变化（百分点） |
+| Cluster | Test images | Text → image R@1 (E0 → E1) | Change (points) | Image → text R@1 (E0 → E1) | Change (points) |
 |---|---:|---:|---:|---:|---:|
 | 1 | 112 | 59.64% → 74.11% | +14.46 | 78.57% → 91.96% | +13.39 |
 | 2 | 104 | 61.35% → 69.23% | +7.88 | 80.77% → 85.58% | +4.81 |
@@ -116,37 +110,37 @@ LoRA 固定 CLIP 的预训练权重，在文本注意力的 Query 和 Value 投�
 | 7 | 167 | 66.35% → 75.45% | +9.10 | 89.82% → 89.82% | +0.00 |
 | 8 | 110 | 47.82% → 64.73% | +16.91 | 68.18% → 79.09% | +10.91 |
 
-![Flickr30K 每个图像簇的四张代表图](flickr30k_cluster_representatives.jpg)
+![The four test images nearest each Flickr30K cluster center](flickr30k_cluster_representatives.jpg)
 
-E1 的文本搜图 R@1 在 8 个簇都提高，第 8 簇增幅最大（16.91 个百分点）。其代表图包括滑雪和游泳。图搜描述在第 5 簇增幅最大（15.22 个百分点），第 7 簇保持 89.82%。图中每簇展示离中心最近的 4 张测试图。 [聚类结果](flickr30k_clustering_results.json) · [分析脚本](../../scripts/flickr30k_cluster.py)
+Text-to-image R@1 rose in all eight clusters. The largest gain was 16.91 points in cluster 8, whose representative images include skiing and swimming. Image-to-text R@1 gained most in cluster 5 (15.22 points) and stayed at 89.82% in cluster 7. [Cluster results](flickr30k_clustering_results.json) · [Analysis script](../../scripts/flickr30k_cluster.py)
 
-## E1 三折交叉验证
+## E1 three-fold cross-validation
 
-从训练集抽取 3,000 张图，把每张图的五条描述放在同一折。两个学习率各跑三折，每次从同一 CLIP 权重开始，在 2,000 张图上训练一轮，用其余 1,000 张图和 5,000 条描述验证。各次使用种子 5489、AdamW、权重衰减 0.01、批次大小 64 和 32 次更新。按三折的双向平均 R@1 选学习率。
+We sampled 3,000 training images and kept all five captions for an image in the same fold. For each learning rate and fold, we started from the same CLIP weights, trained for one epoch on 2,000 images, and validated on 1,000 images and 5,000 captions. Each run used seed 5489, AdamW, weight decay 0.01, batch size 64, and 32 updates. We selected the learning rate with the highest mean bidirectional R@1 across the three folds.
 
-| 学习率 | 第 1 折 | 第 2 折 | 第 3 折 | 双向平均 R@1 | 样本标准差（百分点） |
+| Learning rate | Fold 1 | Fold 2 | Fold 3 | Mean bidirectional R@1 | Sample SD (points) |
 |---|---:|---:|---:|---:|---:|
 | 5e-6 | 66.04% / 83.60% | 65.68% / 82.90% | 66.98% / 84.20% | 74.90% | 0.65 |
 | 1e-5 | 65.26% / 81.60% | 64.06% / 82.10% | 65.98% / 83.30% | 73.72% | 0.82 |
 
-每折依次列出文本搜图和图搜描述 R@1。**5e-6** 的双向平均 R@1 在三折都更高。我们用这个学习率在全部 3,000 张抽样训练图上重训一轮，再在 1,000 张测试图上评估。文本搜图 R@1/5/10 为 **65.50% / 88.68% / 94.02%**，图搜描述为 **82.50% / 97.20% / 99.10%**。全量 E1 使用 29,000 张图、训练三轮，学习率为 1e-5。 [逐折结果](flickr30k_e1_cv_results.json) · [重训测试结果](flickr30k_e1_cv_refit.json)
+Each fold shows text-to-image R@1 followed by image-to-text R@1. **5e-6** had the higher bidirectional mean in every fold. We refit for one epoch on all 3,000 sampled training images and evaluated on the 1,000-image test split. R@1/5/10 reached **65.50% / 88.68% / 94.02%** for text-to-image and **82.50% / 97.20% / 99.10%** for image-to-text. The full-data E1 run above used 29,000 images, three epochs, and 1e-5. [Fold results](flickr30k_e1_cv_results.json) · [Refit test results](flickr30k_e1_cv_refit.json)
 
-## 原始与微调文本特征融合
+## Fusion of pretrained and fine-tuned text features
 
-固定图像特征，对 E0 和 E1 的单位文本向量加权平均，再归一化。我们在 1,014 张验证图上比较 E1 权重 0.25、0.50、0.75，选出双向平均 R@1 最高的 0.75（78.97%）。三组特征使用同一套测试候选。
+We kept image features fixed and mixed the unit-normalized E0 and E1 text vectors, then normalized the result. On the 1,014-image validation split, we tried E1 weights of 0.25, 0.50, and 0.75. A weight of 0.75 gave the highest mean bidirectional R@1 (78.97%). All methods used the same test gallery.
 
-| 文本特征 | 文本搜图 R@1 / R@5 / R@10 | 图搜描述 R@1 / R@5 / R@10 |
+| Text representation | Text → image R@1 / R@5 / R@10 | Image → text R@1 / R@5 / R@10 |
 |---|---:|---:|
 | E0 | 59.34% / 84.08% / 90.28% | 78.50% / 95.00% / 98.30% |
 | E1 | 68.60% / 90.20% / 94.86% | 86.70% / 96.80% / 98.90% |
-| 融合 | 69.30% / 90.72% / 95.22% | 86.60% / 97.80% / 99.10% |
+| Fusion | 69.30% / 90.72% / 95.22% | 86.60% / 97.80% / 99.10% |
 
-相比 E1，融合的文本搜图 R@1 上升 **0.70 个百分点**，图搜描述下降 **0.10 个百分点**，双向 R@5 和 R@10 均有提升。推理需要两个文本编码器的输出。 [验证与测试结果](flickr30k_text_fusion_results.json)
+Compared with E1, fusion gained **0.70 points** in text-to-image R@1 and lost **0.10 points** in image-to-text R@1. R@5 and R@10 rose in both directions. Fusion uses both text encoders at inference. [Validation and test results](flickr30k_text_fusion_results.json)
 
-## 结论
+## Conclusion
 
-普通文本微调提升了 Flickr30K 双向检索的全部六项召回指标。E2 改善了前 5 和前 10 名的召回，LoRA 用更少的可训练参数获得了接近的文本搜图 R@1。融合在同一测试库上的文本搜图 R@1 最高，代价是运行两个文本编码器。三折结果支持在 3,000 张图、训练一轮的设置下使用 5e-6。
+Ordinary text fine-tuning improved all six Flickr30K recall metrics. Spatial hard negatives improved the archived R@5 and R@10 results. LoRA achieved similar text-to-image R@1 with fewer trainable parameters. Fusion gave the highest text-to-image R@1 on the common test gallery and required both text encoders. Cross-validation supported 5e-6 for a one-epoch run on the sampled 3,000 images.
 
-## 复现步骤
+## Reproduction
 
-指南包含数据准备、训练和评估命令。我们用固定版本的 Parquet 重建了三个清单，并核对了 SHA-256。 [复现指南](FLICKR30K_REPRODUCTION.md) · [指标与文件指纹](flickr30k_results.json)
+The guides cover data preparation, training, and evaluation. Manifest SHA-256 values verify the corresponding pinned data exports. [Full-data guide](FLICKR30K_REPRODUCTION.md) · [Small-scale E0–E3 guide](FLICKR30K_LOCAL_REPRODUCTION.md) · [Full-data results and fingerprints](flickr30k_results.json)

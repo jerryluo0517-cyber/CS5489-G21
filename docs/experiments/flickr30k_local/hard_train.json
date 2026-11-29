@@ -1,0 +1,90 @@
+{
+  "model": "ViT-B-32-quickgelu/openai",
+  "train_images": 3000,
+  "validation_images": 500,
+  "train_method": "frozen image tower; text tower symmetric contrastive loss plus spatial hard-negative margin loss",
+  "config": {
+    "train_limit": 3000,
+    "val_limit": 500,
+    "epochs": 3,
+    "batch_size": 64,
+    "lr": 1e-05,
+    "seed": 5489,
+    "hard": true,
+    "hard_weight": 0.5,
+    "margin": 0.1
+  },
+  "device": "mps",
+  "seconds": 110.6171288330006,
+  "best_epoch": 2,
+  "checkpoint": "checkpoints/hard_text_tower_best.pt",
+  "history": [
+    {
+      "epoch": 0,
+      "metrics": {
+        "text_to_image": {
+          "R@1": 0.6848,
+          "R@5": 0.902,
+          "R@10": 0.9396
+        },
+        "image_to_text": {
+          "R@1": 0.85,
+          "R@5": 0.976,
+          "R@10": 0.996
+        }
+      },
+      "selection_score": 1.5348
+    },
+    {
+      "epoch": 1,
+      "loss": 0.31979441579352036,
+      "metrics": {
+        "text_to_image": {
+          "R@1": 0.724,
+          "R@5": 0.926,
+          "R@10": 0.958
+        },
+        "image_to_text": {
+          "R@1": 0.862,
+          "R@5": 0.984,
+          "R@10": 0.994
+        }
+      },
+      "selection_score": 1.5859999999999999
+    },
+    {
+      "epoch": 2,
+      "loss": 0.25360451353357194,
+      "metrics": {
+        "text_to_image": {
+          "R@1": 0.7432,
+          "R@5": 0.9312,
+          "R@10": 0.9612
+        },
+        "image_to_text": {
+          "R@1": 0.882,
+          "R@5": 0.984,
+          "R@10": 0.994
+        }
+      },
+      "selection_score": 1.6252
+    },
+    {
+      "epoch": 3,
+      "loss": 0.2294915922461672,
+      "metrics": {
+        "text_to_image": {
+          "R@1": 0.734,
+          "R@5": 0.9324,
+          "R@10": 0.9612
+        },
+        "image_to_text": {
+          "R@1": 0.888,
+          "R@5": 0.988,
+          "R@10": 0.998
+        }
+      },
+      "selection_score": 1.6219999999999999
+    }
+  ]
+}

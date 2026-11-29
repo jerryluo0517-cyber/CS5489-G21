@@ -311,7 +311,7 @@ Composite resizing can reduce visual detail, and heuristic swaps can be grammati
 
 The earlier local E2 improves Group relative to its local E1, whereas the archived CUDA E2 decreases Group by one group relative to its corresponding E1. Training scale, validation subset, selected checkpoints, and execution environment vary between these studies. Their differing trends motivate controlled repetitions and careful provenance tracking.
 
-The local run histories are `results/plain_train.json`, `results/hard_train.json`, and `results/clic_local_train.json`. The same local directory holds the model-specific `flickr30k_*.json` and `winoground_*.json` evaluation records. The current local evaluator stores aggregate Winoground results. The paired significance analysis in the earlier archived section relies on separate per-group records. A comparable paired analysis of local E3 would require saving per-group similarities and decisions.
+The local training histories and test scores are archived with the evaluation code. The small-scale Winoground evaluator saves aggregate scores. The earlier paired analysis uses per-group records. [Run logs and scores](flickr30k_local/) · [Source and reproduction commands](FLICKR30K_LOCAL_REPRODUCTION.md)
 
 # **Discussion and Limitations**
 

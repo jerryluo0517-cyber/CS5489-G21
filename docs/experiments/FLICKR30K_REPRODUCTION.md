@@ -2,6 +2,8 @@
 
 Run the commands from a clean checkout of the main repository. Use Python 3.12 and a shell that supports the commands below. The original local E0 and E1 runs used PyTorch 2.14.1, OpenCLIP 4.2.2, and Pillow 12.3.0 on Apple MPS. Record package versions and the device when comparing runs across environments.
 
+The E0–E3 supplementary study has its own [code, run logs and commands](FLICKR30K_LOCAL_REPRODUCTION.md).
+
 ## Set up the source and data
 
 The main checkout contains evaluation and analysis utilities. The fixed experiment revision supplies the full E0 and E1 runner.
@@ -106,4 +108,4 @@ The two feature caches come from the full E0 and E1 evaluations. Their rows must
   --device cpu --output output/flickr30k-text-fusion/results.json
 ```
 
-The clustering script emits per-cluster hit counts and a montage of representative images. The fusion script selects the weight on the original validation split and evaluates that mixture once on the test set. [English report](CS5489-G21_Flickr30K_Report_v1.md) · [Chinese experiment record](FLICKR30K_REPORT.md)
+The clustering script emits per-cluster hit counts and a montage of representative images. The fusion script selects the weight on the original validation split and evaluates that mixture once on the test set. [English report](CS5489-G21_Flickr30K_Report_v1.md) · [Experiment record](FLICKR30K_REPORT.md)

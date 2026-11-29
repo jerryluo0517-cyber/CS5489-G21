@@ -1,0 +1,13 @@
+{
+  "dataset": "facebook/winoground",
+  "split": "test",
+  "model": "ViT-B-32-quickgelu",
+  "pretrained": "openai",
+  "checkpoint": "project/checkpoints/hard_text_tower_best.pt",
+  "device": "mps",
+  "groups": 400,
+  "seconds": 22.233717124996474,
+  "text": 0.305,
+  "image": 0.12,
+  "group": 0.075
+}

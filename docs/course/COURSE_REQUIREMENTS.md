@@ -1,36 +1,31 @@
-# CS5489 项目主题与已确认要求
+# CS5489 project topic and requirements
 
-> 更新：2026-11-15；来源：用户在本聊天中提供的老师主题原文与 Course Project Rubric (1)。
->
-> 本文件区分主题核心任务、评分要求、本组方法设计和尚未核实的提交规则。评分表另见 `COURSE_RUBRIC.md`。
+The course topic and rubric were supplied on 15 November 2026. The course text below is quoted as provided. [Course Project Rubric](COURSE_RUBRIC.md)
 
-## 1. 老师主题原文
+## 1. Course topic
 
 **[Multi-Modal] Image Retrieval with Natural Language**
 
 > Build a system that searches for images based on natural language descriptions. You main task is to utilize a pre-trained vision-language common representation (feature) space for cross-modal retrieval, i.e., using language to retrieve image or use image to retrieve language. Note, you are not asked to train a foundation model from scratch by yourself. Instead, you should analyze the concept of contrastive pre-training and explain how it works. Then, you can choose to finetune your model on some specific or challenging datasets such as winoground to improve the performance.
 
-原文链接：[CLIP](https://arxiv.org/pdf/2103.00020)、[Winoground](https://arxiv.org/pdf/2204.03162)。页面尾注为 “This topic is closed for comments.”，不涉及实验要求。
+[CLIP](https://arxiv.org/pdf/2103.00020) · [Winoground](https://arxiv.org/pdf/2204.03162)
 
-## 2. 原文明示的核心任务
+## 2. Core tasks
 
-- 构建基于自然语言描述的图像检索系统。
-- 使用预训练视觉语言模型的公共特征空间进行跨模态检索。
-- 主题说明涵盖文本检索图像和图像检索文本；本组已实现双向流程并计划保留，原文使用的是 “or”，不据此断言两向都是独立硬性条款。
-- 分析并解释对比预训练如何工作；本组用 CLIP 的图文双编码器、正负样本、归一化相似度、温度和对称对比损失展开说明。
-- 不要求从头训练基础模型。
+- Build a system that retrieves images from natural-language descriptions using the shared representation of a pretrained vision-language model.
+- Support cross-modal retrieval. The project implements both search directions.
+- Explain contrastive pretraining through CLIP's two encoders, positive pairs, normalized similarities, temperature, and symmetric contrastive loss.
+- Start from pretrained weights.
 
-## 3. 老师明确允许的可选扩展
+## 3. Optional fine-tuning
 
-- 可在特定或有挑战性的数据集上微调模型以改善性能。
-- Winoground 是原文明确举出的例子，因此可以用于微调；它不是必须只作测试集。
-- 原文未要求必须微调、保证提升，或使用 LanCE。
+The topic permits fine-tuning on a specific or challenging dataset and names Winoground as one example. The project fine-tunes on Flickr30K and uses Winoground for external evaluation.
 
-## 4. 本组实现与评分对应
+## 4. Project implementation and rubric
 
-- 用 Flickr30K 独立测试划分比较原始 CLIP（E0）、文本塔普通微调（E1）与空间关系难负例（E2）。报告另列小规模实验的本地 CLIC-inspired 方法（E3）。
-- 在训练子集内按图片做三折交叉验证以选择 E1 学习率，并保留独立测试划分评估所选配置。
-- 用 caption 长度分布探索数据，用 K-means 查看检索改进在不同图像簇中的分布，并用 LoRA 和文本特征融合比较不同的特征适配方式。
-- 使用 Winoground 评估外部组合性表现，报告 Text、Image 和 Group 分数。
+- Compare zero-shot CLIP (E0), text-tower fine-tuning (E1), and spatial-relation hard negatives (E2) using held-out Flickr30K data. The supplementary study adds a local CLIC-inspired E3.
+- Select the E1 learning rate with three-fold cross-validation grouped by image, then evaluate the selected setting on an independent test split.
+- Explore caption length and retrieval gains by image cluster. Compare different feature adaptations with LoRA and text feature fusion.
+- Evaluate compositional matching on Winoground with Text, Image, and Group scores.
 
-[评分表](COURSE_RUBRIC.md) · [课程报告 Version 1](../experiments/CS5489-G21_Flickr30K_Report_v1.md) · [项目进度](../project/PROJECT_STATUS.md)
+[Rubric](COURSE_RUBRIC.md) · [Report Version 1](../experiments/CS5489-G21_Flickr30K_Report_v1.md) · [Project status](../project/PROJECT_STATUS.md)
