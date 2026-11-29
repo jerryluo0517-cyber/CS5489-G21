@@ -6,39 +6,35 @@ CS5489-G21 Course Project Report \| Machine Learning: Algorithms and Application
 
 ## Summary
 
-Our system uses pretrained CLIP to search for images by caption and captions by image. On Flickr30K, fine-tuning the text encoder raised first-result recall (R@1) from **59.34% to 68.60%** for text-to-image (T2I) search and from **78.50% to 86.70%** for image-to-text (I2T) search. T2I R@1 improved in all eight image clusters.
+On Flickr30K, fine-tuning CLIP’s text encoder raised first-result recall (R@1) from **59.34% to 68.60%** for text-to-image (T2I) and from **78.50% to 86.70%** for image-to-text (I2T). Text-to-image R@1 rose in all eight image clusters.
 
-In the CUDA runs, spatial hard negatives raised R@5 and R@10 slightly and lowered R@1. In a validation pilot, LoRA used 0.31% of the plain run’s trainable parameters. Its T2I R@1 was 0.34 percentage points higher and its I2T R@1 was 2.07 points lower. On Winoground, the Group scores for E0, E1, and E2 were 8.75%, 6.75%, and 6.50%.
-
-Cross-validation selected a learning rate of 5e-6 for a one-epoch run on 3,000 images. Mixing original and fine-tuned text features raised T2I R@1 by 0.70 points and lowered I2T R@1 by 0.10 points compared with full E1.
+Pretrained CLIP passed **35 of 400 groups** in the archived Winoground comparison. Plain fine-tuning brought that count to 27. Adding spatial hard negatives improved Flickr30K recall at ranks 5 and 10 and raised Winoground’s Text and Image scores. The Group count fell to 26.
 
 ## Project Goals and Retrieval Task
 
-CLIP maps images and text into a shared space. We precompute gallery features and rank candidates by cosine similarity. Each Flickr30K image has five captions. A caption query matches its labeled image, and an image query matches any of its five captions. In the score matrix, T2I ranks images down a caption’s column and I2T ranks captions across an image’s row.
-
-We use the same OpenAI checkpoint for zero-shot retrieval and as the starting point for fine-tuning. We compare plain fine-tuning with spatial hard negatives and LoRA, test a mix of original and fine-tuned text features, and measure transfer on Winoground.
+We use the pretrained OpenAI checkpoint for both zero-shot retrieval and the start of fine-tuning. The system caches gallery embeddings and ranks results by cosine similarity. A caption query has one labeled image. An image query can match any of its five labeled captions.
 
 ## Methods
 
 ### CLIP contrastive pretraining
 
-OpenAI pretrained CLIP on 400 million web image–text pairs. For a batch of $`N`$ image–caption pairs $`\{(x_i, c_i)\}_{i=1}^{N}`$, the image encoder $`f_\theta`$ and text encoder $`g_\phi`$ produce unit vectors. [CLIP paper](https://proceedings.mlr.press/v139/radford21a.html)
+OpenAI pretrained CLIP on 400 million web image–text pairs. For a batch of $`N`$ matched pairs $`\{(x_i, c_i)\}_{i=1}^{N}`$, the image encoder $`f_\theta`$ and text encoder $`g_\phi`$ produce unit vectors. [CLIP paper](https://proceedings.mlr.press/v139/radford21a.html)
 
 ![Equation (1). The image and caption embeddings are each divided by their Euclidean norm.](equations/01-normalized-embeddings.svg)
 
-The $`N \times N`$ matrix $`S`$ contains a scaled cosine score for each image–caption pair in the batch.
+The $`N \times N`$ matrix $`S`$ scores every image against every caption in the batch.
 
 ![Equation (2). S_ij equals alpha times the dot product of v_i and t_j. Alpha equals exp(s) and 1 divided by tau.](equations/02-clip-logits.svg)
 
-The learned log-scale parameter is $`s`$ and the temperature is $`\tau`$. The diagonal contains matched pairs. The other entries serve as negatives. CLIP averages cross-entropy in both retrieval directions.
+Matched pairs sit on the diagonal. Each row compares captions for one image, and each column compares images for one caption. CLIP averages cross-entropy in those two directions, rewarding the matching pair over the other candidates. The learned log-scale is $`s`$ and the temperature is $`\tau`$.
 
 ![Equation (3). The CLIP objective averages the image-to-text and text-to-image cross-entropy losses.](equations/03-contrastive-loss.svg)
 
-Increasing $`\alpha`$ sharpens the training softmax. At inference, applying the same positive scale to every score preserves the ranking.
+A larger $`\alpha`$ sharpens the training softmax. At retrieval time, cosine similarity gives the same ranking as the scaled scores.
 
 #### Architecture of the CLIP backbone
 
-The selected `ViT-B-32-quickgelu / openai` model has separate image and text encoders, followed by projections into a shared 512-dimensional space. The installed OpenCLIP model configuration specifies the following architecture.
+The runs use the OpenAI weights for OpenCLIP’s `ViT-B-32-quickgelu` model. [OpenCLIP](https://github.com/mlfoundations/open_clip)
 
 | Component | Local model configuration |
 | --- | --- |
@@ -64,60 +60,57 @@ flowchart LR
     S --> R[Bidirectional candidate ranking]
 ```
 
-The two encoders learn cross-modal alignment through paired training. At query time, cached gallery features support exact retrieval by matrix multiplication. Image-to-text retrieval selects captions already present in the gallery. In the adaptation experiments, freezing the visual tower allows its features to be precomputed while the text tower and logit scale are updated.
-
 ### Zero-shot baseline and text-tower adaptation
 
-- **E0 (zero-shot).** We use the OpenAI ViT-B-32-quickgelu checkpoint through OpenCLIP and rank 512-dimensional features by cosine similarity. [OpenCLIP](https://github.com/mlfoundations/open_clip)
-- **E1 (text fine-tuning).** We cache the frozen image features and train the text encoder and logit scale. Each step samples one of the five captions per image and uses Eq. (3). Evaluation uses all five captions.
+**E0** ranks the pretrained model’s embeddings by cosine similarity. **E1** caches the frozen image embeddings and updates the text encoder and logit scale using Eq. (3). Each training step samples one caption per image. Evaluation uses all five.
 
 ### Spatial-relation hard-negative loss
 
-E2 adds a margin loss to Eq. (3). We reverse a spatial term such as “above” or “below” in each eligible caption $`c_i`$ to create the negative caption $`c_i^{-}`$. Its normalized text feature is $`t_i^{-}`$. The set $`H`$ contains the indices of the edited captions in the batch.
+E2 adds a margin to Eq. (3). When a sampled caption $`c_i`$ matches a spatial rule, we reverse one expression, such as “above” to “below.” The edited caption is $`c_i^{-}`$ and its unit vector is $`t_i^{-}`$. The batch indices with edits form $`H`$.
 
 ![Equation (4). The spatial margin loss averages the positive part of the margin minus the matched score plus the reversed-caption score.](equations/04-spatial-margin.svg)
 
-Here $`[a]_+ = \max(a, 0)`$ and $`m`$ is the margin. The full loss is $`\mathcal{L}_{\mathrm{CLIP}} + \lambda\,\mathcal{L}_{\mathrm{margin}}`$, with $`\lambda`$ setting the margin weight. Swapping the spatial term keeps the objects and most of the wording fixed, so the extra loss targets the edited relation. Some edits produce another plausible caption. [Archived training code](https://github.com/jerryluo0517-cyber/CS5489-G21/tree/8809f0e753c03579b738243e9eb73cac72d3e41e/cs5489_sanitized/project)
+The margin $`m`$ sets the desired gap between the original caption and the edited one. With $`[a]_+ = \max(a, 0)`$ and margin weight $`\lambda`$, the objective is $`\mathcal{L}_{\mathrm{CLIP}} + \lambda\,\mathcal{L}_{\mathrm{margin}}`$. The edit retains the objects and most of the wording. [Archived training code](https://github.com/jerryluo0517-cyber/CS5489-G21/tree/8809f0e753c03579b738243e9eb73cac72d3e41e/cs5489_sanitized/project)
 
 ### Text-side low-rank adaptation
 
-To train fewer parameters, we freeze the pretrained weights and add low-rank updates to the query and value projections in each text attention block. We scale them by $`\alpha_{\mathrm{LoRA}}/r`$ with $`r = 8`$ and $`\alpha_{\mathrm{LoRA}} = 16`$. We train the low-rank weights and logit scale. [LoRA paper](https://arxiv.org/abs/2106.09685)
+LoRA adds low-rank updates to the query and value projections in each text attention block. The updates use rank $`r = 8`$ and scale $`\alpha_{\mathrm{LoRA}}/r`$, with $`\alpha_{\mathrm{LoRA}} = 16`$. We train the low-rank weights and logit scale and keep the pretrained weights frozen. [LoRA paper](https://arxiv.org/abs/2106.09685)
 
 ## Data and Experimental Setup
 
 ### Dataset and provenance
 
-We use the original\_alt\_text captions from the AnyModal Flickr30K Parquet mirror, revision 4e67dafc. We saved RGB images at JPEG quality 95. Image IDs are disjoint across the three splits. [Flickr30K](https://aclanthology.org/Q14-1006/) · [Pinned data](https://huggingface.co/datasets/AnyModal/flickr30k/tree/4e67dafc9f603fe99c42776c9c3e199d993c7872)
+We used `original_alt_text` from the AnyModal Flickr30K Parquet mirror at revision `4e67dafc` and saved the RGB images at JPEG quality 95. The splits share no image IDs. [Flickr30K](https://aclanthology.org/Q14-1006/) · [Pinned data](https://huggingface.co/datasets/AnyModal/flickr30k/tree/4e67dafc9f603fe99c42776c9c3e199d993c7872)
 
 - **Train** — 29,000 images, 145,000 captions
 - **Validation** — 1,014 images, 5,070 captions
 - **Test** — 1,000 images, 5,000 captions. The manifest SHA-256 starts with b0b1c667. [Full hashes](flickr30k_results.json)
 
-Before tokenization, captions have a median of 11 words in each split. The middle half spans 9–15 words, and the 95th percentile is 22. The means are 12.26 for training, 12.45 for validation, and 12.34 for testing (Fig. 1).
+Caption lengths were similar across splits before tokenization. Each had a median of 11 words, a middle half from 9 to 15, and a 95th percentile of 22. Mean lengths were 12.26 words for training, 12.45 for validation, and 12.34 for testing (Fig. 1).
 
 ![Word-count distribution of Flickr30K captions across data splits](flickr30k_caption_length_distribution.png)
 
-***Figure 1\.** Normalized word-count distributions for Flickr30K captions across train (145,000), validation (5,070), and test (5,000) splits. The final bin groups captions of 29 words or more.*
+**Figure 1.** Caption length by split. The final bin covers captions of 29 words or more.
 
 ### Evaluation protocol
 
-We report R@1, R@5, and R@10. For each query $`q \in Q`$, $`r_q`$ is the rank of its first labeled match.
+We measure recall at ranks 1, 5, and 10. For a query $`q \in Q`$, $`r_q`$ is the rank of its first labeled match.
 
 ![Equation (5). Recall at K is the fraction of queries with a labeled match at rank K or better.](equations/05-recall-at-k.svg)
 
-T2I ranks 1,000 images for each of 5,000 captions. I2T ranks 5,000 captions for each of 1,000 images. The compared runs share candidates, preprocessing, and tokenization. Ties follow candidate order.
+Each text query searches 1,000 images. Each image query searches 5,000 captions. For a given comparison, the runs share candidates, preprocessing, and tokenization. Candidate order breaks ties.
 
 ### Training and checkpoint selection
 
-We evaluated E0 and E1 on Apple MPS. We trained E1 for three epochs with AdamW, learning rate 1e-5, weight decay 0.01, batch size 64, and seed 5489. Training took about 1,106 seconds after image features were cached. We chose epoch 3 by the sum of validation T2I and I2T R@1.
+The full-data E0 and E1 evaluations ran on Apple MPS. E1 used three epochs of AdamW with learning rate 1e-5, weight decay 0.01, batch size 64, and seed 5489. Training took about 1,106 seconds after image feature caching. Epoch 3 had the highest sum of validation T2I and I2T R@1.
 
-In the archived CUDA comparison, E1 and E2 shared the model, splits, learning rate, batch size, seed, and three-epoch schedule. Both used epoch 3. E2 used $`m = 0.10`$ and $`\lambda = 0.50`$. [Archived runs](https://github.com/jerryluo0517-cyber/CS5489-G21/tree/8809f0e753c03579b738243e9eb73cac72d3e41e/cs5489_sanitized/project)
+The archived CUDA runs used the same model, splits, learning rate, batch size, seed, and three epochs for E1 and E2. Both used the epoch 3 checkpoint. E2 used margin $`m = 0.10`$ and weight $`\lambda = 0.50`$. [Archived runs](https://github.com/jerryluo0517-cyber/CS5489-G21/tree/8809f0e753c03579b738243e9eb73cac72d3e41e/cs5489_sanitized/project)
 
 ## Experimental Results
 
 ### Local E1 validation and test performance
 
-Validation R@1 rose in both directions through epoch 3. E1 improved all six test scores in Table 2. The largest gains were at R@1, up 9.26 points for T2I and 8.20 for I2T.
+Validation R@1 rose in both directions through epoch 3. On the test set, rank one showed the largest gains, at 9.26 percentage points for T2I and 8.20 for I2T.
 
 **Table 1.** Local validation R@1 by epoch.
 
@@ -139,15 +132,15 @@ Validation R@1 rose in both directions through epoch 3. E1 improved all six test
 | I2T | R@5 | 95.00% | 96.80% | \+1.80 |
 | I2T | R@10 | 98.30% | 98.90% | \+0.60 |
 
-Figure 2 tracks the same queries before and after fine-tuning. Of 5,000 T2I queries, 744 became hits and 281 became misses, for 463 more hits. Another 2,686 hit in both runs and 1,289 missed in both. Of 1,000 I2T queries, 120 became hits and 38 became misses, for 82 more hits. Another 747 hit in both runs and 95 missed in both.
+For the same 5,000 T2I queries, E1 gained 744 first-rank hits and lost 281, a net gain of 463. The other queries split into 2,686 hits and 1,289 misses in both runs. Across 1,000 I2T queries, E1 gained 120 and lost 38, for a net gain of 82. Another 747 hit in both runs and 95 missed in both.
 
 ![Paired R@1 transitions between local E0 and E1](flickr30k_top1_transitions.png)
 
-**Figure 2.** R@1 changes from E0 to E1 for the same queries. Bars show proportions and labels give counts.
+**Figure 2.** Gains and losses in first-rank matches for the same E0 and E1 queries. Bars show shares of queries.
 
 ### Archived hard-negative comparison
 
-Compared with E1 in the CUDA runs, E2 gained 0.16 and 0.30 points at T2I R@5 and R@10, and 0.20 and 0.10 points at I2T R@5 and R@10. R@1 fell by 0.06 points for T2I (3 queries) and 1.00 point for I2T (10 queries).
+In the CUDA comparison, E2 lost three first-rank T2I matches (0.06 points) and ten I2T matches (1.00 point). R@5 and R@10 rose by 0.16 and 0.30 points for T2I, and by 0.20 and 0.10 points for I2T.
 
 **Table 3.** Flickr30K test recall for the archived CUDA runs, in percent.
 
@@ -160,7 +153,7 @@ Compared with E1 in the CUDA runs, E2 gained 0.16 and 0.30 points at T2I R@5 and
 
 ### Transfer to Winoground
 
-We scored the archived E0, E1, and E2 predictions on all 400 Winoground test groups. A group contains two images and two captions. Text requires each image to rank its matching caption higher than the other caption. Image requires each caption to rank its matching image higher. Group requires both. [Winoground paper](https://openaccess.thecvf.com/content/CVPR2022/papers/Thrush_Winoground_Probing_Vision_and_Language_Models_for_Visio-Linguistic_Compositionality_CVPR_2022_paper.pdf) · [Scores and provenance](winoground_results.json)
+Winoground tests two images and two captions at a time. Text passes when each image ranks its caption above the other caption. Image passes when each caption ranks its image above the other image. Group requires both. We rescored all 400 archived test groups for E0, E1, and E2. [Winoground paper](https://openaccess.thecvf.com/content/CVPR2022/papers/Thrush_Winoground_Probing_Vision_and_Language_Models_for_Visio-Linguistic_Compositionality_CVPR_2022_paper.pdf) · [Scores and provenance](winoground_results.json)
 
 **Table 4.** Winoground scores with passing groups out of 400 in parentheses.
 
@@ -172,9 +165,9 @@ We scored the archived E0, E1, and E2 predictions on all 400 Winoground test gro
 
 #### Paired outcomes and role swaps
 
-Compared with plain fine-tuning (E1), spatial hard negatives (E2) improved Text by 3 groups and Image by 6, yet Group fell from 27 to 26. Five groups changed from an E1 failure to an E2 success and six changed in the opposite direction (two-sided exact McNemar p = 1.000). Both captions favored the same image in 354 of 400 groups for E1 and 346 for E2. Whenever this happens, the model fails Image and therefore Group. The frozen CLIP baseline passed more complete groups (35) than either fine-tuned model. [Paired decisions and scores](winoground_e1_e2.json)
+E2 passed three more groups on Text and six more on Image. At the Group level it corrected five E1 failures and lost six E1 passes, leaving 26 passes to E1’s 27 (two-sided exact McNemar p = 1.000). Both captions still favored the same image in 346 groups under E2, down from 354 under E1. Each such group fails Image and therefore Group. Pretrained CLIP passed 35 complete groups. [Paired decisions and scores](winoground_e1_e2.json)
 
-We then tested whether negatives that preserve the words but swap their roles transfer better. In this separate five-epoch experiment, each run saw all 145,000 Flickr30K training captions once. Within each seed, the image batches and positive captions were matched across training conditions. The table gives complete Winoground groups passed out of the same 400.
+To test negatives that keep the same words but swap their roles, we matched image batches and positive captions across training conditions within each seed. Each run saw all 145,000 Flickr30K captions once over five epochs. The table gives Group passes out of 400.
 
 | Training negatives | Seed 5489 | Seed 5490 |
 | :---- | ----: | ----: |
@@ -183,11 +176,11 @@ We then tested whether negatives that preserve the words but swap their roles tr
 | 2,046 role swaps only | 28 | 28 |
 | 2,726 role swaps only | 29 | 24 |
 
-Removing the spatial substitutions left the total at 28 for each seed, although four groups improved and four regressed in each run. Adding 680 more swaps then gained two groups and lost one for seed 5489 (7.00% to 7.25%, p = 1.000), but gained none and lost four for seed 5490 (7.00% to 6.00%, p = 0.125). The larger swap set therefore gave no consistent Group gain across these two seeds. Both seeds were evaluated on the same groups, and the expansion changed both the number and the mix of negatives. [Full results](winoground_role_swap_results.json) · [Per-group similarities](winoground_role_swap_scores.csv) · [Reproduction instructions](WINOGROUND_REPRODUCTION.md)
+With 2,046 role swaps, removing the spatial substitutions changed which groups passed. For each seed, four became passes and four became failures, leaving 28 passes. Adding 680 swaps gained two and lost one for seed 5489 (7.00% to 7.25%, p = 1.000). For seed 5490, it gained none and lost four (7.00% to 6.00%, p = 0.125). The larger set changed both the number and mix of negatives and gave no consistent gain on the same 400 groups. [Full results](winoground_role_swap_results.json) · [Per-group similarities](winoground_role_swap_scores.csv) · [Reproduction instructions](WINOGROUND_REPRODUCTION.md)
 
 ### Text-side LoRA pilot
 
-Both runs used Apple MPS, the same initial weights, a frozen image encoder, and 3,000 training images with 15,000 captions. We used seed 5489, one epoch, 188 AdamW updates, and weight decay 0.01. Both runs weighted the two retrieval directions equally and computed I2T loss separately for each of the five caption positions. The plain run used learning rate 1e-5 and LoRA used 1e-4.
+The LoRA and plain runs started from the same weights and kept the image encoder frozen. On Apple MPS, each used one epoch on 3,000 images and 15,000 captions, with seed 5489, 188 AdamW updates, and weight decay 0.01. We gave each retrieval direction equal weight and computed I2T loss separately for each caption position. The learning rates were 1e-5 for plain fine-tuning and 1e-4 for LoRA.
 
 **Table 5.** LoRA pilot on the fixed Flickr30K validation split with 1,014 images and 5,070 captions. Each recall cell reports R@1, R@5, and R@10, in that order.
 
@@ -196,11 +189,11 @@ Both runs used Apple MPS, the same initial weights, a frozen image encoder, and 
 | Ordinary text fine-tuning | 63,428,097 | 65.94% / 87.95% / 93.14% | 84.91% / 97.44% / 98.82% |
 | Text-side LoRA | 196,609 | 66.27% / 88.15% / 93.23% | 82.84% / 96.94% / 98.72% |
 
-Rerunning both methods on Apple MPS reproduced the scores and parameter counts. [Reproduction output](flickr30k_lora_pilot_results.json)
+LoRA trained 0.31% as many parameters as plain fine-tuning. On validation, it gained 0.34 percentage points in T2I R@1 and lost 2.07 points in I2T R@1. Reruns on Apple MPS matched the scores and parameter counts. [Reproduction output](flickr30k_lora_pilot_results.json)
 
 ### Retrieval performance across image clusters
 
-We fit eight K-means clusters on normalized 512-dimensional features from 3,000 training images. We used the frozen OpenAI image encoder on CPU, seed 5489, and ten initializations. We assigned the 1,000 test images to the nearest training centers. E0 and E1 searched the full gallery. We grouped T2I queries by the correct image and I2T queries by the input image.
+We fit eight K-means clusters to normalized 512-dimensional features from 3,000 training images, using the frozen OpenAI image encoder on CPU, seed 5489, and ten initializations. Each of the 1,000 test images joined its nearest training cluster. Both models still searched the full gallery. We tallied T2I hits by the labeled image’s cluster and I2T hits by the query image’s cluster.
 
 **Table 6.** R@1 by cluster. Arrows show E0 → E1. Changes use unrounded hit counts.
 
@@ -219,24 +212,24 @@ We fit eight K-means clusters on normalized 512-dimensional features from 3,000 
 
 **Figure 3.** Four test images nearest the center of each cluster.
 
-T2I R@1 rose in all eight clusters, with the largest gain in cluster 8 (+16.91 points). Its representative images include skiing and swimming. I2T gained most in cluster 5 (+15.22 points), whose representatives include street scenes, and stayed at 89.82% in cluster 7. [Cluster counts](flickr30k_clustering_results.json) · [Analysis script](../../scripts/flickr30k_cluster.py)
+All eight clusters improved at T2I R@1. Cluster 8, whose nearest examples include skiing and swimming, gained the most (16.91 points). The largest I2T gain came in cluster 5 (15.22 points), which includes street scenes. Cluster 7 stayed at 89.82%. [Cluster counts](flickr30k_clustering_results.json) · [Analysis script](../../scripts/flickr30k_cluster.py)
 
 ### Three-fold learning-rate selection
 
-We sampled 3,000 training images with seed 5489 and kept each image and its captions in the same fold. For each learning rate and fold, we started from the OpenAI checkpoint, trained on 2,000 images for one epoch, and validated on 1,000 images and 5,000 captions. The Apple MPS runs used AdamW, weight decay 0.01, batch size 64, and 32 updates. We selected the rate with the highest mean R@1 across directions and folds.
+We drew 3,000 training images with seed 5489 and kept each image and its captions in the same fold. Each run started from the OpenAI checkpoint, trained for one epoch on 2,000 images, and validated on the other 1,000 images and their 5,000 captions. On Apple MPS, we used AdamW with weight decay 0.01, batch size 64, and 32 updates. We ranked the learning rates by mean R@1 across directions and folds.
 
-**Table 7.** Validation scores by learning rate. Each fold cell shows T2I R@1 / I2T R@1. The last column is the sample standard deviation of the three directional means.
+**Table 7.** Each fold shows T2I R@1 / I2T R@1. The sample SD is across the three fold means.
 
 | Learning rate | Fold 1 | Fold 2 | Fold 3 | Mean R@1 | SD (pp) |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 5e-6 | 66.04% / 83.60% | 65.68% / 82.90% | 66.98% / 84.20% | 74.90% | 0.65 |
 | 1e-5 | 65.26% / 81.60% | 64.06% / 82.10% | 65.98% / 83.30% | 73.72% | 0.82 |
 
-The 5e-6 rate scored higher in all three folds. We fixed that rate and trained for one epoch on all 3,000 sampled images. On the 1,000-image test gallery, R@1/5/10 was **65.50% / 88.68% / 94.02%** for T2I and **82.50% / 97.20% / 99.10%** for I2T. The full E1 run in Table 2 used 29,000 images, three epochs, and learning rate 1e-5. [Fold results](flickr30k_e1_cv_results.json) · [Refit test results](flickr30k_e1_cv_refit.json)
+The 5e-6 rate had the higher mean in every fold. A one-epoch refit on all 3,000 sampled images reached **65.50% / 88.68% / 94.02%** T2I R@1/5/10 and **82.50% / 97.20% / 99.10%** I2T on the 1,000-image test gallery. Table 2 reports the separate 29,000-image run with three epochs at 1e-5. [Fold results](flickr30k_e1_cv_results.json) · [Refit test results](flickr30k_e1_cv_refit.json)
 
 ### Text feature fusion
 
-We kept the image features fixed and took a weighted average of the normalized E0 and E1 caption vectors, then normalized the result. On the 1,014-image validation split, we tried E1 weights of 0.25, 0.50, and 0.75. The weight of 0.75 gave the highest mean R@1 (78.97%). We used it on the same test gallery as E0 and E1.
+For fusion, we averaged the unit E0 and E1 caption vectors with a weight on E1 and normalized the result. Image features stayed fixed. Of the three E1 weights tested on 1,014 validation images (0.25, 0.50, 0.75), 0.75 gave the highest mean R@1 (78.97%). We evaluated that weight on the same test gallery as E0 and E1.
 
 **Table 8.** Test retrieval by caption feature representation. Each recall cell reports R@1, R@5, and R@10.
 
@@ -246,13 +239,13 @@ We kept the image features fixed and took a weighted average of the normalized E
 | E1 | 68.60% / 90.20% / 94.86% | 86.70% / 96.80% / 98.90% |
 | fusion | 69.30% / 90.72% / 95.22% | 86.60% / 97.80% / 99.10% |
 
-Compared with E1, fusion gained 0.70 points at T2I R@1 and lost 0.10 points at I2T R@1. R@5 and R@10 rose in both directions. Fusion uses both text encoders at inference. [Validation and test results](flickr30k_text_fusion_results.json)
+Fusion gained 0.70 points at T2I R@1 and lost 0.10 at I2T R@1 relative to E1. R@5 and R@10 rose in both directions. The fused caption features require both text encoders. [Validation and test results](flickr30k_text_fusion_results.json)
 
 ### Supplementary small-scale local experiments
 
-This study compares E0–E3 using the first 3,000 training images and 500 validation images in Flickr30K streaming order. All four models were evaluated on the same 1,000-image test gallery with 5,000 captions and on 400 Winoground test groups. The pinned export reproduces the original split manifests from the streaming run. [Data and run records](FLICKR30K_LOCAL_REPRODUCTION.md)
+For the local comparison, E1–E3 used the first 3,000 training images and 500 validation images in Flickr30K streaming order. All four models shared the test gallery of 1,000 images and 5,000 captions and the same 400 Winoground groups. The pinned export reproduces the original split manifests. [Data and run records](FLICKR30K_LOCAL_REPRODUCTION.md)
 
-**Table S1.** Small-scale local training settings. All adapted models start from the original CLIP weights, freeze the image encoder, and select by the sum of bidirectional validation R@1. The seed is 5489.
+**Table S1.** Local training settings. E1–E3 start from the same CLIP weights, keep the image encoder frozen, and select the checkpoint by the sum of validation R@1 across directions. All three use seed 5489.
 
 | Model | Training supervision | Epochs | Batch size | Learning rate | Best epoch | Training and validation time |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -261,25 +254,25 @@ This study compares E0–E3 using the first 3,000 training images and 500 valida
 | E2 | E1 supervision plus spatial margin loss, weight 0.5 and margin 0.1 | 3 | 64 | 1e-5 | 2 | 110.62 s |
 | E3 | 1,000 composite pairs constructed from the 3,000-image subset, alternating with ordinary single-image training | 2 | 16 | 1e-6 | 2 | 123.55 s |
 
-The timer starts after feature caching, epoch-zero validation, and the initial checkpoint write. It includes training epochs, their validation passes, and updated checkpoint writes. E1 and E2 use AdamW with weight decay 0.01. E3 uses AdamW with weight decay 0.10 and betas (0.9, 0.98).
+Timing starts after feature caching, epoch-zero validation, and the initial checkpoint write. It includes the training epochs, their validation passes, and checkpoint updates. AdamW weight decay was 0.01 for E1 and E2. E3 used 0.10 and betas (0.9, 0.98).
 
 #### Local CLIC-inspired strategy
 
-E3 explores supervision that connects multiple visual entities with combined descriptions. The first 1,000 images in the local training subset serve as anchors and are randomly paired with other images from that subset. Each pair occupies equal-width left and right panels, and the composite is encoded using CLIP's standard image preprocessing.
+E3 takes the first 1,000 training images as anchors and pairs each with a randomly chosen image from the training subset. The two images occupy equal-width panels before standard CLIP preprocessing.
 
-Each composite has four positive descriptions. Two concatenate the images' first captions in opposite orders, and two combine other original captions. A negative swaps words between the first captions. The rule selects distinct words of at least four letters and excludes a fixed list of frequent words. All 1,000 pairs received a generated negative in the saved run.
+Two of the four positive descriptions concatenate the images’ first captions in opposite orders. The other two use different original captions. To make a negative, the rule swaps distinct words of at least four letters from the first captions while excluding a fixed list of frequent words. It generated a negative for all 1,000 pairs.
 
-The composite training objective is
+The composite update uses three loss terms.
 
 ```math
 L_{composite}=0.5L_{multi-positive}+0.5L_{negative}+L_{order}.
 ```
 
-The multi-positive term averages four symmetric CLIP contrastive losses. The negative term applies a softplus penalty to scaled negative-minus-positive similarity, averaged over valid examples and the four positives. The order term minimizes the Euclidean distance between the normalized features of the two positive descriptions whose component-caption order is reversed. This consistency constraint operates on the ordering of two complete descriptions. Within-caption subject, action, and attribute relationships still carry semantic information.
+The first term averages a symmetric CLIP loss for each of the four positives. The second applies softplus to the difference between scaled negative and positive similarities, averaged over valid pairs and all four positives. The third measures the Euclidean distance between the unit embeddings for the two opposite caption orders. It treats reordering the two complete captions as equivalent and leaves the order within each caption intact.
 
-Each composite update is followed by a standard CLIP update using the anchor image and its first caption. This keeps single-image retrieval examples in the training schedule. Peleg et al. identify eligible swaps by part of speech and train on larger sets with detailed captions. [CLIC paper](https://arxiv.org/abs/2505.24424v2)
+After each composite update, E3 takes a standard CLIP step on the anchor image and its first caption. Peleg et al. use part-of-speech tags to select swaps and train on larger sets with detailed captions. [CLIC paper](https://arxiv.org/abs/2505.24424v2)
 
-**Table S2.** Small-scale local Flickr30K test recall, in percent. E1, E2, and E3 are independent training runs initialized from the E0 weights.
+**Table S2.** Local Flickr30K test recall in percent. E1, E2, and E3 start independently from E0.
 
 | Model | T2I R@1 | T2I R@5 | T2I R@10 | I2T R@1 | I2T R@5 | I2T R@10 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -288,7 +281,7 @@ Each composite update is followed by a standard CLIP update using the anchor ima
 | E2 — Spatial hard negatives | 66.20 | 88.62 | 93.84 | 82.50 | 96.70 | 99.10 |
 | E3 — Local CLIC adaptation | 60.16 | 85.06 | 91.28 | 79.10 | 95.60 | 99.00 |
 
-**Table S3.** Historical small-scale local Winoground results. Correct groups are derived from the saved Group scores over 400 groups.
+**Table S3.** Local Winoground scores. The last column converts Group percentages into counts out of 400.
 
 | Model | Text | Image | Group | Correct groups |
 | --- | ---: | ---: | ---: | ---: |
@@ -299,47 +292,41 @@ Each composite update is followed by a standard CLIP update using the anchor ima
 
 #### Interpretation of the local progression
 
-**E0 to E1.** Local standard fine-tuning improves T2I R@1 by 6.72 percentage points and I2T R@1 by 5.00 points. A plausible explanation is that text-side adaptation better aligns common Flickr30k descriptions with fixed visual features. Group score decreases from 35 to 26 correct groups. The loss contrasts matched pairs with other pairs in each batch. E2 adds explicit spatial reversals.
+Plain fine-tuning raised local R@1 by 6.72 percentage points for T2I and 5.00 for I2T. Winoground Group passes fell from 35 to 26. The Flickr30K gains are consistent with better alignment of the sampled captions to the fixed image features.
 
-**E1 to E2.** Local E2 raises T2I R@1 by 0.14 points and lowers I2T R@1 by 1.00 point. Group increases by 1.00 point, corresponding to four additional correct groups, while remaining below E0. Rules can edit 1,029 of 15,000 local training captions, covering 722 images. Limited coverage may restrict the effect. A reversal can still describe the image in a multi-object scene, which introduces label noise.
+Adding spatial negatives raised T2I R@1 by 0.14 points and lowered I2T R@1 by 1.00 point. E2 passed four more Winoground groups than E1 in this run and one fewer in the larger CUDA run. The runs used different training sizes, validation splits, and checkpoints. In the local run, the spatial rules could edit 1,029 of 15,000 captions across 722 images.
 
-**E2 to E3.** E3 increases Group by 1.00 point relative to E2 and by 2.00 points relative to E1, reaching 34 correct groups. Retrieval R@1 remains below E1/E2 and slightly above E0. E3 passed one fewer group than pretrained E0. Composite resizing can remove visual detail, and automatic swaps can produce grammatical errors or captions that still fit the image. To measure the contribution of the composite loss, a follow-up could hold the optimizer, batch size, and update count fixed across several seeds.
+E3 passed 34 Winoground groups, one fewer than E0. Its Flickr30K R@1 in both directions sat between pretrained CLIP and the other two fine-tuned models. Resizing a composite can hide visual details, and an automatic word swap can produce an awkward sentence or one that still fits the image. To isolate the contribution of the composite loss, a follow-up could fix the optimizer, batch size, and update count across seeds.
 
-Relative to E1, E2 gained four Group passes in the small-scale run and lost one in the CUDA run. The runs used different training sizes, validation splits, and selected checkpoints.
-
-The local training histories and test scores are archived with the evaluation code. The small-scale Winoground evaluator saves aggregate scores. The earlier paired analysis uses per-group records. [Run logs and scores](flickr30k_local/) · [Source and reproduction commands](FLICKR30K_LOCAL_REPRODUCTION.md)
+The local Winoground logs contain aggregate scores. The archived paired analysis uses per-group records. [Local logs and scores](flickr30k_local/) · [Source and reproduction commands](FLICKR30K_LOCAL_REPRODUCTION.md)
 
 ## Discussion and Limitations
 
 ### How fine-tuning changed the rankings
 
-E1 changed the text features while keeping the image features and gallery fixed. The gains were largest at rank one. Baseline R@10 was already 90.28% for T2I and 98.30% for I2T.
+The largest gains came at rank one. The pretrained model already reached 90.28% at T2I R@10 and 98.30% at I2T R@10.
 
-For the caption about pedestrians and street performers, E1 moved the labeled image from rank 31 to rank 1. For the caption about children holding hands by a shore, it moved the labeled image from rank 1 to rank 10. Each caption has one labeled image, even when other images could fit the description.
+For a caption about pedestrians and street performers, fine-tuning moved the labeled image from rank 31 to rank 1. The labeled image for children holding hands by a shore fell from rank 1 to rank 10. With one labeled image per caption, another plausible match still counts as a miss.
 
-### Spatial hard negatives trade R@1 for deeper recall
+### Coverage of spatial hard negatives
 
-The spatial rule could edit 9,857 of 145,000 training captions (6.80%). The edits used in training depended on the captions sampled for each image. Limited coverage and plausible reversals may help explain the small changes in recall. [Rule coverage](winoground_results.json)
-
-### LoRA parameter efficiency
-
-LoRA trained 196,609 parameters and the plain run trained 63,428,097. In this pilot, the two methods used different learning rates and shared one seed and one epoch of training.
+The spatial rules could edit 9,857 of 145,000 training captions (6.80%). Which edits entered training depended on the sampled captions. A reversal can still describe a scene with several objects, so the margin can penalize a valid caption. Both limited coverage and label noise could help explain the small changes in recall. [Rule coverage](winoground_results.json)
 
 ### Scope and limitations
 
-We used seed 5489 for the local full-data run and the three-fold experiment. The full-data run used a fixed split, and cross-validation varied the split within a training subset.
+The full-data result comes from one fixed split and seed 5489. The three-fold experiment used the same seed and varied the validation fold within the training subset.
 
 ## Implementation and Reproducibility
 
-The src/clip\_retrieval package handles inference and evaluation. YAML sets input paths, the checkpoint, and device. The evaluator records inputs, hashes, and package versions in run.json. We used the archived train\_plain.py for full E1. The current evaluator reproduces all six test recall scores from that run. [Source](../../src/clip_retrieval/) · [Archived training code](https://github.com/jerryluo0517-cyber/CS5489-G21/tree/8809f0e753c03579b738243e9eb73cac72d3e41e/cs5489_sanitized/project)
+The `src/clip_retrieval` package reads the input paths, checkpoint, and device from YAML. It records input hashes and package versions in `run.json`. The archived `train_plain.py` produced the full-data E1 checkpoint. The current evaluator reproduces its six test recall scores. [Source](../../src/clip_retrieval/) · [Archived training code](https://github.com/jerryluo0517-cyber/CS5489-G21/tree/8809f0e753c03579b738243e9eb73cac72d3e41e/cs5489_sanitized/project)
 
-The repository has an environment setup script, 49 passing tests, and Ruff checks. [Setup script](../../scripts/setup_project.py)
+The setup script installs the environment and runs the 49 tests. The code passes Ruff checks. [Setup script](../../scripts/setup_project.py)
 
 ## Conclusion
 
-Plain text fine-tuning gave the clearest improvement across both retrieval directions. E2 improved recall deeper in the list. LoRA trained fewer parameters and had lower I2T R@1 in validation. Fusion gave the highest T2I R@1 in the E0/E1/fusion comparison and uses both text encoders at inference. The three-fold result favors 5e-6 for the one-epoch, 3,000-image setup.
+Plain text-tower fine-tuning gave the clearest first-rank gain in both directions on Flickr30K. Fusion gave the highest T2I R@1 in the full-data comparison, with a small I2T drop and the cost of running both text encoders.
 
-The supplementary small-scale study adds a local CLIC adaptation and shows that improved Flickr30k retrieval can coexist with reduced Winoground Group performance. Its near-baseline CLIC Group score and limited retrieval gain motivate better negative validation and controlled multi-seed ablations.
+Pretrained CLIP remained ahead on Winoground Group in both comparisons. The local CLIC-inspired run came within one group of that baseline, with smaller first-rank gains on Flickr30K than E1 or E2.
 
 ## **Team contributions**
 
@@ -362,4 +349,4 @@ The supplementary small-scale study adds a local CLIC adaptation and shows that 
 
 ## Appendix. Data and Reproduction Commands
 
-The guide covers data preparation, checkpoint verification, training, and evaluation. We rebuilt all three manifests from the pinned Parquet shards and matched their SHA-256 hashes to the original runs. [Reproduction guide](FLICKR30K_REPRODUCTION.md) · [Data and checkpoint hashes](flickr30k_results.json)
+We reproduced the three split manifests from pinned Parquet shards and matched their SHA-256 hashes to the original runs. The guide gives the data preparation, training, and evaluation commands. [Reproduction guide](FLICKR30K_REPRODUCTION.md) · [Data and checkpoint hashes](flickr30k_results.json)
