@@ -2,13 +2,13 @@
 
 *CLIP Fine-Tuning for Bidirectional Retrieval on Flickr30K*
 
-CS5489-G21 Course Project Report \| Machine Learning: Algorithms and Applications · City University of Hong Kong, 2026/27 Semester A
+CS5489-G21 Course Project Report (Version 2) \| Machine Learning: Algorithms and Applications · City University of Hong Kong, 2026/27 Semester A
 
 ## Abstract
 
-On Flickr30K, fine-tuning CLIP’s text encoder raised first-result recall (R@1) from **59.34% to 68.60%** for text-to-image (T2I) and from **78.50% to 86.70%** for image-to-text (I2T). Text-to-image R@1 rose in all eight image clusters.
+On Flickr30K, fine-tuning CLIP’s text encoder raised first-result recall (R@1) from 59.34% to 68.60% for text-to-image (T2I) and from 78.50% to 86.70% for image-to-text (I2T). Text-to-image R@1 rose in all eight image clusters.
 
-Pretrained CLIP passed **35 of 400 groups** in the archived Winoground comparison. Plain fine-tuning brought that count to 27. Adding spatial hard negatives improved Flickr30K recall at ranks 5 and 10 and raised Winoground’s Text and Image scores. The Group count fell to 26.
+Pretrained CLIP passed 35 of 400 groups in the archived Winoground comparison. Plain fine-tuning brought that count to 27. Adding spatial hard negatives improved Flickr30K recall at ranks 5 and 10 and raised Winoground’s Text and Image scores. The Group count fell to 26.
 
 **Keywords** CLIP, cross-modal retrieval, contrastive pretraining, text-tower fine-tuning, Flickr30K, Winoground
 
@@ -64,7 +64,7 @@ flowchart LR
 
 ### Zero-shot baseline and text-tower adaptation
 
-**E0** ranks the pretrained model’s embeddings by cosine similarity. **E1** caches the frozen image embeddings and updates the text encoder and logit scale using Eq. (3). Each training step samples one caption per image. Evaluation uses all five.
+E0 ranks the pretrained model’s embeddings by cosine similarity. E1 caches the frozen image embeddings and updates the text encoder and logit scale using Eq. (3). Each training step samples one caption per image. Evaluation uses all five.
 
 ### Spatial-relation hard-negative loss
 
@@ -84,9 +84,9 @@ LoRA adds low-rank updates to the query and value projections in each text atten
 
 We used `original_alt_text` from the AnyModal Flickr30K Parquet mirror at revision `4e67dafc` and saved the RGB images at JPEG quality 95. The splits share no image IDs. [Flickr30K](https://aclanthology.org/Q14-1006/) · [Pinned data](https://huggingface.co/datasets/AnyModal/flickr30k/tree/4e67dafc9f603fe99c42776c9c3e199d993c7872)
 
-- **Train** — 29,000 images, 145,000 captions
-- **Validation** — 1,014 images, 5,070 captions
-- **Test** — 1,000 images, 5,000 captions. The manifest SHA-256 starts with b0b1c667. [Full hashes](flickr30k_results.json)
+- Train — 29,000 images, 145,000 captions
+- Validation — 1,014 images, 5,070 captions
+- Test — 1,000 images, 5,000 captions. The manifest SHA-256 starts with b0b1c667. [Full hashes](flickr30k_results.json)
 
 Caption lengths were similar across splits before tokenization. Each had a median of 11 words, a middle half from 9 to 15, and a 95th percentile of 22. Mean lengths were 12.26 words for training, 12.45 for validation, and 12.34 for testing (Fig. 1).
 
@@ -227,7 +227,7 @@ We drew 3,000 training images with seed 5489 and kept each image and its caption
 | 5e-6 | 66.04% / 83.60% | 65.68% / 82.90% | 66.98% / 84.20% | 74.90% | 0.65 |
 | 1e-5 | 65.26% / 81.60% | 64.06% / 82.10% | 65.98% / 83.30% | 73.72% | 0.82 |
 
-The 5e-6 rate had the higher mean in every fold. A one-epoch refit on all 3,000 sampled images reached **65.50% / 88.68% / 94.02%** T2I R@1/5/10 and **82.50% / 97.20% / 99.10%** I2T on the 1,000-image test gallery. Table 2 reports the separate 29,000-image run with three epochs at 1e-5. [Fold results](flickr30k_e1_cv_results.json) · [Refit test results](flickr30k_e1_cv_refit.json)
+The 5e-6 rate had the higher mean in every fold. A one-epoch refit on all 3,000 sampled images reached 65.50% / 88.68% / 94.02% T2I R@1/5/10 and 82.50% / 97.20% / 99.10% I2T on the 1,000-image test gallery. Table 2 reports the separate 29,000-image run with three epochs at 1e-5. [Fold results](flickr30k_e1_cv_results.json) · [Refit test results](flickr30k_e1_cv_refit.json)
 
 ### Text feature fusion
 

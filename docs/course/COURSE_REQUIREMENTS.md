@@ -28,4 +28,4 @@ The topic permits fine-tuning on a specific or challenging dataset and names Win
 - Explore caption length and retrieval gains by image cluster. Compare different feature adaptations with LoRA and text feature fusion.
 - Evaluate compositional matching on Winoground with Text, Image, and Group scores.
 
-[Rubric](COURSE_RUBRIC.md) · [Report Version 1](../experiments/CS5489-G21_Flickr30K_Report_v1.md) · [Project status](../project/PROJECT_STATUS.md)
+[Rubric](COURSE_RUBRIC.md) · [Report Version 2](../experiments/CS5489-G21_Flickr30K_Report_v2.md) · [Project status](../project/PROJECT_STATUS.md)

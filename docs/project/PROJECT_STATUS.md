@@ -10,4 +10,4 @@
 
 The Flickr30K benchmark uses 1,000 held-out images and 5,000 captions. The [eight-image example](../experiments/MINIMAL_CLIP_RESULTS.md) checks the pipeline.
 
-[Course report Version 1](../experiments/CS5489-G21_Flickr30K_Report_v1.md)
+[Course report Version 2](../experiments/CS5489-G21_Flickr30K_Report_v2.md)

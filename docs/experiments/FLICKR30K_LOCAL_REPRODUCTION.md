@@ -1,6 +1,6 @@
 # Reproduce the small-scale local E0–E3 study
 
-This guide covers Tables S1–S3 in [report Version 1](CS5489-G21_Flickr30K_Report_v1.md#supplementary-small-scale-local-experiments). The runs use 3,000 training images, 500 validation images, a test gallery of 1,000 images and 5,000 captions, and 400 Winoground groups. See the [full-data guide](FLICKR30K_REPRODUCTION.md) for the separate 29,000-image runs.
+This guide covers Tables S1–S3 in [report Version 2](CS5489-G21_Flickr30K_Report_v2.md#supplementary-small-scale-local-experiments). The runs use 3,000 training images, 500 validation images, a test gallery of 1,000 images and 5,000 captions, and 400 Winoground groups. See the [full-data guide](FLICKR30K_REPRODUCTION.md) for the separate 29,000-image runs.
 
 ## Source and evidence
 

@@ -12,7 +12,7 @@ We use pretrained CLIP for text-to-image and image-to-text retrieval. We froze t
 - In the archived CUDA comparison, spatial hard negatives raised R@5 and R@10 in both directions and reduced R@1.
 - LoRA trained 0.31% as many parameters as ordinary text fine-tuning. On validation, text-to-image R@1 rose slightly and image-to-text R@1 fell.
 
-Three-fold cross-validation selected **5e-6** for one epoch on a 3,000-image subset. E1 improved text-to-image R@1 in all eight image clusters. Text feature fusion raised text-to-image R@1 by **0.70 percentage points** and reduced image-to-text R@1 by **0.10 points** relative to full-data E1. [Report Version 1](CS5489-G21_Flickr30K_Report_v1.md)
+Three-fold cross-validation selected **5e-6** for one epoch on a 3,000-image subset. E1 improved text-to-image R@1 in all eight image clusters. Text feature fusion raised text-to-image R@1 by **0.70 percentage points** and reduced image-to-text R@1 by **0.10 points** relative to full-data E1. [Report Version 2](CS5489-G21_Flickr30K_Report_v2.md)
 
 ## Contrastive pretraining and retrieval
 
@@ -82,7 +82,7 @@ We recalculated results on all 400 test groups from archived similarities. E1 an
 | E1 ordinary fine-tuning | 32.00% (128) | 9.25% (37) | 6.75% (27) |
 | E2 spatial-relation hard negatives | 32.75% (131) | 10.75% (43) | 6.50% (26) |
 
-[Paired results and analysis](CS5489-G21_Flickr30K_Report_v1.md#transfer-to-winoground)
+[Paired results and analysis](CS5489-G21_Flickr30K_Report_v2.md#transfer-to-winoground)
 
 ## Text-side LoRA pilot
 
