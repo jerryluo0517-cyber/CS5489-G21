@@ -142,6 +142,19 @@ We scored the archived E0, E1, and E2 predictions on all 400 Winoground test gro
 
 #### ***Analysis***
 
+Compared with plain fine-tuning (E1), spatial hard negatives (E2) improved Text by 3 groups and Image by 6, yet Group fell from 27 to 26. Five groups changed from an E1 failure to an E2 success and six changed in the opposite direction (two-sided exact McNemar p = 1.000). Both captions favored the same image in 354 of 400 groups for E1 and 346 for E2. Whenever this happens, the model fails Image and therefore Group. The frozen CLIP baseline passed more complete groups (35) than either fine-tuned model. [Paired decisions and scores](winoground_e1_e2.json)
+
+We then tested whether negatives that preserve the words but swap their roles transfer better. In this separate five-epoch experiment, each run saw all 145,000 Flickr30K training captions once. Within each seed, the image batches and positive captions were matched across training conditions. The table gives complete Winoground groups passed out of the same 400.
+
+| Training negatives | Seed 5489 | Seed 5490 |
+| :---- | ----: | ----: |
+| Spatial substitutions (five-epoch E2 control) | 27 | 26 |
+| 8,838 spatial substitutions and 2,046 role swaps | 28 | 28 |
+| 2,046 role swaps only | 28 | 28 |
+| 2,726 role swaps only | 29 | 24 |
+
+Removing the spatial substitutions left the total at 28 for each seed, although four groups improved and four regressed in each run. Adding 680 more swaps then gained two groups and lost one for seed 5489 (7.00% to 7.25%, p = 1.000), but gained none and lost four for seed 5490 (7.00% to 6.00%, p = 0.125). The larger swap set therefore gave no consistent Group gain across these two seeds. Both seeds were evaluated on the same groups, and the expansion changed both the number and the mix of negatives. [Full results](winoground_role_swap_results.json) · [Per-group similarities](winoground_role_swap_scores.csv) · [Reproduction instructions](WINOGROUND_REPRODUCTION.md)
+
 ## **Text-side LoRA pilot**
 
 Both runs used Apple MPS, the same initial weights, a frozen image encoder, and 3,000 training images with 15,000 captions. We used seed 5489, one epoch, 188 AdamW updates, and weight decay 0.01. Both runs weighted the two retrieval directions equally and computed I2T loss separately for each of the five caption positions. The plain run used learning rate 1e-5 and LoRA used 1e-4.

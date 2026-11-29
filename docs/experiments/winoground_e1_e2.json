@@ -1,0 +1,131 @@
+{
+  "num_groups": 400,
+  "score_axes": [
+    "image",
+    "caption"
+  ],
+  "models": {
+    "E1": {
+      "source": "8809f0e753c03579b738243e9eb73cac72d3e41e:cs5489_sanitized/project/runs/significance_predictions_20261116_095035_432153/predictions/E1_predictions.json",
+      "sha256": "c0ccba473efab7096b6266e33f4b41925a937df257b983184c1d83ea400da793",
+      "num_groups": 400,
+      "text_correct": 128,
+      "text_score": 0.32,
+      "image_correct": 37,
+      "image_score": 0.0925,
+      "group_correct": 27,
+      "group_score": 0.0675,
+      "both_captions_prefer_same_image": 354
+    },
+    "E2": {
+      "source": "8809f0e753c03579b738243e9eb73cac72d3e41e:cs5489_sanitized/project/runs/significance_predictions_20261116_095035_432153/predictions/E2_predictions.json",
+      "sha256": "15b398df6c8e8a4c5a573e65057dfd618ab826137e7853572fd3d33510e3de78",
+      "num_groups": 400,
+      "text_correct": 131,
+      "text_score": 0.3275,
+      "image_correct": 43,
+      "image_score": 0.1075,
+      "group_correct": 26,
+      "group_score": 0.065,
+      "both_captions_prefer_same_image": 346
+    }
+  },
+  "paired_e2_minus_e1": {
+    "text": {
+      "both_correct": 116,
+      "both_wrong": 257,
+      "gained": 15,
+      "lost": 12,
+      "gained_group_ids": [
+        10,
+        28,
+        38,
+        52,
+        56,
+        144,
+        146,
+        200,
+        225,
+        303,
+        313,
+        325,
+        336,
+        346,
+        381
+      ],
+      "lost_group_ids": [
+        46,
+        85,
+        186,
+        223,
+        245,
+        273,
+        299,
+        339,
+        341,
+        374,
+        397,
+        398
+      ],
+      "delta_percentage_points": 0.75,
+      "mcnemar_p_two_sided_unadjusted": 0.7011080384254456
+    },
+    "image": {
+      "both_correct": 29,
+      "both_wrong": 349,
+      "gained": 14,
+      "lost": 8,
+      "gained_group_ids": [
+        1,
+        10,
+        11,
+        28,
+        30,
+        50,
+        170,
+        228,
+        270,
+        303,
+        326,
+        352,
+        368,
+        392
+      ],
+      "lost_group_ids": [
+        29,
+        112,
+        122,
+        137,
+        271,
+        324,
+        349,
+        359
+      ],
+      "delta_percentage_points": 1.5,
+      "mcnemar_p_two_sided_unadjusted": 0.28627872467041016
+    },
+    "group": {
+      "both_correct": 21,
+      "both_wrong": 368,
+      "gained": 5,
+      "lost": 6,
+      "gained_group_ids": [
+        10,
+        28,
+        228,
+        303,
+        368
+      ],
+      "lost_group_ids": [
+        29,
+        122,
+        271,
+        324,
+        349,
+        359
+      ],
+      "delta_percentage_points": -0.25,
+      "mcnemar_p_two_sided_unadjusted": 1.0
+    }
+  }
+}

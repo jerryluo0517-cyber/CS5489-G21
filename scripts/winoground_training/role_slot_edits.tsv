@@ -1,0 +1,2727 @@
+set	image_id	caption_number	kind	source_spans
+base	1002674143.jpg	4	spatial_role	0:3 40:20 13:4 25:14 17:8 2:11 60:1
+base	100716317.jpg	4	spatial_role	^64:2 66:8 51:13 43:9 0:42 74:1
+base	1010087623.jpg	4	action_role	0:1 31:10 19:12 1:18 41:1
+base	101362650.jpg	4	action_role	0:2 22:30 8:14 2:6 52:8
+base	1015118661.jpg	2	action_role	0:2 47:19 16:31 2:14 66:24
+base	103195344.jpg	2	spatial_role	0:2 71:14 14:4 57:14 2:13 18:38 85:1
+base	1032460886.jpg	4	spatial_role	0:2 32:10 5:4 18:15 10:8 2:3
+base	104285082.jpg	1	action_role	0:6 67:18 19:48 6:13 85:40
+added	104669470.jpg	5	spatial_role	^39:1 54:8 7:4 41:12 21:2 2:6 11:29 62:1
+base	1047921035.jpg	2	action_role	0:4 86:6 42:44 4:38 92:8
+base	1059514525.jpg	3	spatial_role	0:2 42:18 33:9 2:31 60:1
+base	10602072.jpg	4	action_role	0:10 60:7 31:29 10:21 67:1
+base	1067790824.jpg	5	action_role	0:2 22:9 13:9 2:11 31:11
+added	1076503761.jpg	2	action_role	0:2 75:18 42:33 2:40 93:1
+base	1076503761.jpg	4	action_role	0:41 69:3 55:14 41:14 72:1
+added	107936523.jpg	2	spatial_role	0:2 53:16 23:4 45:8 2:22 27:17 69:1
+added	107985741.jpg	3	action_role	^9:1 43:11 11:31 ^0:1 1:10 54:16
+base	1081595465.jpg	2	action_role	^9:1 62:9 32:29 14:1 1:31 71:9
+base	1082252566.jpg	1	action_role	0:2 31:21 18:13 2:16 52:41
+base	10863862.jpg	2	spatial_role	^21:1 54:11 22:4 47:6 9:2 2:21 26:20 65:1
+added	1087168168.jpg	1	action_role	0:8 32:5 12:20 8:4 37:30
+base	1089354362.jpg	3	spatial_role	0:2 46:16 7:4 32:14 2:6 11:20 62:24
+base	108957912.jpg	1	action_role	^31:1 32:15 7:24 3:1 1:6 47:12
+base	1093716555.jpg	3	spatial_role	^43:2 45:8 19:4 31:12 26:1 1:19 23:7 53:1
+base	109380144.jpg	3	action_role	0:2 53:11 27:26 2:25 64:35
+added	10956999.jpg	1	action_role	^37:2 39:12 8:29 22:1 1:7 51:22
+base	109823397.jpg	2	spatial_role	^24:2 46:15 6:4 32:13 1:6 10:21 61:1
+added	1104881373.jpg	3	action_role	0:2 25:7 11:14 2:9 32:34
+base	110671345.jpg	4	spatial_role	^18:1 19:13 5:13 ^0:1 1:4 32:1
+base	111061041.jpg	5	spatial_role	^30:2 32:5 22:8 16:1 1:21 37:1
+base	111201721.jpg	1	action_role	0:7 70:26 30:40 7:23 96:20
+added	111285749.jpg	5	spatial_role	0:2 43:4 5:4 29:14 2:4 9:19 47:1
+added	112411540.jpg	5	spatial_role	0:2 27:17 5:4 18:9 9:9 2:3 44:1
+base	1131155939.jpg	1	spatial_role	0:52 81:15 67:14 52:15 96:11
+added	1132772170.jpg	3	action_role	0:2 38:4 14:24 2:12 42:20
+added	113678030.jpg	2	action_role	0:1 40:6 13:27 1:12 46:14
+added	1141739219.jpg	1	action_role	0:2 19:5 6:13 2:4 24:72
+base	1142916102.jpg	4	spatial_role	^60:1 61:5 35:4 48:12 22:2 39:9 2:33 66:1
+base	114474325.jpg	3	spatial_role	^45:2 47:10 32:13 24:9 3:1 1:22 57:1
+base	1144946743.jpg	1	spatial_role	0:2 69:17 25:4 55:14 2:24 29:25 86:1
+base	1145730606.jpg	5	spatial_role	0:3 56:9 6:4 41:15 3:4 10:30 65:1
+base	1145755142.jpg	1	spatial_role	0:2 44:5 5:4 30:14 2:4 9:20 49:39
+base	114722877.jpg	5	spatial_role	^10:1 50:10 36:13 ^0:2 2:34 60:1
+added	114949897.jpg	2	action_role	0:4 35:4 8:27 4:4 39:17
+added	115018808.jpg	4	spatial_role	0:2 43:6 28:15 2:26 49:13
+added	115018808.jpg	5	action_role	0:2 23:9 10:13 2:8 32:13
+base	1157215900.jpg	1	spatial_role	^16:1 85:16 33:2 102:26 33:2 77:7 43:2 2:6 68:9 8:25 34:32 128:1
+base	1160034462.jpg	1	spatial_role	^37:2 76:4 67:7 26:1 1:66 80:1
+base	116409198.jpg	2	spatial_role	^15:2 61:11 46:13 0:46 72:1
+base	117430422.jpg	2	spatial_role	0:1 51:14 37:14 1:36 65:1
+base	1178705300.jpg	4	spatial_role	^9:1 24:16 16:7 ^0:2 2:14 40:1
+base	11808546.jpg	5	action_role	0:2 27:5 11:16 2:9 32:1
+base	1189977786.jpg	2	action_role	0:2 42:11 11:31 2:9 53:20
+base	1190951807.jpg	2	spatial_role	^42:2 44:4 29:13 18:1 1:3 21:9 4:16 48:1
+base	1196432301.jpg	2	spatial_role	^26:1 32:17 18:13 ^0:1 1:17 49:1
+base	1196886054.jpg	4	action_role	0:4 29:21 12:17 4:8 50:12
+base	1205490378.jpg	5	spatial_role	0:2 32:30 22:10 15:8 2:12 62:1
+added	1207159468.jpg	1	spatial_role	0:1 45:75 21:4 32:13 24:8 2:19 120:1
+added	1207159468.jpg	3	action_role	0:2 50:4 6:44 2:4 54:21
+base	1212131969.jpg	1	action_role	0:2 16:40 5:11 2:3 56:1
+base	1212131969.jpg	2	action_role	0:2 23:8 14:9 2:12 31:17
+base	1213185795.jpg	4	spatial_role	0:2 26:17 5:4 17:9 9:8 2:3 43:1
+base	1213185795.jpg	5	spatial_role	^7:1 23:10 14:8 ^0:2 6:9 2:3
+base	1213336750.jpg	3	action_role	0:11 56:10 23:33 11:12 66:1
+base	1222063706.jpg	2	spatial_role	0:2 41:14 26:15 2:24 55:1
+base	122868800.jpg	4	action_role	0:2 37:6 22:15 2:20 43:1
+added	1230594535.jpg	3	action_role	^47:1 66:5 14:51 26:2 2:12 71:9
+added	1230594535.jpg	4	action_role	0:2 57:4 27:30 2:25 61:10
+base	1236951314.jpg	3	action_role	0:37 55:9 42:13 37:5
+added	1236951314.jpg	5	action_role	0:3 45:7 18:27 3:15 52:1
+base	1237177353.jpg	1	action_role	0:1 64:43 32:32 1:31 107:70
+base	1238084765.jpg	1	action_role	0:1 92:40 35:57 1:34 132:27
+base	1242629236.jpg	2	spatial_role	0:2 70:14 33:4 56:14 2:32 37:18 84:1
+added	1243756.jpg	2	spatial_role	0:2 42:23 5:4 28:14 2:4 9:18 65:1
+base	1245194315.jpg	4	spatial_role	0:2 32:20 17:17 11:7 2:6 52:1
+base	12526324.jpg	2	spatial_role	0:2 64:10 49:15 2:47 74:1
+base	126772535.jpg	3	action_role	^4:1 69:5 32:36 70:5 5:27 74:8
+added	128706814.jpg	1	action_role	0:2 86:33 43:43 2:41 119:25
+base	1287905264.jpg	5	action_role	0:2 22:8 8:14 2:6 30:27
+base	129441311.jpg	1	spatial_role	^18:1 48:18 34:13 13:2 27:8 2:24 66:1
+base	1295747912.jpg	3	action_role	0:2 21:9 8:13 2:6 30:29
+base	1295747912.jpg	5	action_role	^32:2 2:30 22:1 1:4 37:1
+base	1296395998.jpg	4	spatial_role	^37:2 39:7 29:8 13:1 1:8 22:8 9:12 46:1
+added	1312269513.jpg	2	spatial_role	0:2 59:24 10:49 2:8 83:26
+added	1316458112.jpg	3	action_role	0:6 44:17 23:21 6:17 61:25
+base	1316505120.jpg	1	action_role	^33:1 62:42 36:25 39:2 2:34 104:6
+base	1317292658.jpg	4	spatial_role	0:2 44:12 23:4 36:8 27:9 2:21 56:1
+added	1321949151.jpg	4	action_role	^22:1 53:12 14:38 35:1 1:13 65:7
+base	1325756278.jpg	4	action_role	^15:2 17:35 7:8 17:2 2:5 52:12
+base	1327764519.jpg	3	spatial_role	0:2 60:26 34:4 46:14 38:8 2:32 86:1
+base	1327764519.jpg	4	spatial_role	35:16 23:12 ^0:1 1:22 51:10
+base	132955537.jpg	1	spatial_role	0:14 64:11 25:39 14:11 75:47
+added	1335519498.jpg	3	action_role	0:2 21:12 9:12 2:7 33:10
+added	1335519498.jpg	4	action_role	0:2 21:6 8:13 2:6 27:11
+base	133684581.jpg	5	action_role	0:2 39:4 7:32 2:5 43:25
+base	1343787097.jpg	1	action_role	73:1 106:40 32:73 53:1 1:31 146:1
+base	1343787097.jpg	2	spatial_role	^17:1 52:23 26:4 39:12 99:2 2:2 30:9 4:22 75:35
+base	1348113713.jpg	1	action_role	0:11 80:14 42:38 11:31 94:10
+base	134867998.jpg	3	spatial_role	^21:2 73:5 35:4 59:13 1:35 39:19 78:1
+base	135235570.jpg	5	spatial_role	^13:1 14:11 ^0:2 2:11 25:17
+base	135444196.jpg	4	spatial_role	0:35 68:12 45:23 35:10 80:11
+base	1356895715.jpg	4	spatial_role	0:2 57:17 42:15 2:40 74:1
+added	1358477469.jpg	3	spatial_role	0:2 47:4 37:10 2:35 51:1
+base	136151338.jpg	1	action_role	0:1 79:25 49:30 1:48 104:12
+base	1373135088.jpg	3	spatial_role	0:2 28:7 13:15 6:8 2:3 35:1
+base	137422713.jpg	2	spatial_role	0:2 50:31 35:15 2:15 28:8 17:10 81:1
+base	137453677.jpg	1	action_role	0:22 94:11 37:57 22:15 105:9
+base	137453678.jpg	2	action_role	0:2 39:27 25:14 2:23 66:1
+base	139252428.jpg	2	action_role	0:2 29:19 8:21 2:6 48:21
+base	1395173766.jpg	2	spatial_role	0:2 76:14 61:15 2:59 90:1
+base	139539078.jpg	3	action_role	0:12 92:8 19:73 12:7 100:7
+base	1396703063.jpg	2	spatial_role	0:2 84:14 57:4 70:14 61:9 2:55 98:1
+base	1406296515.jpg	4	spatial_role	^23:1 46:24 32:13 ^0:2 2:30 70:1
+base	1409001204.jpg	5	spatial_role	0:2 51:10 36:15 2:34 61:1
+base	1409969752.jpg	5	spatial_role	^31:1 32:9 18:13 11:1 1:3 10:9 4:5
+base	1410019664.jpg	4	spatial_role	0:2 26:16 17:9 2:15 42:1
+base	141364977.jpg	3	action_role	^9:1 17:50 6:10 3:1 1:5 67:1
+base	141429107.jpg	1	action_role	^35:1 52:12 15:36 80:2 2:13 64:21
+base	141429107.jpg	4	spatial_role	^28:2 30:18 20:8 ^0:1 1:19 48:1
+base	1417068537.jpg	1	spatial_role	0:13 63:6 18:45 13:5 69:67
+added	142258955.jpg	4	action_role	0:9 58:17 27:31 9:18 75:31
+added	142258955.jpg	5	action_role	^40:2 42:24 8:32 23:1 1:7 66:16
+base	142802798.jpg	1	spatial_role	0:2 86:9 24:4 72:14 2:23 28:43 95:1
+added	1430154945.jpg	3	action_role	0:2 41:12 28:13 2:26 53:13
+base	143428094.jpg	5	action_role	^9:1 17:20 7:9 20:7 37:14
+base	1434753225.jpg	3	spatial_role	0:3 55:8 32:4 46:9 3:31 37:8 63:1
+base	144571886.jpg	3	spatial_role	0:2 31:12 16:15 2:14 43:1
+base	1450150621.jpg	2	spatial_role	^51:2 53:17 38:13 16:1 1:37 70:1
+base	145291221.jpg	2	spatial_role	^29:2 31:41 16:13 9:8 63:1 1:7 72:1
+base	145291221.jpg	3	spatial_role	^25:1 31:34 17:13 8:1 1:4 10:8 5:4 65:1
+base	1456630952.jpg	1	spatial_role	0:2 50:11 5:4 36:14 2:4 9:26 61:1
+base	1459024518.jpg	4	spatial_role	0:2 55:24 45:11 38:8 2:34 79:1
+added	146779920.jpg	1	action_role	0:2 79:27 34:45 2:32 106:1
+base	146779920.jpg	2	action_role	^37:2 39:9 16:22 1:15 48:19
+added	1470536919.jpg	3	action_role	0:5 54:13 17:37 5:12 67:18
+added	1472249944.jpg	1	action_role	0:2 72:28 36:36 2:34 100:61
+base	1474474514.jpg	1	spatial_role	0:2 56:14 29:4 42:14 33:9 2:27 70:1
+added	1479028910.jpg	2	spatial_role	0:2 57:11 14:4 43:14 2:13 18:24 68:1
+base	1482376928.jpg	1	action_role	0:11 63:12 24:39 11:13 75:8
+base	148284.jpg	2	spatial_role	0:3 77:17 49:4 62:15 3:29 53:12 35:14 94:1
+base	148284.jpg	3	spatial_role	^10:1 47:13 2:44 58:36
+added	148284.jpg	4	spatial_role	0:1 53:18 27:4 40:13 30:10 2:25 71:1
+base	1491192153.jpg	3	action_role	0:4 25:7 11:14 4:7 32:14
+base	1493598687.jpg	2	action_role	0:8 48:5 12:36 8:4 53:68
+added	1500576335.jpg	2	action_role	0:2 69:9 14:55 2:12 78:23
+base	1501438486.jpg	1	action_role	0:23 69:13 34:35 23:11 82:36
+base	1501811302.jpg	2	action_role	0:2 30:11 17:13 2:15 41:13
+base	1501811302.jpg	4	action_role	0:4 23:5 8:15 4:4 28:16
+base	1501811302.jpg	5	action_role	0:2 15:21 5:10 2:3 36:1
+base	150575729.jpg	5	spatial_role	0:2 29:16 14:15 7:8 2:4 45:1
+base	150712506.jpg	3	spatial_role	^14:1 35:14 21:13 ^0:2 14:8 2:11 49:1
+added	1508599000.jpg	1	action_role	0:2 33:25 6:27 35:5 59:34
+added	1509786421.jpg	1	action_role	0:4 67:14 29:38 4:25 81:9
+added	1509786421.jpg	4	action_role	0:2 34:4 6:28 2:4 38:6
+base	1512770347.jpg	3	action_role	^21:2 49:6 13:35 1:12 55:8
+added	1512770347.jpg	4	action_role	^32:1 33:5 4:28 34:13
+base	1512967800.jpg	4	action_role	^8:1 16:12 6:9 ^0:2 2:4 28:24
+base	1516994798.jpg	2	spatial_role	58:1 56:15 42:13 25:1 1:41 71:1
+base	1517036435.jpg	4	action_role	^27:1 28:11 8:19 19:1 1:7 39:1
+base	1527333441.jpg	1	spatial_role	^11:1 40:8 2:37 46:38
+base	152836785.jpg	2	spatial_role	0:3 37:15 21:16 3:18 52:1
+base	15308702.jpg	3	action_role	0:2 14:47 5:9 2:3 61:1
+base	15308702.jpg	4	action_role	0:1 15:14 6:9 1:5 29:26
+base	153106887.jpg	3	spatial_role	0:6 38:22 9:4 20:14 13:7 2:7 60:1
+base	153106887.jpg	5	spatial_role	^24:2 26:13 11:13 5:7 29:1 1:3 39:1
+base	154653766.jpg	1	spatial_role	0:2 50:16 23:4 36:14 27:9 2:21 66:1
+base	1549878731.jpg	5	spatial_role	0:2 59:3 44:15 2:42 62:1
+base	1553926084.jpg	2	spatial_role	0:1 51:13 37:14 1:10 29:9 11:17 64:1
+base	15558523.jpg	3	spatial_role	^20:1 55:13 29:4 42:12 9:2 33:9 2:27 68:1
+base	15558523.jpg	4	spatial_role	0:2 51:8 24:4 37:14 28:9 2:22 59:1
+base	1559968723.jpg	2	action_role	^17:2 19:12 8:9 ^0:1 1:7 31:17
+base	1560281711.jpg	2	spatial_role	0:2 46:10 31:15 2:29 56:1
+base	15641879.jpg	4	spatial_role	^37:1 38:8 2:35 44:10
+base	15688495.jpg	2	spatial_role	0:2 61:48 39:4 52:9 43:9 2:37 109:1
+base	1570065565.jpg	3	action_role	^41:1 42:7 33:8 22:3 3:30 49:17
+base	157192048.jpg	1	action_role	0:6 61:37 32:29 6:26 98:1
+base	157192048.jpg	5	action_role	0:2 55:20 32:23 2:30 75:1
+base	1572227770.jpg	3	action_role	0:8 41:20 21:20 8:13 61:1
+base	1572227770.jpg	4	action_role	0:2 38:19 21:17 2:19 57:1
+added	1577697374.jpg	2	action_role	0:2 64:6 8:56 2:6 70:9
+added	158093226.jpg	5	action_role	0:2 46:4 18:28 2:16
+base	160387736.jpg	4	action_role	0:5 54:5 9:45 5:4 59:6
+base	1604212051.jpg	4	spatial_role	^15:1 39:8 25:13 ^0:2 2:23 47:1
+base	1604496657.jpg	4	spatial_role	^9:1 49:9 7:4 36:12 ^0:2 2:6 11:24
+base	161158687.jpg	5	spatial_role	^33:2 35:3 20:13 24:1 1:4 12:9 5:6 38:1
+base	1614698671.jpg	2	spatial_role	^25:1 44:18 35:8 ^0:2 27:11 4:22 62:1
+base	161877800.jpg	3	action_role	0:2 28:4 14:14 2:12 32:26
+base	161877800.jpg	4	action_role	0:3 41:12 23:18 3:20 53:1
+base	1619001772.jpg	2	action_role	0:2 4:28 2:6 36:16
+base	1629549272.jpg	1	action_role	0:2 22:22 14:8 2:12 44:34
+base	1634058639.jpg	4	action_role	0:8 27:6 12:15 29:22
+base	164200567.jpg	3	spatial_role	^3:1 23:13 2:20 34:19
+base	164200567.jpg	4	spatial_role	^26:1 27:25 13:13 ^0:1 1:12 52:1
+base	164428441.jpg	1	action_role	0:2 58:6 6:52 60:36
+base	164954325.jpg	4	spatial_role	0:2 46:11 5:4 32:14 2:4 9:22 57:1
+added	165772854.jpg	1	action_role	^18:2 100:16 31:68 1:30 116:24
+added	1663454406.jpg	1	action_role	0:2 51:34 11:40 2:9 85:1
+base	167063396.jpg	5	spatial_role	^28:1 29:19 15:13 7:9 3:1 1:5 48:1
+added	1679565118.jpg	1	action_role	^29:1 35:9 10:24 62:1 1:9 44:44
+base	1679565118.jpg	4	action_role	0:4 44:10 14:30 4:10 54:8
+base	1689991150.jpg	1	action_role	0:2 57:11 15:42 2:13 68:35
+base	1689991150.jpg	4	action_role	0:2 18:27 7:11 2:5 45:1
+base	1689991150.jpg	5	action_role	0:2 16:25 5:11 2:3 41:1
+base	170525064.jpg	2	spatial_role	0:108 178:10 118:60 108:10 188:1
+base	1733676900.jpg	2	spatial_role	0:54 103:11 84:19 54:30 114:1
+base	174180610.jpg	1	action_role	0:64 117:6 68:49 119:12
+base	176527896.jpg	1	spatial_role	0:2 59:22 38:21 2:36 81:69
+base	176527896.jpg	3	spatial_role	^53:2 55:5 12:4 41:13 1:12 16:24 60:1
+base	177241092.jpg	2	spatial_role	0:3 45:12 29:16 3:26 57:1
+added	1773928579.jpg	2	spatial_role	0:2 58:15 5:4 44:14 2:4 9:34 73:1
+base	1776981714.jpg	2	spatial_role	^36:2 38:10 23:13 31:1 1:3 16:8 4:11
+base	178249309.jpg	2	spatial_role	0:3 45:11 30:14 21:9 2:19 56:16
+base	178935935.jpg	1	spatial_role	^10:1 52:13 2:49 63:63
+base	178935935.jpg	4	spatial_role	^5:1 21:14 3:17 32:34
+base	178935935.jpg	5	spatial_role	0:4 55:8 26:4 39:16 30:9 4:22 63:1
+base	178980177.jpg	1	action_role	0:2 57:46 49:8 2:47 103:13
+added	1794856976.jpg	3	spatial_role	0:2 40:11 6:4 26:14 2:5 10:15 51:1
+base	1795151944.jpg	2	spatial_role	0:2 51:12 7:4 42:9 2:6 11:30 63:1
+base	1799188614.jpg	5	action_role	0:2 22:5 12:10 2:10 27:12
+base	1801063894.jpg	2	action_role	0:2 56:19 44:12 2:42 75:1
+base	1802509657.jpg	3	spatial_role	^66:2 68:21 53:13 35:1 1:52
+base	180524168.jpg	3	spatial_role	^23:1 44:16 30:13 ^0:1 1:29 60:1
+added	1809476783.jpg	1	action_role	0:2 83:7 17:66 2:15 90:11
+base	181103691.jpg	4	spatial_role	^19:2 21:13 12:7 30:1 1:11 34:1
+base	1816224182.jpg	1	action_role	0:2 51:36 33:18 2:31 87:1
+base	181989658.jpg	4	action_role	0:2 46:23 31:15 2:29 69:1
+base	1820795682.jpg	1	spatial_role	0:2 73:31 46:4 59:14 2:45 50:8 104:1
+base	1821238649.jpg	3	spatial_role	0:2 51:8 36:15 28:9 2:25 59:1
+base	1821238649.jpg	4	spatial_role	0:2 45:8 30:15 2:28 53:1
+base	182503906.jpg	1	spatial_role	^21:1 22:8 2:19 28:97
+base	182503906.jpg	2	spatial_role	^29:1 30:6 ^0:2 2:27 36:65
+base	1832085044.jpg	1	spatial_role	^26:1 27:8 2:24 33:50
+added	185006469.jpg	4	action_role	0:2 54:19 38:16 2:36 73:27
+base	1855985590.jpg	1	spatial_role	^12:2 65:21 50:13 31:1 1:3 42:9 4:37 86:1
+base	1859726819.jpg	1	spatial_role	^12:1 37:13 2:34 48:45
+base	18638574.jpg	1	spatial_role	0:69 150:5 73:77 69:4 155:1
+added	186758532.jpg	2	spatial_role	0:2 42:19 16:4 28:14 20:8 2:14 61:1
+added	1873155511.jpg	3	spatial_role	0:2 40:11 5:4 26:14 2:4 9:16 51:1
+base	188552459.jpg	1	spatial_role	0:2 55:8 28:4 41:14 32:9 2:26 63:1
+base	188552459.jpg	3	spatial_role	^7:1 43:15 29:13 21:9 9:1 1:19 58:1
+base	188741283.jpg	2	spatial_role	^12:1 68:13 2:65 79:45
+base	189233427.jpg	5	action_role	0:1 25:22 7:18 1:6 47:1
+base	1893252455.jpg	2	spatial_role	0:13 75:10 23:52 13:10
+added	1897067588.jpg	2	action_role	0:2 4:39 2:6 47:8
+base	190083339.jpg	2	spatial_role	0:18 108:10 28:80 18:10 118:1
+added	190083339.jpg	4	action_role	0:2 4:50 2:6 58:20
+added	191003284.jpg	2	action_role	^20:2 22:24 9:11 48:1 1:8 46:15
+added	191003284.jpg	3	action_role	0:2 19:5 6:13 2:4 24:23
+added	191003284.jpg	5	action_role	0:2 14:12 6:8 2:4 26:12
+added	191003287.jpg	4	action_role	0:2 32:11 5:27 2:3 43:1
+base	1916832697.jpg	3	spatial_role	30:27 5:4 18:12 ^0:2 9:9 2:3 57:1
+base	1916832697.jpg	4	spatial_role	0:2 32:15 5:4 18:14 9:9 2:3 41:1
+added	191925197.jpg	2	action_role	0:2 36:19 15:21 2:13 55:41
+base	1919433649.jpg	4	spatial_role	0:2 63:4 30:4 49:14 2:29 34:14 67:1
+added	19245206.jpg	5	action_role	0:2 39:6 6:33 41:18
+base	1925066432.jpg	1	action_role	0:3 129:85 87:42 3:84 214:16
+base	1925838315.jpg	3	spatial_role	^24:1 43:15 29:13 ^0:2 2:27 58:1
+base	192807051.jpg	5	action_role	^12:1 13:30 5:7 ^0:2 2:3 43:1
+base	193596215.jpg	1	spatial_role	0:96 140:16 121:19 96:25 156:1
+base	1937816088.jpg	5	action_role	0:2 28:5 16:12 2:14 33:1
+base	194498965.jpg	1	action_role	0:66 105:21 82:23 66:16 126:19
+added	1974820694.jpg	5	action_role	0:2 24:6 6:18 26:19
+added	19786861.jpg	3	action_role	0:2 45:7 29:16 2:27 52:21
+added	19786861.jpg	4	spatial_role	0:2 42:18 8:34 2:6 60:1
+base	19787273.jpg	4	action_role	0:2 4:40 2:6 48:14
+base	19788551.jpg	5	action_role	^16:2 18:5 7:9 23:2 2:5 23:19
+base	19796500.jpg	2	action_role	0:2 41:45 21:20 2:19 86:1
+base	198409708.jpg	3	action_role	^7:1 21:4 11:9 4:1 1:10 25:31
+base	1984936420.jpg	2	action_role	0:4 33:4 17:16 4:13 37:28
+added	201995559.jpg	2	action_role	0:2 38:15 11:27 2:9 53:25
+base	203343043.jpg	5	spatial_role	0:2 28:8 19:9 2:17 36:1
+base	2035511078.jpg	3	spatial_role	0:1 88:4 74:14 1:73 92:1
+base	2036181263.jpg	1	spatial_role	^6:1 38:11 14:1 1:12 19:18 13:6 49:116
+base	2040622503.jpg	1	spatial_role	0:2 50:14 35:17 29:7 2:24 64:1
+base	2042058437.jpg	4	action_role	^40:1 41:12 18:22 ^0:1 1:17 53:6
+base	2050956538.jpg	3	spatial_role	^2:1 43:14 29:13 ^0:2 2:27 57:1
+added	2052702658.jpg	1	spatial_role	0:2 65:5 21:4 51:14 2:20 25:25 70:1
+base	205371152.jpg	3	spatial_role	^15:1 38:18 24:13 6:1 1:23 56:1
+added	2055646179.jpg	1	action_role	0:2 88:6 25:63 2:23 94:14
+base	2055646179.jpg	3	action_role	0:31 75:5 34:41 77:4
+base	2057898230.jpg	1	action_role	0:30 73:29 47:26 30:17 102:1
+base	2057898230.jpg	2	action_role	0:23 75:10 40:35 23:17 85:1
+added	205842.jpg	1	action_role	0:9 68:27 49:19 9:40 95:18
+base	206094882.jpg	5	spatial_role	^30:1 31:8 17:13 12:1 1:5 10:8 6:3 39:1
+added	2061354254.jpg	2	action_role	0:2 33:4 6:27 2:4 37:17
+added	2061354254.jpg	5	action_role	0:2 15:4 6:9 2:4 19:14
+added	206370514.jpg	1	action_role	0:1 68:27 13:55 1:12 95:33
+added	206370514.jpg	3	action_role	0:2 33:11 6:27 2:4 44:49
+base	206373157.jpg	2	spatial_role	^37:2 39:20 12:4 25:13 1:12 16:8 59:1
+base	2065300784.jpg	3	spatial_role	^30:1 49:10 10:5 36:12 31:1 1:10 15:20 59:1
+added	2067362863.jpg	2	spatial_role	^27:1 54:15 11:4 41:12 ^0:2 2:10 15:25 69:1
+base	2069887.jpg	3	spatial_role	0:2 23:21 6:17 2:4 44:14
+added	2070798293.jpg	1	spatial_role	0:3 52:15 13:4 37:15 3:11 17:19 67:1
+base	2074686457.jpg	2	action_role	^42:1 46:12 23:22 14:2 2:21 58:6
+added	2074764331.jpg	2	action_role	0:4 45:13 23:22 4:19 58:10
+base	2074835945.jpg	2	action_role	0:2 44:21 30:14 2:28 65:1
+base	2074835945.jpg	4	action_role	0:2 26:7 13:13 2:11 33:21
+base	207822513.jpg	3	spatial_role	0:2 71:6 56:15 48:9 2:45
+base	207822513.jpg	4	action_role	0:2 43:13 22:21 2:20 56:1
+base	208472767.jpg	1	action_role	0:45 69:7 49:20 45:4 76:1
+base	208472767.jpg	4	action_role	0:21 46:7 31:15 21:10 53:1
+added	2085284792.jpg	3	action_role	0:2 58:15 32:26 2:30 73:1
+base	2090723611.jpg	2	spatial_role	^52:2 54:9 39:13 7:1 1:38 63:1
+base	209274114.jpg	2	spatial_role	0:2 31:13 21:13 16:6 2:10 44:1
+base	209274114.jpg	3	spatial_role	^8:1 20:8 2:17 26:15
+base	209274114.jpg	4	spatial_role	^20:1 21:16 12:8 ^0:2 2:10 37:1
+base	2093272744.jpg	1	spatial_role	0:15 77:11 25:52 15:10 88:91
+base	2096686198.jpg	1	action_role	0:1 96:24 52:44 1:51 120:11
+base	2097403787.jpg	3	spatial_role	^10:1 51:11 5:4 38:12 ^0:2 2:4 9:28 62:1
+base	2097403787.jpg	5	spatial_role	0:1 28:14 14:14 5:10 2:3 42:1
+base	2102842726.jpg	1	spatial_role	0:58 83:19 74:9 58:16 102:38
+base	2102899292.jpg	3	action_role	^45:1 65:24 36:28 11:1 1:35 89:6
+base	2103812912.jpg	2	spatial_role	0:2 39:19 12:4 25:14 16:9 2:10 58:1
+base	2103812912.jpg	4	spatial_role	^25:2 27:12 12:13 20:1 1:11 39:1
+base	2105756457.jpg	3	spatial_role	^15:1 29:8 21:7 14:1 1:3 13:9 4:8 37:1
+base	2107144323.jpg	1	spatial_role	0:26 68:11 37:31 26:11 79:23
+base	2110357944.jpg	1	spatial_role	0:2 48:7 22:4 34:14 26:8 2:20 55:1
+base	2110357944.jpg	3	spatial_role	0:2 45:4 30:15 23:8 2:20 49:1
+base	2110633040.jpg	4	spatial_role	^33:2 35:3 20:14 1:8 13:8 9:3 38:1
+base	2113124815.jpg	2	spatial_role	54:10 10:5 42:12 49:1 1:11 16:25 64:1
+base	2114005241.jpg	1	spatial_role	^28:2 30:14 15:13 10:1 1:3 8:8 4:3 44:70
+base	2117596127.jpg	3	action_role	0:2 20:29 10:10 2:8 49:22
+added	2117609024.jpg	1	action_role	^27:2 65:21 19:44 118:4 4:15 86:47
+base	2120309245.jpg	1	spatial_role	0:2 51:7 29:4 42:9 33:9 2:27 58:1
+base	2120411340.jpg	2	action_role	0:2 23:33 11:12 2:9 56:1
+base	2126984420.jpg	4	spatial_role	0:2 30:15 15:15 8:8 2:5 45:1
+base	2126984420.jpg	5	spatial_role	^26:2 28:15 13:13 6:8 6:1 1:4 43:1
+base	2134207062.jpg	5	spatial_role	0:2 32:5 5:4 18:16 11:7 2:3 37:1
+base	2136634882.jpg	3	spatial_role	0:2 76:8 61:15 2:59
+base	2136634882.jpg	4	spatial_role	0:2 53:13 5:4 39:14 2:4 9:29 66:1
+base	2136634882.jpg	5	spatial_role	0:2 48:13 5:4 34:14 2:4 9:24 61:1
+added	2136992638.jpg	4	action_role	0:5 47:8 31:16 5:26 55:1
+added	2136992638.jpg	5	action_role	0:3 22:9 12:10 3:9 31:13
+base	2139519215.jpg	1	spatial_role	0:4 59:9 39:20 4:35 68:1
+base	2142631327.jpg	3	action_role	0:2 37:26 24:13 2:22 63:14
+base	2143439626.jpg	1	spatial_role	0:4 65:8 36:4 49:14 40:9 2:34 73:1
+base	214597976.jpg	2	action_role	^11:2 40:15 26:12 ^0:1 1:25 55:14
+added	2146640888.jpg	1	action_role	0:2 43:33 21:22 2:19 76:9
+base	2146640888.jpg	4	action_role	0:2 23:9 9:14 25:32
+base	2146640888.jpg	5	action_role	^4:1 5:37 16:2 2:6 46:8
+base	2148747441.jpg	1	spatial_role	^20:1 21:7 1:19 27:78
+base	2148747441.jpg	5	spatial_role	^19:2 21:19 12:7 ^0:1 1:11 40:14
+base	2149434880.jpg	5	action_role	^17:2 33:6 4:27 35:12
+base	2150834797.jpg	1	spatial_role	0:145 183:5 149:34 145:4 188:51
+base	2158625230.jpg	1	action_role	^12:1 65:27 35:29 79:2 2:33 92:46
+base	2164018393.jpg	1	spatial_role	0:71 113:10 81:32 71:10 123:1
+base	2167365840.jpg	1	action_role	0:2 52:25 6:46 2:4 77:8
+base	2167644298.jpg	3	spatial_role	0:2 63:8 48:15 2:46 71:1
+base	2167711328.jpg	4	action_role	0:2 38:16 21:17 2:19 54:1
+base	21687074.jpg	1	action_role	0:2 49:34 39:10 2:37 83:11
+added	2170187328.jpg	1	spatial_role	0:2 43:14 26:9 7:19 35:8 2:5 57:29
+base	2170187328.jpg	3	action_role	0:2 44:5 6:38 2:4 49:8
+base	2170187328.jpg	5	action_role	0:2 32:5 6:26 2:4 37:8
+base	2170222061.jpg	4	action_role	0:2 27:15 11:16 2:9 42:1
+base	2174583700.jpg	3	action_role	0:1 32:16 14:18 1:13 48:8
+base	2176364472.jpg	1	action_role	^37:2 72:4 28:42 49:1 1:27 76:8
+base	2181117039.jpg	2	action_role	^40:1 41:5 32:8 64:1 1:31 46:24
+base	2181117039.jpg	4	action_role	^27:1 28:6 20:7 21:2 2:18 34:1
+base	2181117039.jpg	5	action_role	0:1 23:11 15:8 1:14 34:1
+base	2186367337.jpg	1	action_role	0:2 45:23 17:28 2:15 68:14
+base	2188790173.jpg	3	spatial_role	^38:2 40:5 31:7 ^0:1 1:30 45:10
+base	2188790173.jpg	5	spatial_role	0:2 37:4 15:4 28:9 19:9 2:13 41:1
+base	2189995738.jpg	3	spatial_role	^38:2 40:13 25:13 ^0:1 1:24 53:1
+base	219123214.jpg	2	action_role	0:40 76:15 57:19 40:17 91:1
+added	2191896524.jpg	3	action_role	0:2 69:12 6:63 2:4 81:29
+added	2191896524.jpg	4	action_role	0:2 68:10 6:62 2:4 78:8
+base	2192802444.jpg	1	spatial_role	0:15 99:6 18:81 15:3 105:10
+base	219301555.jpg	1	spatial_role	0:3 80:8 64:16 3:61 88:1
+added	219301555.jpg	2	spatial_role	^45:2 47:9 22:4 33:13 1:22 26:6 56:1
+base	2194495372.jpg	2	action_role	^9:1 42:7 9:32 52:2 2:7 49:6
+base	2195887578.jpg	3	spatial_role	^38:2 40:3 25:13 14:1 1:3 17:9 4:12 43:25
+base	2195887578.jpg	5	spatial_role	^26:2 28:3 13:13 21:1 1:12 31:1
+base	2196107384.jpg	5	spatial_role	0:2 31:8 16:15 9:8 2:6 39:1
+base	2196862437.jpg	2	spatial_role	^9:2 47:11 32:13 25:8 25:1 1:23 58:1
+base	2198918037.jpg	1	spatial_role	0:2 96:15 69:4 82:14 73:9 2:67 111:1
+base	2198918037.jpg	2	spatial_role	0:2 56:16 30:3 42:14 33:9 2:28 72:13
+added	220028982.jpg	2	action_role	0:2 16:6 8:8 2:6 22:26
+base	220028982.jpg	3	action_role	0:2 16:4 8:8 2:6 20:22
+base	220028982.jpg	4	action_role	0:2 16:22 7:9 2:5 38:1
+base	2200875336.jpg	1	action_role	0:6 140:5 13:127 6:7 145:23
+added	2202625355.jpg	2	action_role	0:1 70:13 31:39 1:30 83:8
+base	2204777844.jpg	1	action_role	0:1 63:16 36:27 1:35 79:1
+added	2204777844.jpg	2	action_role	^22:2 24:7 10:13 1:9 31:25
+base	2204777844.jpg	5	action_role	0:1 29:7 14:15 1:13 36:1
+added	2205336881.jpg	2	action_role	^36:1 37:3 14:22 20:2 2:12 40:19
+base	2206403470.jpg	4	action_role	^50:2 52:5 29:22 1:28 57:1
+base	2206403470.jpg	5	action_role	^12:1 21:10 11:9 39:2 2:9 31:24
+base	220747961.jpg	4	spatial_role	0:1 54:18 40:14 1:3 33:8 4:28 72:1
+base	220747961.jpg	5	spatial_role	^28:2 30:14 15:13 23:1 1:3 8:8 4:3 44:1
+base	2209317.jpg	5	action_role	0:2 16:11 5:11 2:3 27:1
+base	2214322704.jpg	4	spatial_role	^14:1 55:5 9:5 42:12 33:1 1:9 14:27 60:1
+base	2216878754.jpg	4	spatial_role	0:2 43:13 7:4 29:14 2:6 11:17 56:1
+base	2217258342.jpg	4	spatial_role	0:2 34:8 19:15 2:17 42:1
+base	221973402.jpg	1	spatial_role	^37:2 39:37 13:24 51:2 2:11 76:1
+base	221973402.jpg	3	action_role	0:2 44:14 33:11 2:31 58:1
+base	2225231022.jpg	4	spatial_role	^45:2 47:8 32:13 28:2 2:30 55:1
+base	2228329399.jpg	4	spatial_role	0:2 49:11 5:4 35:14 2:4 9:25 60:1
+base	2229509318.jpg	1	spatial_role	0:2 34:36 7:27 2:5 70:1
+base	2230813326.jpg	1	action_role	0:2 70:36 6:64 2:4 106:26
+base	223203610.jpg	4	spatial_role	^20:1 40:18 26:13 22:1 1:25 58:1
+added	2234368402.jpg	5	action_role	0:2 37:6 8:29 2:6 43:39
+base	2234702530.jpg	1	spatial_role	0:2 61:10 46:15 38:9 2:35
+base	2234941793.jpg	4	spatial_role	0:2 29:8 14:15 2:12 37:1
+base	2235958906.jpg	2	spatial_role	^17:1 53:12 1:51 64:29
+base	2237363031.jpg	1	action_role	0:2 133:20 43:90 2:41 153:9
+base	2238019823.jpg	5	spatial_role	0:2 17:6 8:9 2:6 23:1
+base	2238237729.jpg	5	spatial_role	^19:1 53:7 39:13 14:2 31:9 2:28
+base	224026428.jpg	3	action_role	0:2 27:13 13:14 2:11 40:33
+added	2240785083.jpg	2	spatial_role	^54:2 56:25 16:4 42:13 1:16 20:21 81:1
+base	2241665783.jpg	2	action_role	0:1 39:18 28:11 1:27 57:18
+base	2241768909.jpg	4	action_role	0:2 22:27 5:17 2:3 49:1
+base	224203430.jpg	2	spatial_role	^24:1 25:24 11:13 10:1 1:10 49:1
+base	224203430.jpg	3	spatial_role	0:2 34:14 24:10 17:8 2:14 48:1
+base	224203430.jpg	5	spatial_role	0:2 28:14 13:15 2:11 42:1
+base	224369028.jpg	1	spatial_role	0:5 62:18 32:4 45:16 36:9 4:28 80:1
+base	224369028.jpg	4	spatial_role	0:2 46:14 19:4 32:14 23:9 2:17 60:1
+base	224369028.jpg	5	spatial_role	0:2 36:8 21:15 13:9 2:10
+base	2243728869.jpg	1	spatial_role	0:16 39:12 23:16 16:7 51:42
+base	2244157257.jpg	1	action_role	^14:1 15:11 6:8 38:1 1:5 26:33
+base	2246522206.jpg	5	spatial_role	0:2 31:10 22:9 15:8 2:12 41:1
+base	224663185.jpg	4	action_role	0:1 23:12 12:11 1:11 35:8
+base	2248487956.jpg	4	action_role	^31:2 33:11 16:16 1:15
+base	2249912075.jpg	2	action_role	0:2 41:37 24:17 2:22 78:1
+base	224998257.jpg	3	spatial_role	^23:2 39:12 29:8 8:1 1:28 51:1
+added	2255631358.jpg	1	action_role	0:2 21:11 8:13 2:6 32:27
+added	2255631358.jpg	2	action_role	0:2 16:12 8:8 2:6 28:27
+added	2255631358.jpg	3	action_role	0:2 16:11 8:8 2:6 27:26
+added	2255631358.jpg	5	action_role	0:2 21:6 8:13 2:6 27:22
+base	2255685792.jpg	5	spatial_role	^41:2 43:14 33:8 25:2 2:31 57:1
+added	2256976298.jpg	2	action_role	0:2 50:12 33:17 2:31 62:19
+base	2256976298.jpg	3	action_role	0:2 22:32 11:11 2:9 54:1
+base	2256976298.jpg	5	action_role	0:2 22:11 5:17 2:3 33:1
+added	2257798999.jpg	1	action_role	0:3 38:28 17:21 3:14 66:31
+base	2261257940.jpg	1	action_role	0:3 26:9 12:14 3:9 35:47
+added	2261257940.jpg	2	action_role	0:3 13:23 3:20 46:11
+base	2261257940.jpg	4	action_role	0:1 19:9 10:9 1:9 28:13
+base	2262919211.jpg	2	action_role	0:2 77:9 9:68 79:27
+base	2262919211.jpg	3	action_role	0:2 47:29 9:38 2:7 76:13
+base	2263655670.jpg	1	action_role	0:4 45:10 24:21 4:20 55:41
+base	226456619.jpg	1	action_role	^47:2 107:4 56:30 99:7 1:55 111:18 86:13 129:6
+base	226642878.jpg	1	action_role	0:1 87:12 58:29 1:57 99:46
+added	226697434.jpg	1	action_role	^40:2 42:36 22:18 58:1 1:21 78:1
+base	226697434.jpg	4	action_role	^5:1 32:10 12:19 ^0:2 2:10 42:1
+base	2267846791.jpg	4	action_role	0:9 26:9 14:12 9:5 35:1
+base	2271890493.jpg	1	action_role	0:2 31:22 11:20 2:9
+base	2271890493.jpg	3	action_role	0:2 21:10 12:9 2:10 31:12
+base	2273105617.jpg	2	spatial_role	0:1 46:17 32:14 23:10 2:21 63:1
+added	2273871383.jpg	2	action_role	^32:2 42:27 13:28 1:12 69:9
+base	2274992140.jpg	5	spatial_role	^39:2 41:5 26:13 34:1 1:25
+base	22764427.jpg	3	action_role	^40:2 42:46 18:22 27:1 1:17 88:1
+base	2278766574.jpg	3	action_role	^18:2 20:6 8:10 43:2 2:6 26:32
+base	2279416167.jpg	1	action_role	0:25 68:7 34:34 25:9 75:32
+base	2279496715.jpg	2	action_role	0:2 50:13 13:37 2:11 63:18
+base	2279496715.jpg	4	action_role	0:4 46:4 9:37 4:5 50:12
+added	228447922.jpg	4	action_role	0:2 18:10 8:10 2:6 28:29
+base	2286236765.jpg	5	action_role	0:2 16:19 5:11 2:3 35:1
+base	228879479.jpg	2	spatial_role	46:24 33:13 0:33 70:1
+added	2289160261.jpg	3	spatial_role	0:2 45:18 5:4 31:14 2:4 9:21 63:1
+base	2289283018.jpg	3	action_role	0:2 38:4 26:12 2:24 42:1
+added	2291485126.jpg	2	spatial_role	^26:2 54:9 9:4 40:12 47:1 1:9 13:26 63:1
+base	2291954537.jpg	1	spatial_role	^66:2 68:12 58:8 19:1 1:3 50:9 4:45 80:1
+base	2295216243.jpg	1	spatial_role	0:2 51:5 36:15 2:34
+base	2299558545.jpg	1	action_role	0:51 105:19 54:51 121:14
+added	2302336943.jpg	3	spatial_role	0:2 33:44 7:4 19:14 11:8 2:5 77:1
+base	2305313435.jpg	1	action_role	0:45 69:27 53:16 45:8 96:1
+added	2307109231.jpg	2	action_role	0:2 35:27 22:13 2:20 62:20
+added	2307109231.jpg	4	action_role	0:2 21:6 8:13 2:6 27:39
+base	2308271254.jpg	1	action_role	0:8 34:33 17:17 8:9 67:1
+base	2308271254.jpg	3	action_role	0:2 21:26 10:11 2:8 47:1
+base	2309779665.jpg	2	spatial_role	^18:2 55:6 40:13 11:1 1:39 61:1
+base	2310231104.jpg	4	spatial_role	^5:1 26:10 18:7 ^0:1 1:17 36:1
+base	231178641.jpg	1	action_role	^64:1 81:41 61:19 78:1 1:60 122:49
+added	2312746782.jpg	1	action_role	0:4 43:11 32:11 4:28 54:18
+added	2312746782.jpg	2	action_role	0:9 34:4 14:20 9:5 38:26
+added	2312746782.jpg	3	action_role	0:2 16:4 7:9 2:5 20:33
+added	2312746782.jpg	4	action_role	0:9 30:4 14:16 9:5 34:13
+added	2315113960.jpg	1	action_role	0:2 62:13 15:47 2:13 75:34
+base	2315113960.jpg	2	action_role	0:2 61:4 8:53 2:6 65:31
+added	2315113960.jpg	4	action_role	0:2 4:27 2:6 35:16
+base	2316704473.jpg	4	spatial_role	58:1 48:15 34:13 9:2 2:32 63:1
+base	2318927873.jpg	1	spatial_role	0:2 72:16 57:15 49:9 2:46 88:1
+base	2322601965.jpg	2	spatial_role	^54:2 56:17 41:13 22:1 1:4 34:8 4:28 73:1
+added	2327240505.jpg	5	action_role	0:2 16:5 6:10 2:4 21:37
+added	2329299623.jpg	1	action_role	0:2 23:23 6:17 2:4 46:30
+added	2329299623.jpg	4	action_role	0:2 14:6 6:8 16:36
+added	2331539025.jpg	5	spatial_role	0:2 47:7 21:4 33:14 2:20 25:7 54:1
+base	2332186035.jpg	4	spatial_role	0:1 62:15 48:14 40:9 2:38 77:1
+added	2333712689.jpg	2	action_role	0:2 44:6 32:12 2:30 50:8
+added	2334933083.jpg	2	action_role	0:2 52:6 32:20 2:30 58:39
+base	2334933083.jpg	5	spatial_role	0:2 29:5 19:11 13:7 2:9 34:1
+added	2337919839.jpg	1	action_role	0:11 68:4 16:52 11:5 72:22
+base	2340695455.jpg	2	spatial_role	0:2 61:10 46:16 39:8 2:35
+base	2346523971.jpg	2	spatial_role	^32:2 34:19 19:13 27:1 1:18 53:1
+base	235434641.jpg	3	spatial_role	0:2 35:16 15:4 27:8 19:8 2:13 51:1
+base	235434641.jpg	4	spatial_role	^39:1 40:6 27:12 15:2 2:25 46:1
+base	235434641.jpg	5	spatial_role	^30:1 31:16 23:7 ^0:2 16:8 2:13
+base	2355339096.jpg	4	spatial_role	43:22 17:26 10:2 2:15 65:45
+base	2358816385.jpg	3	action_role	^6:1 16:18 6:9 46:2 2:4 34:66
+added	2359862217.jpg	1	action_role	0:77 119:21 97:22 77:20 140:1
+base	2360213217.jpg	5	action_role	0:2 19:23 7:12 2:5 42:1
+added	2363029863.jpg	3	spatial_role	0:2 62:22 25:4 48:14 2:24 29:18 84:1
+base	2365727980.jpg	1	action_role	0:64 129:9 79:50 64:15 138:1
+base	236680927.jpg	3	action_role	0:2 28:4 14:14 2:12 32:24
+base	236680927.jpg	4	action_role	0:2 44:6 12:32 2:10 50:7
+base	2370275359.jpg	3	spatial_role	^10:2 27:17 17:8 3:1 1:16 44:1
+base	2370275359.jpg	4	spatial_role	^25:1 26:11 17:8 ^0:2 2:15 37:1
+added	2371173787.jpg	5	action_role	^14:2 16:4 5:9 21:1 1:4 20:8
+base	2371809188.jpg	1	action_role	0:1 49:12 6:43 56:25
+base	2373790865.jpg	3	action_role	0:1 62:14 17:45 1:16 76:19
+base	2374652725.jpg	2	action_role	0:3 30:16 18:12 3:15 46:16
+base	2374652725.jpg	4	action_role	0:2 23:23 11:12 2:9 46:1
+added	2375282125.jpg	1	action_role	0:2 75:11 15:60 2:13 86:24
+base	2383471951.jpg	1	action_role	0:2 59:71 49:10 2:47 130:18
+base	2383471951.jpg	2	action_role	0:2 38:12 25:13 2:23 50:20
+base	2383471951.jpg	3	action_role	0:2 34:29 24:10 2:22 63:1
+base	2383471951.jpg	4	action_role	^6:1 15:44 5:9 ^0:1 1:4 59:1
+added	2383471951.jpg	5	action_role	0:2 17:6 8:9 2:6 23:16
+added	2383642818.jpg	4	action_role	^22:1 23:7 14:8 33:2 2:12 30:10
+base	2385673753.jpg	3	spatial_role	0:2 52:12 37:17 31:7 2:26 64:1
+base	2386938131.jpg	1	spatial_role	^23:2 46:31 36:9 1:35 77:1
+added	2391035976.jpg	1	action_role	0:2 79:12 43:36 2:41 91:9
+base	2392460773.jpg	3	spatial_role	^16:1 51:8 11:4 38:12 ^0:2 2:10 15:22 59:1
+base	2392928516.jpg	2	spatial_role	0:2 87:14 45:4 73:14 2:44 49:23 101:1
+added	2393196444.jpg	2	spatial_role	0:2 60:5 36:24 2:34 65:20
+added	2393747608.jpg	1	action_role	0:2 108:45 54:54 2:52 153:7
+base	2394824046.jpg	1	spatial_role	0:2 31:16 5:4 17:14 9:8 2:3 47:1
+base	2397509331.jpg	1	spatial_role	0:2 43:5 21:22 2:19 48:44
+added	2398922618.jpg	1	action_role	^33:1 34:5 21:12 21:1 1:20 39:41
+added	2399219552.jpg	1	spatial_role	^23:1 64:6 25:4 51:12 38:3 3:23 29:21 70:1
+base	2401957281.jpg	2	spatial_role	0:2 50:14 24:4 36:14 28:8 2:22 64:1
+base	2402462857.jpg	4	spatial_role	0:2 46:4 5:4 32:14 2:4 9:22 50:1
+base	2402729264.jpg	2	action_role	0:1 96:18 42:54 1:41 114:11
+added	2402744031.jpg	1	action_role	^46:2 48:8 26:20 22:1 1:25 56:30
+base	2403544744.jpg	3	spatial_role	^19:1 25:23 11:13 4:8 0:3 48:1
+added	2404046478.jpg	2	action_role	0:2 50:9 9:41 52:30
+base	2404692474.jpg	4	action_role	0:2 16:8 5:11 2:3 24:1
+base	2404959574.jpg	5	action_role	0:2 32:5 20:12 2:18 37:1
+added	241345522.jpg	2	action_role	^14:1 64:6 5:58 ^0:2 2:3 70:1
+base	241345981.jpg	3	action_role	^6:1 45:4 23:21 60:2 2:21 49:25
+base	241347114.jpg	3	action_role	0:1 41:17 31:10 1:30 58:1
+base	241347150.jpg	3	action_role	0:2 49:26 26:23 2:24 75:1
+base	241347150.jpg	4	action_role	0:1 39:17 25:14 1:24 56:1
+base	241347391.jpg	1	spatial_role	^41:1 42:11 ^0:2 2:39 53:43
+base	241347547.jpg	2	spatial_role	0:2 50:17 28:4 41:9 32:9 2:26 67:1
+base	241374292.jpg	4	spatial_role	^18:1 40:6 26:13 ^0:2 2:9 18:9 11:6 46:1
+base	2414352262.jpg	1	action_role	^9:1 39:29 26:12 12:2 2:24 68:16
+base	2415326086.jpg	3	spatial_role	^18:2 39:6 24:13 3:1 1:23 45:1
+base	241788774.jpg	1	action_role	0:38 75:11 48:27 38:10 86:8
+base	2419569803.jpg	3	spatial_role	0:3 55:9 28:4 40:14 32:8 2:26 64:1
+base	2419816094.jpg	5	spatial_role	0:2 29:8 14:15 6:9 2:3 37:1
+base	242064301.jpg	4	spatial_role	0:2 41:14 26:15 2:24 55:1
+added	2421446839.jpg	1	action_role	0:2 69:11 28:41 2:26 80:20
+base	242216901.jpg	4	action_role	0:2 31:27 17:14 2:15 58:1
+base	2426252889.jpg	3	spatial_role	^11:2 27:52 12:14 1:11 79:1
+base	2426252889.jpg	4	spatial_role	^11:2 52:19 12:4 38:13 1:12 16:21 71:1
+base	2426958307.jpg	2	action_role	0:2 71:6 16:55 2:14 77:14
+base	2426958307.jpg	5	action_role	0:2 67:6 22:45 2:20 73:8
+base	2427731202.jpg	1	spatial_role	^9:1 91:13 2:88 102:34
+base	2428086758.jpg	3	action_role	0:2 21:25 10:11 2:8 46:15
+base	2429505595.jpg	2	action_role	0:11 45:9 17:28 11:6 54:19
+added	2429505595.jpg	4	action_role	0:2 27:5 6:21 2:4 32:16
+base	2432038587.jpg	2	action_role	14:8 6:8 ^0:2 2:4 22:17
+base	2432038587.jpg	4	action_role	^10:1 21:4 11:9 ^0:2 2:9 25:1
+base	2434006663.jpg	1	action_role	0:2 55:8 21:34 2:19 63:1
+base	2434006663.jpg	3	action_role	0:3 26:9 12:14 3:9 35:12
+base	2437766095.jpg	2	action_role	0:2 67:18 58:9 2:56 85:1
+base	2438452274.jpg	5	action_role	^35:1 36:4 10:25 42:1 1:9 40:6
+base	2439154641.jpg	2	spatial_role	0:2 55:16 29:4 41:14 2:28 33:7
+base	2439154641.jpg	4	spatial_role	0:3 29:7 13:16 3:10 36:1
+base	2441118178.jpg	4	spatial_role	0:2 45:3 30:15 22:9 2:19 48:1
+base	2446009833.jpg	1	action_role	0:2 132:27 50:82 2:48 159:1
+base	2446009833.jpg	2	action_role	0:2 35:80 7:28 2:5 115:1
+base	2446009833.jpg	4	action_role	0:2 29:40 7:22 2:5 69:1
+base	2446021729.jpg	2	action_role	0:2 84:26 51:33 2:49 110:23
+added	2446830166.jpg	3	spatial_role	0:2 31:54 15:16 2:13 85:1
+base	2450468977.jpg	4	spatial_role	0:2 42:4 7:4 28:14 2:6 11:16 46:1
+base	2453891449.jpg	4	action_role	0:2 27:10 12:15 2:10 37:24
+base	2453891449.jpg	5	action_role	0:2 22:10 12:10 2:10 32:17
+base	2458006588.jpg	5	spatial_role	^15:1 48:4 40:7 34:3 3:37 52:1
+base	2458033289.jpg	3	spatial_role	0:2 38:9 23:15 15:9 2:12 47:1
+base	2458033289.jpg	5	spatial_role	0:2 29:6 14:15 6:9 2:3 35:1
+base	245858959.jpg	3	action_role	^17:1 39:10 25:13 9:2 2:23 49:41
+base	246055693.jpg	1	spatial_role	0:2 59:11 12:4 45:14 2:11 16:28 70:1
+base	2461641877.jpg	4	spatial_role	0:2 49:6 9:4 35:14 2:8 13:21 55:1
+base	2466935377.jpg	1	spatial_role	0:1 62:17 48:14 1:47 79:1
+base	2467326012.jpg	2	spatial_role	^34:1 44:14 34:9 ^0:1 1:33 58:12
+base	2468058000.jpg	3	spatial_role	0:1 73:18 59:14 1:58 91:1
+added	2470486377.jpg	2	action_role	0:13 72:14 23:49 13:10 86:14
+base	2470519984.jpg	2	spatial_role	0:2 49:24 36:13 2:34 73:1
+base	247189554.jpg	4	spatial_role	0:2 52:9 37:15 2:35 61:1
+base	2472634822.jpg	4	action_role	0:2 21:4 12:9 2:10 25:16
+base	2473188198.jpg	5	spatial_role	^40:2 42:6 27:13 3:1 1:26 48:1
+base	2474776724.jpg	2	action_role	0:2 27:43 12:15 2:10 70:1
+added	2475162978.jpg	3	action_role	0:2 50:9 7:43 2:5 59:1
+base	2475162978.jpg	4	action_role	0:2 45:9 28:17 2:26 54:1
+base	2475162978.jpg	5	action_role	0:2 27:4 8:19 2:6 31:13
+added	2478929971.jpg	3	action_role	^20:1 21:9 7:13 ^0:2 2:5 30:9
+base	2479553749.jpg	3	spatial_role	0:2 37:23 22:15 14:9 2:11
+base	2480158575.jpg	4	spatial_role	0:2 59:11 37:4 50:9 41:9 2:35 70:1
+base	2480832276.jpg	1	spatial_role	0:42 68:10 52:16 42:10 78:1
+base	2481082525.jpg	3	spatial_role	^22:2 49:4 34:13 13:1 1:33 53:1
+base	248851880.jpg	4	action_role	^25:1 26:24 16:9 23:1 1:15 50:14
+added	248858242.jpg	1	action_role	^13:1 44:11 12:31 ^0:2 2:10 55:11
+base	248858242.jpg	2	action_role	0:2 32:29 18:14 2:16 61:1
+base	248858242.jpg	3	action_role	0:2 29:30 15:14 2:13 59:1
+base	248858242.jpg	5	action_role	0:2 15:11 5:10 23:4
+added	249757010.jpg	3	spatial_role	0:2 70:9 30:4 56:14 2:29 34:21 79:1
+added	2497747805.jpg	3	action_role	0:2 40:17 19:21 2:17 57:49
+base	2502007071.jpg	1	spatial_role	0:2 81:14 66:15 2:64 95:1
+base	2502007071.jpg	5	spatial_role	0:2 32:5 17:15 2:15 37:1
+base	2502115872.jpg	4	action_role	0:1 30:10 9:21 1:8 40:6
+base	2502115872.jpg	5	action_role	^16:1 17:4 7:9 29:2 2:5 21:15
+base	2504056718.jpg	3	spatial_role	0:2 39:12 24:15 2:22 51:1
+base	2505982881.jpg	1	action_role	0:2 138:72 79:59 2:77 210:1
+base	2508024651.jpg	1	action_role	0:20 139:44 79:60 20:59 183:107
+added	2508512414.jpg	1	action_role	0:2 56:6 16:40 2:14 62:36
+added	2508512414.jpg	2	action_role	0:2 49:30 16:33 2:14 79:5
+base	2508515814.jpg	5	spatial_role	^34:2 36:17 21:13 14:1 1:5 14:8 6:7 53:1
+base	2511019188.jpg	1	action_role	0:9 55:9 18:37 9:9 64:22
+base	2511019188.jpg	5	spatial_role	0:2 35:9 20:15 2:18 44:1
+base	2512447018.jpg	1	action_role	^39:2 55:3 23:31 1:22 58:46
+base	2513216023.jpg	4	spatial_role	^32:1 33:7 19:13 8:3 3:16 40:1
+base	2513260012.jpg	1	action_role	0:2 31:21 11:20 2:9 52:1
+base	2513260012.jpg	4	action_role	0:1 19:9 10:9 1:9 28:12
+base	251489987.jpg	4	spatial_role	0:2 46:5 31:15 2:29 51:1
+added	2517489722.jpg	2	action_role	0:2 49:14 9:40 2:7 63:40
+base	2519183562.jpg	4	spatial_role	^8:1 40:11 26:13 11:2 19:8 2:16 51:1
+base	251958970.jpg	1	spatial_role	^53:2 55:8 46:7 ^0:1 1:45 63:56
+base	2525871909.jpg	4	spatial_role	^34:2 36:18 21:13 25:1 1:20 54:1
+base	2529116152.jpg	1	spatial_role	0:2 58:15 19:4 44:14 2:18 23:20 73:1
+base	2529226054.jpg	1	spatial_role	0:82 161:10 92:69 82:10 171:1
+base	253359311.jpg	1	spatial_role	0:2 79:4 43:4 71:8 2:42 47:23 83:1
+base	2534655741.jpg	2	action_role	0:2 54:22 37:17 2:35 76:1
+base	2536876757.jpg	4	spatial_role	0:2 32:10 5:4 18:14 9:9 2:3 42:1
+added	2536943209.jpg	1	spatial_role	0:2 78:5 53:4 65:13 57:8 2:51 83:1
+base	2536943209.jpg	2	spatial_role	0:2 57:12 32:4 44:13 2:31 36:7 69:1
+base	2537002791.jpg	3	spatial_role	^11:1 46:23 22:4 33:12 9:2 2:21 26:6 69:1
+added	2537034263.jpg	3	spatial_role	^28:2 30:20 ^38:1 51:5 15:13 7:9 3:1 1:5 56:1
+base	2537119659.jpg	1	action_role	0:9 73:4 102:15 35:38 9:27 77:24 117:1
+base	2537119659.jpg	2	action_role	0:8 39:26 19:20 8:11 65:1
+added	2537119659.jpg	3	action_role	0:9 29:5 13:16 9:4 34:30
+base	2538477523.jpg	1	spatial_role	^26:1 46:38 19:26 7:2 2:17 84:1
+base	2538477523.jpg	3	action_role	0:2 16:45 5:11 2:3 61:1
+added	2539933563.jpg	4	spatial_role	0:3 42:9 7:4 27:15 3:5 11:15 51:1
+base	2541901399.jpg	1	action_role	0:2 62:40 39:23 2:37 102:20
+added	2541901399.jpg	2	action_role	0:2 53:10 43:10 2:41 63:10
+added	2541901399.jpg	4	action_role	0:2 34:10 24:10 2:22 44:10
+base	254308532.jpg	1	action_role	0:2 62:4 14:48 2:12 66:26
+base	2545363449.jpg	2	spatial_role	0:2 58:10 31:4 44:14 35:9 2:29 68:1
+base	2546959333.jpg	3	action_role	0:4 29:4 7:22 4:3 33:1
+base	2552931945.jpg	4	spatial_role	0:2 44:11 29:15 2:27 55:1
+added	2553188198.jpg	2	action_role	0:3 72:9 12:60 3:9 81:20
+added	2553188198.jpg	3	action_role	0:3 70:9 12:58 3:9 79:11
+added	2554929458.jpg	2	action_role	0:35 61:9 45:16 35:10 70:12
+base	2554929458.jpg	4	action_role	^5:1 29:6 5:23 ^0:1 1:4 35:13
+added	2555760012.jpg	4	action_role	0:2 19:4 7:12 2:5 23:28
+base	2557922709.jpg	4	spatial_role	^30:1 31:17 22:8 ^0:2 2:20 48:1
+base	2559503010.jpg	4	spatial_role	44:8 31:13 25:7 11:1 1:23 52:1
+added	2562483332.jpg	1	action_role	0:2 44:6 8:36 2:6 50:9
+base	256283122.jpg	2	action_role	0:69 85:4 73:12 69:4 89:27
+base	256283122.jpg	3	action_role	^1:1 16:5 4:11 42:1 1:3 21:66
+base	256405548.jpg	1	action_role	^30:1 31:11 21:9 11:1 1:20 42:23
+base	2564144246.jpg	4	spatial_role	^37:2 65:19 50:13 5:1 1:49 84:1
+base	256439287.jpg	2	action_role	0:2 4:13 2:6 21:46
+base	256439287.jpg	3	action_role	0:2 4:13 2:6 21:40
+added	256439287.jpg	5	action_role	0:2 4:14 2:6 22:24
+base	2565350330.jpg	3	spatial_role	0:2 41:10 32:9 2:30 51:1
+base	2565350330.jpg	5	spatial_role	0:2 34:4 25:9 2:23 38:1
+base	2572101672.jpg	4	spatial_role	0:2 27:9 12:15 2:10 36:1
+base	2572609425.jpg	3	spatial_role	^10:2 65:19 50:13 3:1 1:6 30:24 10:19 84:1
+base	2572815587.jpg	2	spatial_role	0:2 44:12 34:10 26:9 2:23 56:1
+base	2574824768.jpg	3	spatial_role	^23:2 25:6 11:12 0:11 31:33
+base	2577450794.jpg	1	action_role	0:2 163:31 64:99 2:62 194:30
+base	2579625460.jpg	2	action_role	0:31 53:26 30:22 79:1
+base	2581980255.jpg	2	spatial_role	0:2 44:26 29:15 21:9 2:18 70:1
+added	2582156404.jpg	1	spatial_role	0:3 70:7 5:4 55:15 3:3 9:45 77:1
+base	2583217692.jpg	2	action_role	0:2 4:4 35:21 2:33 60:29
+added	2583217692.jpg	3	action_role	0:2 22:18 6:16 2:4 40:31
+added	2585141045.jpg	2	action_role	^34:1 35:9 8:26 16:2 2:6 44:21
+base	2587818583.jpg	2	action_role	0:1 22:57 7:15 1:6 79:1
+added	2587818583.jpg	4	action_role	0:2 16:12 6:10 2:4 28:17
+added	2588912438.jpg	5	action_role	0:2 40:6 6:34 42:19
+base	2590671327.jpg	4	spatial_role	^32:2 34:13 19:13 27:1 1:18 47:1
+base	2593392439.jpg	5	spatial_role	^37:2 39:10 24:13 0:24 49:1
+base	259510411.jpg	3	spatial_role	0:2 49:12 22:4 35:14 26:9 2:20 61:1
+base	259510411.jpg	5	spatial_role	0:2 34:17 7:4 20:14 11:9 2:5 51:1
+base	2596900481.jpg	1	action_role	0:2 28:60 11:17 2:9 88:1
+base	2597308074.jpg	1	action_role	0:2 53:39 38:15 2:36 92:1
+base	2597954295.jpg	3	action_role	0:4 38:13 16:22 4:12 51:9
+base	2598012140.jpg	2	action_role	0:1 20:13 12:8 1:11 33:27
+added	2598796842.jpg	4	action_role	0:2 18:12 6:12 2:4 30:20
+added	2601454675.jpg	5	action_role	0:2 51:6 6:45 2:4 57:19
+base	2602215145.jpg	2	spatial_role	0:2 56:10 20:4 47:9 2:19 24:22 66:1
+base	2602279427.jpg	3	action_role	^6:1 48:11 31:16 17:2 2:29 59:1
+base	2602866141.jpg	4	spatial_role	^37:1 38:14 24:13 20:2 2:22
+base	2602996870.jpg	1	action_role	0:49 163:6 57:106 49:8 169:1
+base	2602996870.jpg	2	action_role	0:29 70:15 33:37 29:4 85:1
+base	2605095722.jpg	5	spatial_role	^40:1 41:13 5:4 28:12 20:2 2:4 9:18 54:1
+base	2611335633.jpg	2	action_role	0:4 61:33 41:20 4:37 94:1
+base	2612949583.jpg	5	action_role	22:7 11:11 ^0:2 2:9 29:1
+base	2613675304.jpg	2	spatial_role	0:2 57:11 42:15 2:40
+added	261490838.jpg	1	action_role	0:3 17:4 6:11 3:3 21:31
+base	261490838.jpg	2	action_role	0:3 16:34 5:11 3:2 50:1
+base	261490838.jpg	3	action_role	0:3 17:32 5:12 3:2 49:1
+base	261490838.jpg	4	action_role	^15:2 17:19 7:8 27:4 4:3 36:1
+base	261490838.jpg	5	action_role	0:3 16:18 5:11 3:2 34:1
+base	2617812188.jpg	3	spatial_role	^14:2 54:9 27:4 40:13 1:6 31:9 7:20 63:1
+base	261883591.jpg	4	spatial_role	0:2 52:11 25:4 38:14 29:9 2:23 63:1
+base	2622517932.jpg	2	action_role	0:2 57:15 22:35 2:20 72:1
+base	2622517932.jpg	3	action_role	0:2 56:8 11:45 2:9 64:1
+base	2624457062.jpg	1	spatial_role	0:3 73:16 54:19 3:51 89:1
+added	262817915.jpg	3	action_role	0:2 30:6 6:24 32:17
+added	262817915.jpg	4	action_role	0:2 12:24 2:13 39:1
+base	2628331789.jpg	2	action_role	0:22 56:6 33:23 22:11 62:16
+added	2629302765.jpg	3	action_role	0:2 52:8 15:37 2:13 60:25
+base	2631576413.jpg	1	spatial_role	0:2 25:5 7:18 2:5 30:46
+base	2633093295.jpg	2	spatial_role	0:2 41:11 21:4 33:8 25:8 2:19 52:1
+base	2633093295.jpg	3	spatial_role	0:3 36:11 15:4 27:8 19:8 2:13 47:1
+base	263480341.jpg	1	action_role	^88:2 90:45 41:47 27:4 4:37 135:97
+base	2634907858.jpg	2	action_role	0:2 60:8 32:28 2:30 68:26
+base	2635023078.jpg	2	spatial_role	^61:2 63:8 48:13 37:1 1:3 40:9 4:35 71:1
+base	264483970.jpg	2	action_role	0:5 80:12 26:54 5:21 92:1
+base	2646116932.jpg	4	spatial_role	0:2 53:4 31:4 44:9 35:9 2:29 57:1
+base	2647062476.jpg	5	spatial_role	^27:2 29:5 19:8 11:1 1:3 11:9 4:6 34:1
+base	2656841774.jpg	4	action_role	0:2 42:6 6:36 44:12
+base	2657097653.jpg	3	spatial_role	0:2 50:4 24:4 36:14 2:23 28:7 54:1
+base	2657844508.jpg	2	spatial_role	0:36 98:11 52:46 36:16 109:1
+base	2657844508.jpg	4	spatial_role	0:2 50:13 8:4 36:14 2:7 12:23 63:1
+base	2663248626.jpg	1	action_role	0:2 32:18 22:10 2:20 50:14
+base	26653224.jpg	4	spatial_role	^18:2 43:8 28:13 3:1 1:27 51:1
+base	2665586311.jpg	1	action_role	^64:2 66:12 26:38 41:4 4:22 78:1
+base	2667242810.jpg	1	action_role	0:2 57:37 23:34 2:21 94:31
+base	2667943984.jpg	2	action_role	0:2 14:19 6:8 2:4 33:42
+added	2667943984.jpg	3	action_role	0:2 40:10 6:34 2:4 50:24
+base	267062347.jpg	5	spatial_role	0:2 48:6 33:15 2:31 54:1
+added	267162122.jpg	1	spatial_role	0:8 43:10 18:25 8:10 53:19
+base	2674452595.jpg	5	spatial_role	0:2 27:5 13:14 2:11 32:1
+base	2678612999.jpg	4	spatial_role	^23:2 25:4 15:8 16:1 1:14 29:1
+base	2679381280.jpg	2	action_role	0:2 46:11 28:18 2:26 57:7
+base	2679381280.jpg	3	spatial_role	0:2 56:5 11:4 42:14 2:10 15:26 61:1
+base	26805148.jpg	1	spatial_role	^47:2 65:10 55:8 38:1 1:54 75:1
+base	2687075275.jpg	1	spatial_role	^21:2 56:26 41:13 23:2 2:39 82:1
+base	2687075275.jpg	5	spatial_role	^31:2 33:9 18:13 26:1 1:17 42:1
+base	2695298213.jpg	1	spatial_role	0:38 106:59 90:16 38:52 165:1
+base	2696394827.jpg	4	action_role	0:2 15:17 5:10 2:3 32:1
+base	2697909987.jpg	3	spatial_role	0:2 41:14 14:4 27:14 18:9 2:12 55:1
+base	2698929119.jpg	2	spatial_role	0:2 47:15 32:15 24:9 2:21 62:1
+base	2698929119.jpg	3	spatial_role	^39:2 41:15 26:14 1:25 56:1
+base	2701042060.jpg	1	action_role	0:3 35:19 12:23 3:9 54:86
+base	2701895972.jpg	2	spatial_role	0:2 37:12 6:4 24:13 2:5 10:13 49:1
+base	2705099783.jpg	3	action_role	0:1 38:16 18:20 1:17 54:8
+base	2706023395.jpg	4	spatial_role	^25:2 27:8 17:8 12:1 1:5 10:8 6:3 35:1
+base	270816949.jpg	5	spatial_role	0:2 33:14 18:15 2:16
+base	2713382349.jpg	2	action_role	0:33 35:25 33:6 64:10
+base	2715035273.jpg	4	spatial_role	^4:1 34:10 5:5 27:6 10:1 1:5 10:16 44:1
+base	2716310886.jpg	2	spatial_role	^38:2 40:8 25:13 17:1 1:7 17:9 8:8 48:1
+base	2716358130.jpg	1	spatial_role	^54:2 56:5 41:13 37:2 2:39 61:1
+base	2718376488.jpg	5	action_role	0:4 26:7 9:17 4:5 33:1
+base	2720215226.jpg	1	action_role	0:16 59:24 40:19 16:24 83:11
+added	2727715687.jpg	4	action_role	0:2 52:7 16:36 2:14 59:13
+base	2728813605.jpg	1	spatial_role	^25:2 93:10 54:4 79:13 1:54 58:20 103:1
+added	2731171552.jpg	2	action_role	0:2 53:28 32:21 2:30 81:17
+added	273572758.jpg	2	spatial_role	0:1 56:12 19:4 43:13 1:19 23:19 68:1
+added	2736263067.jpg	2	spatial_role	^49:2 51:10 24:4 37:13 1:24 28:8 61:1
+base	2736264933.jpg	4	spatial_role	0:3 52:5 36:15 28:9 2:25 57:1
+base	2736819867.jpg	3	spatial_role	^12:1 40:13 2:37 51:11
+base	2737544815.jpg	1	action_role	0:37 56:22 44:12 37:7 78:1
+base	2743945813.jpg	4	spatial_role	^30:1 38:3 29:8 8:1 1:28
+base	2745487323.jpg	1	action_role	0:31 63:16 48:15 31:17 79:14
+base	2748889888.jpg	1	action_role	0:2 18:57 7:11 2:5 75:1
+base	2748889888.jpg	2	action_role	0:2 18:6 8:10 2:6 24:25
+base	2748889888.jpg	3	action_role	^14:2 16:10 6:8 ^0:1 1:5 26:20
+base	2748889888.jpg	4	action_role	0:2 19:6 9:10 2:7 25:20
+base	2750517549.jpg	2	action_role	^32:2 46:6 13:32 1:12 52:22
+base	2751567262.jpg	4	spatial_role	0:2 45:8 30:15 22:9 2:19
+added	2752265504.jpg	2	action_role	0:1 69:12 28:41 1:27 81:21
+base	2753907028.jpg	5	spatial_role	0:2 28:9 13:15 2:11 37:1
+base	2754898893.jpg	4	spatial_role	^7:1 38:8 24:13 ^0:1 1:23 46:1
+base	2755053974.jpg	3	spatial_role	0:2 37:25 16:4 28:9 17:11 5:11 62:1
+base	2755053974.jpg	4	spatial_role	^15:1 38:17 29:8 24:2 2:27
+added	2758599631.jpg	3	action_role	0:24 26:24 24:9 57:20
+base	2758942112.jpg	1	action_role	0:2 99:29 44:55 2:42 128:8
+base	2758942112.jpg	4	action_role	0:2 55:13 38:17 2:36 68:23
+added	2758942112.jpg	5	action_role	^14:1 36:15 6:29 ^0:2 2:4 51:36
+added	2762301555.jpg	4	spatial_role	0:2 50:4 11:4 36:14 2:10 15:20 54:1
+base	2762702644.jpg	2	spatial_role	0:2 64:14 29:4 50:14 2:28 33:16 78:1
+added	2764178773.jpg	1	spatial_role	0:3 63:31 5:4 48:15 3:3 9:38 94:1
+base	2764336070.jpg	1	spatial_role	0:2 68:15 53:15 2:51 83:1
+base	276598014.jpg	1	action_role	0:7 118:38 50:68 7:43 156:59
+base	276638308.jpg	2	spatial_role	0:2 55:10 15:4 41:14 2:14 19:21 65:1
+base	2768972186.jpg	2	action_role	0:2 27:15 17:10 2:15 42:10
+base	2771039423.jpg	2	spatial_role	0:2 51:10 24:4 37:14 28:9 2:22 61:1
+added	2771214516.jpg	4	spatial_role	^55:2 57:14 15:4 43:13 1:15 19:23 71:1
+base	2772928973.jpg	1	action_role	0:51 86:29 75:11 51:24 115:41
+added	2774010992.jpg	1	action_role	0:2 47:12 33:14 2:31 59:63
+base	2774095272.jpg	4	spatial_role	^20:2 22:26 7:13 15:1 1:6 48:1
+base	2775535015.jpg	5	spatial_role	0:2 28:19 18:10 12:7 2:9 47:1
+base	2776029171.jpg	3	action_role	0:8 34:5 12:22 8:4 39:11
+base	2779332686.jpg	2	action_role	0:10 62:8 39:23 10:29 70:1
+added	2781699063.jpg	3	action_role	0:2 35:4 7:28 2:5 39:9
+base	2783150873.jpg	4	spatial_role	^47:2 49:2 34:13 26:9 8:1 1:24
+base	2784073733.jpg	3	action_role	0:2 42:14 6:36 2:4 56:1
+base	278496691.jpg	2	action_role	^11:1 16:11 6:9 13:1 1:5 27:38
+base	2785831737.jpg	1	action_role	^69:1 70:6 7:62 35:1 1:6 76:27
+added	278608022.jpg	1	action_role	0:2 46:4 7:39 2:5 50:9
+base	278608022.jpg	3	action_role	0:2 17:27 6:11 2:4 44:1
+base	2786245676.jpg	2	spatial_role	0:2 64:23 49:15 41:9 2:38
+added	2788933694.jpg	1	action_role	0:8 89:15 29:60 8:21 104:18
+added	2791234044.jpg	4	spatial_role	0:2 38:15 5:4 24:14 2:4 9:14 53:1
+base	2791640741.jpg	5	spatial_role	^28:2 30:4 15:13 23:1 1:14 34:1
+base	279230262.jpg	3	spatial_role	0:2 44:9 23:4 35:9 27:8 2:21 53:1
+base	279230262.jpg	5	action_role	^20:1 21:2 5:15 ^0:1 1:4
+base	2795679393.jpg	5	action_role	0:2 15:12 6:9 2:4 27:8
+base	2796023180.jpg	1	action_role	0:35 81:19 34:46 100:122
+added	2796801478.jpg	2	spatial_role	0:2 56:21 14:4 42:14 2:13 18:23 77:1
+base	2799871904.jpg	1	spatial_role	0:2 54:9 45:9 38:8 2:35 63:1
+base	2800758232.jpg	4	action_role	0:2 19:22 5:14 2:3 41:1
+base	2802464569.jpg	1	spatial_role	0:2 74:9 47:4 60:14 51:9 2:45 83:1
+base	2802539497.jpg	4	spatial_role	^25:2 50:23 10:4 36:13 1:10 14:21 73:1
+base	2807209904.jpg	4	spatial_role	0:3 36:13 20:16 3:17
+added	2808870080.jpg	3	action_role	0:2 35:5 6:29 2:4 40:8
+base	2810289270.jpg	3	action_role	0:2 41:6 7:34 2:5 47:1
+added	2815788792.jpg	3	action_role	0:2 36:4 25:11 2:23 40:14
+added	2815788792.jpg	5	spatial_role	0:2 40:3 25:15 2:23 43:1
+added	281792349.jpg	3	action_role	0:2 43:6 8:35 2:6 49:15
+base	2819188080.jpg	3	spatial_role	^19:2 21:19 7:12 3:1 1:6 40:41
+added	2823200990.jpg	3	action_role	0:2 33:6 6:27 2:4 39:25
+base	2826039666.jpg	3	spatial_role	^11:1 30:13 2:27 41:49
+base	2826039666.jpg	4	spatial_role	0:2 43:20 28:15 20:9 2:17 63:1
+base	2826039666.jpg	5	spatial_role	0:2 45:5 19:4 31:14 23:8 2:17 50:1
+base	2826647354.jpg	1	action_role	0:4 45:31 32:13 4:28 76:19
+added	2827589184.jpg	2	action_role	^12:1 62:11 25:36 50:2 2:23 73:32
+base	2827629249.jpg	2	action_role	0:27 71:25 34:37 27:7 96:1
+base	2830559753.jpg	4	action_role	0:2 55:26 7:48 2:5 81:1
+base	2830559877.jpg	1	action_role	^29:2 31:22 17:12 57:25 53:4 14:3 3:14 82:18
+base	2830559877.jpg	4	action_role	^23:2 25:14 15:9 1:14 39:18
+added	283056265.jpg	2	action_role	0:2 27:6 6:21 29:30
+base	28318644.jpg	3	spatial_role	0:3 32:22 22:10 15:8 2:11 54:1
+added	283214657.jpg	2	spatial_role	0:2 70:7 7:63 72:17
+added	2832594839.jpg	4	action_role	0:1 43:12 12:31 1:11 55:9
+added	2836696661.jpg	3	action_role	0:11 50:13 23:27 11:12 63:28
+base	283677618.jpg	4	action_role	0:11 13:32 11:6 49:21
+base	2836808985.jpg	4	spatial_role	^2:1 41:9 32:8 9:2 25:8 2:22 50:1
+base	2837480448.jpg	2	spatial_role	^5:1 26:43 12:13 4:9 52:3 69:1
+added	2837695157.jpg	1	spatial_role	0:2 104:13 28:4 90:14 2:27 32:57 117:1
+base	2837734285.jpg	3	action_role	0:2 22:12 8:14 2:6 34:34
+base	2839807428.jpg	4	action_role	0:2 36:4 6:30 2:4 40:8
+base	2841088187.jpg	5	spatial_role	^7:1 25:8 17:7 ^0:2 2:15
+base	2843553836.jpg	4	spatial_role	^24:2 26:9 18:6 12:1 1:3 10:8 4:6 35:16
+added	2845691057.jpg	2	action_role	0:2 38:22 5:33 2:3 60:1
+base	2847281670.jpg	5	action_role	0:11 39:5 17:22 11:6
+base	2849852340.jpg	5	spatial_role	0:2 32:3 5:4 18:14 9:9 2:3 35:1
+base	2856115343.jpg	3	spatial_role	0:2 42:10 22:4 34:8 26:8 2:20 52:1
+added	2856456013.jpg	4	action_role	0:4 48:15 24:24 4:20 63:1
+base	2856699493.jpg	2	action_role	0:33 69:11 50:19 33:17 80:1
+added	2858757067.jpg	1	spatial_role	0:49 96:47 57:22 49:9 79:16 143:1
+base	2860432302.jpg	2	action_role	0:2 59:23 45:14 2:43 82:1
+added	2862469183.jpg	2	spatial_role	0:2 38:17 22:16 2:20 55:1
+base	2862481071.jpg	1	action_role	0:32 89:10 70:19 32:38 99:14
+base	2862481071.jpg	2	action_role	0:2 46:12 38:8 2:36 58:29
+base	2865376471.jpg	2	action_role	0:2 26:11 13:13 2:11 37:19
+base	2870015912.jpg	3	action_role	0:2 18:12 8:10 2:6 30:25
+base	2871984109.jpg	2	spatial_role	^35:2 65:25 51:12 ^0:1 1:50 90:1
+added	2873065944.jpg	1	action_role	^40:1 60:15 27:32 ^0:2 2:25 75:35
+base	2874984466.jpg	4	action_role	0:2 17:3 7:10 2:5 20:1
+added	2876232980.jpg	1	action_role	0:2 47:19 26:21 2:24 66:25
+added	2876232980.jpg	4	action_role	0:2 32:4 23:9 2:21 36:11
+base	2877176179.jpg	1	action_role	0:1 47:11 22:25 1:21 58:87
+added	2882743431.jpg	4	action_role	0:2 30:9 11:19 2:9 39:1
+added	2887103049.jpg	1	action_role	0:2 33:14 6:27 2:4 47:9
+base	2888520501.jpg	1	spatial_role	0:2 87:5 72:15 2:70 92:1
+base	2892995070.jpg	2	action_role	0:2 38:16 12:26 2:10 54:26
+added	2893618834.jpg	4	action_role	0:7 26:31 6:19 57:24
+added	2895580381.jpg	5	action_role	0:2 23:12 8:15 2:6 35:13
+base	289628492.jpg	1	action_role	^14:1 15:7 5:9 49:1 1:4 22:41
+base	2896464687.jpg	3	spatial_role	^18:2 40:10 25:13 29:1 1:24 50:1
+added	2899622876.jpg	5	spatial_role	0:2 31:4 5:4 22:9 2:4 9:12 35:1
+base	2900701525.jpg	5	spatial_role	^36:2 38:4 29:7 ^0:1 1:28 42:1
+base	2900905937.jpg	1	spatial_role	0:2 42:12 22:4 34:8 2:21 26:7 54:1
+base	2900905937.jpg	3	spatial_role	0:2 30:20 5:4 17:13 2:4 9:7 50:1
+base	2904129133.jpg	2	action_role	^25:2 50:12 13:36 1:12 62:8
+base	2909237928.jpg	1	spatial_role	0:2 44:15 24:20 2:22 59:26
+base	2914936417.jpg	4	spatial_role	^34:2 36:23 21:13 14:1 1:5 13:9 6:6 59:1
+base	2915400809.jpg	1	action_role	^57:2 91:4 16:74 1:15 95:41
+added	2915792034.jpg	2	action_role	^16:1 54:6 14:39 38:1 1:13 60:24
+base	2916770809.jpg	5	action_role	^23:1 24:20 9:14 16:1 1:8
+base	2917057791.jpg	1	action_role	0:2 69:6 52:17 2:50 75:1
+base	2917057791.jpg	3	action_role	0:3 41:25 23:18 3:20
+base	2917057791.jpg	5	action_role	0:3 22:13 5:17 3:2 35:1
+base	292354399.jpg	3	action_role	0:2 4:4 35:8 2:33 47:10
+base	2924483864.jpg	2	spatial_role	^54:1 55:15 45:9 10:1 1:44 70:4
+base	2924689361.jpg	1	action_role	0:2 24:6 14:10 2:12 30:52
+added	2924689361.jpg	3	action_role	0:2 17:6 8:9 2:6 23:47
+base	2925677810.jpg	1	spatial_role	0:51 107:22 73:34 51:22 129:11
+base	2928580824.jpg	1	spatial_role	0:1 73:9 49:4 60:13 1:49 53:6 82:1
+added	2930580341.jpg	4	action_role	^11:1 31:6 9:21 ^0:1 1:8 37:8
+base	2933872721.jpg	4	spatial_role	0:2 44:12 29:15 2:27 56:1
+base	2934359101.jpg	4	action_role	0:2 28:19 9:19 2:7 47:1
+base	2934837034.jpg	3	action_role	0:4 37:9 10:27 4:6 46:14
+base	2937248015.jpg	2	spatial_role	^46:2 48:33 33:13 10:1 1:32 81:1
+base	2937248015.jpg	4	spatial_role	^29:2 31:14 16:13 24:1 1:15 45:1
+base	2938852531.jpg	2	spatial_role	^25:1 54:17 40:13 33:8 9:1 1:31 71:1
+added	2938852531.jpg	4	spatial_role	^16:1 51:18 37:13 ^0:2 2:35 69:1
+added	2938875913.jpg	3	action_role	^7:1 50:13 20:29 25:1 1:19 63:1
+base	2939475047.jpg	1	action_role	0:4 49:16 33:16 4:29 65:29
+base	2943772984.jpg	3	action_role	0:56 82:4 63:19 56:7 86:10
+added	2950637275.jpg	1	spatial_role	^22:2 59:8 7:4 45:12 12:1 1:7 11:33 67:1
+base	2953730430.jpg	1	spatial_role	^31:1 32:8 2:29 38:52
+base	2953730430.jpg	4	spatial_role	0:2 34:19 7:4 20:14 11:9 2:5 53:1
+base	2953730430.jpg	5	spatial_role	0:2 29:5 7:4 20:9 11:9 2:5
+base	2956413620.jpg	5	spatial_role	^33:1 34:8 25:8 ^0:2 2:23 42:1
+base	2956844849.jpg	3	action_role	0:2 42:23 25:17 2:23 65:1
+base	2957071266.jpg	5	spatial_role	^20:2 42:5 27:13 35:1 1:26 47:1
+base	2966221503.jpg	2	action_role	0:2 4:42 2:6 50:8
+base	2966221503.jpg	5	action_role	0:2 19:6 6:13 21:18
+base	2972925005.jpg	1	action_role	0:1 100:51 67:33 1:66 151:101
+base	2973269132.jpg	1	action_role	0:2 23:12 10:13 2:8 35:22
+base	2973269132.jpg	2	action_role	0:2 31:6 17:14 2:15 37:16
+base	2973269132.jpg	4	action_role	0:2 19:23 9:10 2:7 42:1
+base	2975253472.jpg	1	action_role	^5:1 42:27 23:18 43:1 1:22 69:29
+base	297535592.jpg	4	action_role	0:2 29:5 18:11 2:16 34:16
+base	297556640.jpg	1	action_role	0:86 114:14 90:24 86:4 128:32
+added	2976381679.jpg	1	action_role	^57:2 59:10 45:13 1:44 69:43
+added	2976381679.jpg	2	action_role	^24:2 26:12 13:12 1:12 38:47
+base	2976381679.jpg	3	action_role	^1:1 41:9 10:30 8:1 1:9 50:8
+added	2977246776.jpg	2	action_role	0:4 45:5 8:37 4:4 50:1
+base	2977246776.jpg	3	action_role	0:2 24:7 15:9 2:13 31:17
+base	2981702521.jpg	4	spatial_role	^28:2 30:12 15:13 7:9 3:1 1:5 42:1
+base	2987576188.jpg	4	spatial_role	0:2 37:14 15:5 29:8 2:7 20:9 9:6 51:1
+base	2999735171.jpg	3	action_role	^9:1 38:4 20:17 ^0:2 2:18 42:12
+added	300022551.jpg	1	action_role	0:2 51:20 5:46 2:3 71:1
+base	3001308757.jpg	3	action_role	0:11 60:14 23:37 11:12 74:15
+base	3001353.jpg	3	spatial_role	^4:1 29:20 15:13 ^0:2 2:13
+base	3009524142.jpg	2	spatial_role	^28:1 29:36 15:13 10:1 1:3 8:8 4:3 65:1
+base	3009524142.jpg	5	spatial_role	^28:2 30:18 15:13 10:1 1:3 8:8 4:3 48:1
+base	3012229.jpg	3	action_role	^25:1 26:14 16:9 13:1 1:15 40:29
+base	3019441253.jpg	2	spatial_role	0:2 28:29 13:15 6:8 2:3 57:1
+base	3019667009.jpg	4	spatial_role	^22:1 32:11 18:13 8:1 1:17
+added	3021780428.jpg	2	action_role	0:1 24:14 13:11 1:12 38:15
+added	3021780428.jpg	3	action_role	0:2 23:10 14:9 2:12 33:16
+added	3021780428.jpg	4	action_role	^26:2 28:5 16:10 6:1 1:15 33:15
+added	3021780428.jpg	5	action_role	0:2 21:10 12:9 2:10 31:16
+base	3025334206.jpg	3	spatial_role	0:1 47:8 8:5 34:13 1:8 13:20 55:1
+base	3027384992.jpg	2	action_role	^18:2 74:11 45:28 1:44 85:8
+base	3027384992.jpg	4	action_role	0:2 48:11 24:24 2:22 59:8
+base	302740416.jpg	2	action_role	0:70 124:19 88:36 70:18 143:1
+base	3030954495.jpg	2	action_role	0:2 69:5 47:22 2:45 74:1
+base	3033210806.jpg	5	spatial_role	0:3 38:12 27:11 3:24 50:1
+base	3034585889.jpg	4	action_role	^25:2 27:35 10:15 52:11
+base	3035785330.jpg	1	action_role	0:2 18:11 6:12 2:4 29:25
+added	3036650701.jpg	3	action_role	^23:1 24:8 11:12 8:1 1:10 32:32
+base	3037283097.jpg	1	action_role	0:36 91:6 40:51 93:33
+base	3037377051.jpg	2	action_role	0:2 95:23 31:64 2:29 118:14
+base	3040051410.jpg	1	action_role	^30:1 33:20 17:15 ^0:2 2:15 53:1
+base	3040051410.jpg	3	action_role	^19:2 21:6 13:7 1:12 27:15
+base	3040051410.jpg	5	action_role	0:2 18:4 5:13 2:3 22:1
+base	3043051537.jpg	2	spatial_role	0:2 48:18 11:4 34:14 2:10 15:18 66:1
+base	304408047.jpg	2	action_role	0:5 30:9 14:16 5:9 39:19
+base	3045600419.jpg	2	action_role	0:1 50:23 19:31 1:18 73:19
+base	3047787482.jpg	3	spatial_role	^3:1 44:15 30:13 0:30 59:1
+base	3052104757.jpg	3	spatial_role	^33:1 34:14 26:7 ^0:2 2:24 48:1
+base	3054200086.jpg	1	action_role	0:1 49:11 16:33 1:15 60:36
+base	3058439373.jpg	3	spatial_role	43:23 17:26 ^0:2 2:15 66:1
+base	3058501559.jpg	2	spatial_role	0:2 64:10 23:4 50:14 2:22 27:22 74:1
+base	3065082909.jpg	1	action_role	0:2 22:38 8:14 2:6 60:64
+base	3065082909.jpg	5	action_role	0:8 24:27 10:14 49:19
+added	3066491113.jpg	1	action_role	0:3 28:9 12:16 3:9 37:54
+added	3066491113.jpg	2	action_role	0:2 24:9 13:11 2:11 33:29
+base	3069216757.jpg	4	spatial_role	0:1 47:9 30:17 1:29 56:1
+base	3070036584.jpg	5	action_role	0:2 39:4 5:34 2:3 43:1
+base	3077760473.jpg	2	spatial_role	^37:2 60:10 45:13 0:45 70:1
+base	3078113137.jpg	2	spatial_role	0:2 52:5 25:4 38:14 29:9 2:23 57:1
+base	30813349.jpg	3	spatial_role	0:2 55:11 45:10 37:9 2:34 66:1
+added	3084010872.jpg	3	action_role	0:2 22:6 6:16 24:35
+base	3084752813.jpg	5	action_role	0:2 53:23 26:27 2:24 76:1
+base	30859019.jpg	5	action_role	0:2 16:6 8:8 2:6 22:7
+added	3086523890.jpg	4	spatial_role	0:4 39:16 17:22 4:13 55:1
+added	3087237078.jpg	1	action_role	0:2 66:25 25:41 2:23 91:8
+base	3087237078.jpg	3	action_role	0:2 48:22 7:41 2:5 70:1
+base	3087525676.jpg	1	spatial_role	0:93 125:10 103:22 93:10 135:1
+base	3091177347.jpg	5	action_role	0:2 20:5 5:15 22:4
+base	3093094737.jpg	1	action_role	0:4 79:38 50:29 4:46 117:133
+base	3094928020.jpg	1	action_role	0:6 87:14 44:43 6:38 101:33
+base	3097969438.jpg	5	action_role	0:2 20:17 9:11 2:7 37:1
+base	3099865313.jpg	3	spatial_role	^13:1 14:13 2:11 25:90
+base	3100115206.jpg	2	spatial_role	^50:1 56:8 15:4 43:12 62:2 2:14 19:23
+base	3100115206.jpg	3	spatial_role	^22:1 45:8 8:4 32:12 ^0:2 2:7 12:19 53:1
+base	3106036615.jpg	1	action_role	0:2 14:11 6:8 2:4 25:63
+base	3106481014.jpg	1	spatial_role	0:113 141:10 128:13 113:15 151:1
+base	310715139.jpg	1	spatial_role	^2:1 48:9 11:4 35:12 ^0:2 2:10 15:19
+added	3108542351.jpg	2	action_role	0:6 66:20 27:39 6:21 86:17
+base	3110757763.jpg	2	spatial_role	0:2 41:13 26:15 18:9 2:15 54:1
+added	3112821789.jpg	1	action_role	0:2 69:18 10:59 2:8 87:1
+base	3116379964.jpg	4	action_role	0:2 20:6 6:14 2:4 26:5
+base	3118534315.jpg	2	action_role	0:23 44:10 29:15 23:6 54:19
+base	3118983136.jpg	2	action_role	^40:1 61:18 8:52 13:1 1:7 79:26
+base	3121881702.jpg	5	action_role	0:2 23:5 9:14 2:7 28:18
+base	3123651135.jpg	3	spatial_role	^38:2 40:10 18:4 31:8 1:18 22:8 50:1
+added	3126681108.jpg	5	spatial_role	0:2 45:5 12:4 31:14 2:11 16:14 50:1
+base	31292211.jpg	3	action_role	0:2 18:26 5:13 2:3 44:1
+base	31292211.jpg	5	action_role	0:2 16:6 6:10 18:11
+base	3131990048.jpg	1	action_role	0:2 19:13 9:10 2:7 32:30
+added	3132619510.jpg	1	action_role	0:12 28:21 12:16 49:16
+base	3134385454.jpg	1	action_role	0:2 37:6 23:14 2:21 43:26
+added	3134385454.jpg	3	action_role	0:2 35:4 7:28 2:5 39:14
+added	3134385454.jpg	4	action_role	0:3 42:11 6:36 3:3 53:1
+base	3135826945.jpg	3	action_role	0:2 18:10 8:10 2:6 28:28
+added	3138018309.jpg	2	spatial_role	0:2 52:32 34:18 2:32 84:1
+base	3138018309.jpg	4	spatial_role	0:2 48:14 30:18 2:28 62:1
+base	3139118874.jpg	4	spatial_role	^36:2 38:14 23:13 31:1 1:22 52:1
+base	3139289763.jpg	1	action_role	0:73 105:16 81:24 73:8 121:12
+base	3143754462.jpg	1	spatial_role	0:35 54:18 48:6 35:13 72:36
+base	3143953179.jpg	5	action_role	^5:1 29:7 5:23 ^0:1 1:4 36:5
+base	314779208.jpg	1	action_role	0:2 36:12 26:10 2:24 48:59
+added	314800643.jpg	2	action_role	0:2 31:6 6:25 33:67
+base	3151492269.jpg	1	action_role	0:2 58:11 12:46 2:10 69:14
+added	3155279929.jpg	3	spatial_role	0:4 47:5 7:4 31:16 4:4 11:19 52:1
+base	3157745346.jpg	2	spatial_role	0:4 51:5 22:4 35:14 26:9 2:20 56:1
+base	3157847991.jpg	3	spatial_role	^32:2 34:14 24:8 22:1 1:23 48:1
+base	3158933877.jpg	1	spatial_role	0:39 69:11 55:14 39:16 80:27
+base	3160159896.jpg	1	action_role	0:2 60:31 38:22 2:36 91:1
+base	3160159896.jpg	3	action_role	0:2 52:23 33:19 2:31 75:1
+added	3167365436.jpg	2	action_role	^2:1 3:17 15:1 1:5 24:42
+base	3173025050.jpg	1	action_role	0:113 139:8 120:19 113:7 147:23
+base	3173157541.jpg	1	spatial_role	0:2 49:14 40:9 2:38 63:18
+base	3174726084.jpg	1	spatial_role	0:11 30:33 15:15 11:4 63:1
+base	3177282493.jpg	4	action_role	^4:1 37:3 22:14 ^0:1 1:21 40:1
+added	3178385265.jpg	4	spatial_role	0:4 46:12 7:4 30:16 4:4 11:18 58:1
+base	3180051207.jpg	3	spatial_role	0:2 69:8 43:4 55:14 47:8 2:41 77:1
+base	3182516731.jpg	1	action_role	0:2 68:68 60:8 2:58 136:8
+base	318279620.jpg	2	spatial_role	0:24 67:10 34:33 24:10 77:1
+base	318279620.jpg	3	spatial_role	0:18 65:10 28:37 18:10 75:1
+base	3183352914.jpg	2	spatial_role	0:2 77:14 62:15 2:60 91:1
+base	3183519385.jpg	1	spatial_role	0:3 38:18 22:16 3:19
+base	3184112120.jpg	2	action_role	0:1 54:17 7:47 1:6 71:8
+base	3184112120.jpg	3	action_role	0:1 57:11 7:50 1:6 68:9
+base	3187801616.jpg	5	action_role	^32:1 33:7 9:23 ^0:2 2:7
+base	3189464563.jpg	4	spatial_role	^38:1 39:3 25:13 18:2 2:23 42:1
+base	319076839.jpg	2	action_role	^55:1 56:6 37:18 19:1 1:36 62:6
+base	3194034449.jpg	2	spatial_role	^57:2 59:8 44:13 27:1 1:5 36:9 6:29 67:1
+added	3196100539.jpg	1	action_role	0:31 68:8 40:28 4:9 76:9
+base	3197194113.jpg	1	action_role	0:16 122:11 77:45 16:61 133:23
+added	3197194113.jpg	3	action_role	0:2 62:4 31:31 2:29 66:23
+base	3199895624.jpg	4	action_role	0:2 18:20 7:11 2:5 38:1
+base	3199895624.jpg	5	action_role	^27:2 2:25 ^0:1 1:4 32:1
+base	3202281074.jpg	2	action_role	^20:1 23:27 6:16 3:1 1:5 50:1
+added	3202937657.jpg	4	spatial_role	0:2 46:10 5:4 32:14 2:4 9:22 56:1
+base	3204686006.jpg	1	action_role	0:64 87:11 69:18 64:5 98:1
+added	3207775692.jpg	1	action_role	0:4 34:29 13:21 4:9 63:1
+base	320779082.jpg	3	spatial_role	0:2 41:16 26:16 19:8 2:15 57:1
+base	32080607.jpg	4	spatial_role	0:2 60:16 45:15 2:43 76:1
+base	3212205378.jpg	3	spatial_role	^53:2 55:9 40:13 12:1 1:3 33:8 4:28 64:1
+base	3212205378.jpg	4	spatial_role	^33:2 35:9 20:13 13:8 35:4 4:8 44:1
+base	3215870337.jpg	3	spatial_role	0:2 32:25 17:15 2:15 57:1
+added	321622284.jpg	1	action_role	0:2 55:19 22:33 2:20 74:51
+base	321623905.jpg	3	spatial_role	0:30 86:5 34:52 30:4 91:1
+base	3216866097.jpg	1	action_role	0:51 81:49 69:12 51:18 130:1
+added	3217620013.jpg	1	action_role	0:2 65:29 40:25 2:38 94:20
+base	3217899847.jpg	4	spatial_role	44:11 31:13 ^0:2 2:29 55:1
+added	3218480482.jpg	1	action_role	^7:1 96:11 38:57 23:2 2:36 107:9
+base	3219065971.jpg	1	spatial_role	0:43 104:10 53:51 43:10 114:1
+base	3219210794.jpg	4	spatial_role	0:2 32:4 23:9 2:21 36:1
+base	3219475925.jpg	1	action_role	0:30 81:28 51:30 30:21 109:1
+base	322050103.jpg	5	spatial_role	^10:1 33:11 25:7 ^0:1 1:24
+base	3223459435.jpg	3	spatial_role	0:2 33:18 13:4 25:8 17:8 2:11 51:1
+base	3225226381.jpg	2	action_role	0:3 39:41 27:12 3:24 80:1
+added	3231751379.jpg	1	spatial_role	^44:1 78:7 48:4 65:12 34:2 2:47 52:12 85:1
+base	3231751379.jpg	2	spatial_role	^41:1 59:7 8:4 46:12 25:2 2:7 12:33 66:1
+base	3231880001.jpg	5	spatial_role	^28:2 30:10 16:12 25:1 1:15 40:1
+base	3232043672.jpg	1	action_role	0:32 122:14 39:83 32:7 136:1
+base	3232043672.jpg	4	action_role	0:6 59:19 22:37 6:16 78:37
+base	3232802293.jpg	1	action_role	0:43 71:8 49:22 43:6 79:12
+base	3235746553.jpg	2	spatial_role	^38:1 44:8 5:4 31:12 23:2 2:4 9:21 52:1
+base	3236677456.jpg	2	action_role	^15:1 46:9 6:39 27:2 2:4 55:7
+base	3238127070.jpg	1	action_role	0:4 120:12 9:111 4:5 132:38
+added	3241726740.jpg	1	action_role	0:17 60:10 28:32 17:11 70:20
+added	3241726740.jpg	3	action_role	0:4 37:16 21:16 4:17 53:16
+base	3242007318.jpg	4	spatial_role	^31:2 33:20 18:13 11:1 1:3 10:9 4:5 53:1
+base	324208502.jpg	4	spatial_role	^28:1 47:4 33:13 13:1 1:32 51:1
+base	3245504245.jpg	5	action_role	0:2 18:16 7:11 2:5 34:1
+base	3247807215.jpg	3	spatial_role	0:1 43:14 35:7 0:35 57:1
+base	3248408149.jpg	1	spatial_role	0:2 83:5 68:15 2:66 88:1
+base	3251706225.jpg	1	spatial_role	0:1 22:38 14:8 1:13 60:19
+base	3251706225.jpg	5	spatial_role	^24:1 25:11 5:4 17:7 ^0:2 2:4 9:7 36:1
+base	3252793829.jpg	2	spatial_role	^15:1 42:11 19:3 3:38 53:68
+base	3253060519.jpg	3	spatial_role	^19:2 21:25 6:13 3:1 1:5 46:1
+added	3255486615.jpg	4	spatial_role	0:2 50:12 5:4 36:14 2:4 9:26 62:1
+added	3258397351.jpg	1	action_role	^24:2 26:13 9:15 13:1 1:8 39:23
+base	3258397351.jpg	3	action_role	0:2 31:21 7:24 2:5 52:1
+added	3259222690.jpg	3	action_role	0:2 49:6 6:43 51:29
+base	3259228898.jpg	5	spatial_role	0:2 28:5 13:16 7:7 2:3
+base	3259330901.jpg	4	spatial_role	0:2 40:10 5:4 26:14 2:4 9:16 50:1
+base	3259883609.jpg	4	action_role	0:2 19:17 5:14 2:3 36:1
+base	3261591334.jpg	5	spatial_role	39:1 37:16 23:13 4:2 2:21 53:1
+base	3262845042.jpg	1	action_role	0:29 100:24 82:18 29:53 124:1
+base	3263141261.jpg	2	action_role	0:2 42:13 20:22 2:18 55:1
+base	3263141261.jpg	4	action_role	0:2 31:13 13:18 2:11 44:1
+base	3263141261.jpg	5	action_role	0:3 27:9 6:21 3:3 36:1
+base	3265578645.jpg	2	spatial_role	0:3 72:16 56:16 3:53 88:1
+base	3269087421.jpg	3	action_role	^31:1 34:9 6:27 17:2 39:26
+added	3269218907.jpg	2	action_role	0:2 39:5 7:32 2:5 44:29
+base	3274691778.jpg	1	spatial_role	0:32 91:5 36:55 32:4 96:1
+base	327621377.jpg	2	action_role	0:1 24:66 11:13 1:10 90:1
+base	327621377.jpg	3	action_role	0:1 24:52 11:13 1:10 76:1
+base	3277834387.jpg	5	spatial_role	0:2 32:4 5:4 18:14 9:9 2:3 36:1
+base	3278132385.jpg	4	spatial_role	0:2 39:4 5:4 30:9 2:4 9:20 43:1
+base	3278132385.jpg	5	spatial_role	^8:1 22:9 13:8 ^0:2 6:9 3:2 31:1
+base	3282434895.jpg	1	spatial_role	^13:2 42:12 33:7 8:1 1:32 54:12
+added	3287760645.jpg	4	spatial_role	0:3 47:3 15:4 32:15 3:13 19:12 50:1
+added	3288173388.jpg	3	action_role	^23:2 43:8 11:30 8:2 2:9 51:10
+base	3294179574.jpg	5	spatial_role	0:2 37:15 5:4 23:14 2:4 9:13 52:1
+base	3295452057.jpg	1	action_role	0:4 51:4 9:42 4:5 55:22
+base	3296584432.jpg	3	spatial_role	0:2 23:12 14:9 6:8 2:4 35:13
+base	3298908252.jpg	5	action_role	0:11 33:5 23:10 11:12 38:1
+added	33064498.jpg	3	action_role	0:2 28:12 7:21 2:5 40:9
+base	3306951622.jpg	2	action_role	0:2 33:7 19:14 2:17 40:15
+base	3311566845.jpg	1	action_role	0:64 100:6 74:26 64:10 106:1
+base	3311566845.jpg	2	spatial_role	0:7 47:26 32:15 7:25 73:5
+base	3311724634.jpg	3	action_role	0:2 39:16 6:33 51:26
+added	3318564834.jpg	3	action_role	0:2 24:13 10:14 2:8 37:27
+base	3318995586.jpg	2	action_role	0:4 54:4 16:38 4:12 58:16
+added	3323419265.jpg	4	action_role	0:2 4:19 2:6 27:20
+base	3326249355.jpg	5	spatial_role	0:2 26:4 17:10 10:8 2:6 30:1
+base	3328204532.jpg	4	spatial_role	0:8 47:10 32:15 8:9 24:9 17:6 57:1
+base	3328204532.jpg	5	spatial_role	0:2 47:6 38:9 2:9 30:9 11:18 53:1
+base	3328289539.jpg	3	spatial_role	31:5 18:13 0:2 10:9 2:7 36:1
+base	3330218126.jpg	4	spatial_role	0:2 49:11 22:4 35:14 26:9 2:20 60:1
+base	3331135046.jpg	3	action_role	0:2 41:12 29:12 2:27 53:1
+added	3332642370.jpg	2	spatial_role	0:2 75:14 18:4 61:14 2:17 22:38 89:1
+base	3335311209.jpg	1	action_role	^23:1 54:12 34:19 ^0:1 1:33 66:10
+base	3335452793.jpg	4	action_role	^35:1 41:10 13:27 25:2 2:11 51:10
+base	3337945724.jpg	2	action_role	0:1 48:14 14:34 1:13 62:17
+base	3339140382.jpg	3	spatial_role	0:2 41:8 15:5 33:8 2:14 20:12 49:1
+added	3339140382.jpg	4	spatial_role	^1:1 33:11 10:5 27:5 22:1 1:10 15:11 44:1
+added	3342450499.jpg	2	spatial_role	0:2 53:4 6:47 2:4 57:29
+base	3343116398.jpg	5	action_role	^30:1 31:7 17:13 6:2 2:15
+base	33459741.jpg	1	spatial_role	0:2 98:48 23:4 84:14 2:22 27:56 146:1
+base	3351496977.jpg	4	spatial_role	0:2 29:11 7:4 20:9 11:9 2:5 40:1
+base	3352791995.jpg	1	action_role	0:4 41:23 27:14 4:23 64:1
+base	3357989879.jpg	2	action_role	0:32 75:5 43:32 32:11 80:1
+base	3357989879.jpg	4	action_role	0:2 27:12 12:15 29:34
+base	3359636318.jpg	5	spatial_role	0:1 28:5 14:14 1:13 33:1
+base	3360930596.jpg	1	spatial_role	^23:1 24:69 13:10 35:2 2:11 93:1
+base	3364140217.jpg	1	action_role	0:1 68:54 31:37 1:30 122:8
+added	336422015.jpg	2	spatial_role	0:2 53:14 38:15 2:36 67:1
+base	3368902903.jpg	4	spatial_role	33:11 20:13 28:1 1:5 13:8 6:6 44:1
+added	3369981276.jpg	3	action_role	0:2 37:7 7:30 39:32
+base	3371266735.jpg	3	action_role	^9:1 23:24 16:6 ^0:1 1:15 47:8
+base	3373544964.jpg	5	action_role	^34:2 36:22 19:15 ^0:1 1:18
+base	3376222719.jpg	2	action_role	0:56 104:9 67:37 56:11 113:1
+base	3376898612.jpg	4	spatial_role	0:2 42:16 27:15 2:25 58:1
+base	3378553508.jpg	2	spatial_role	0:1 69:10 60:9 1:59
+base	3379839396.jpg	5	spatial_role	0:2 42:10 27:15 2:25
+added	338238295.jpg	3	spatial_role	^22:1 28:22 14:13 3:1 1:13 50:1
+base	3382777250.jpg	4	spatial_role	0:2 53:4 26:4 39:14 30:9 2:24 57:1
+base	3388563134.jpg	2	action_role	0:61 92:16 81:11 61:20 108:21
+base	3391453209.jpg	3	spatial_role	^54:2 56:13 14:4 42:12 29:4 4:11 18:23 69:1
+added	339274747.jpg	2	action_role	0:9 48:4 14:34 9:5 52:18
+added	3393343330.jpg	1	spatial_role	0:2 37:37 16:4 28:9 20:8 2:14 74:1
+base	3394586927.jpg	1	spatial_role	0:4 76:18 56:20 4:52 94:1
+base	3395054199.jpg	1	action_role	0:19 69:21 41:28 19:22 90:1
+base	3396175512.jpg	3	spatial_role	0:71 104:10 81:23 71:10 114:1
+base	3397433780.jpg	4	action_role	0:4 26:16 13:13 4:9 42:6
+added	3398276602.jpg	1	action_role	0:2 11:5 32:26 2:29 62:23
+added	3399944164.jpg	3	action_role	^36:1 37:7 21:15 ^0:2 2:19 44:21
+base	3399944164.jpg	4	spatial_role	0:2 38:23 23:15 2:21 61:1
+base	3404012438.jpg	3	action_role	0:2 36:4 22:14 2:20
+added	3404012438.jpg	5	action_role	0:3 17:4 6:11 3:3 21:10
+base	3405336889.jpg	5	spatial_role	0:2 35:8 20:15 2:18 43:1
+base	3408074866.jpg	1	action_role	^2:1 20:28 9:10 ^0:2 2:7 48:1
+base	3408074866.jpg	5	action_role	0:2 24:4 13:11 2:11 28:1
+base	3409326324.jpg	2	spatial_role	0:2 40:10 14:4 26:14 18:8 2:12 50:1
+added	3409582456.jpg	2	action_role	0:2 4:32 2:6 40:46
+base	3411893215.jpg	1	spatial_role	0:26 83:22 48:35 26:22 105:83
+base	3411893215.jpg	2	action_role	0:1 75:21 49:26 1:48 96:8
+base	3415311628.jpg	2	action_role	^1:1 18:11 9:8 29:1 1:8 29:8
+base	3415695164.jpg	5	spatial_role	^27:1 28:16 14:13 22:1 1:13 44:1
+base	3417299749.jpg	1	action_role	0:2 93:43 71:22 2:69 136:29
+base	3417983246.jpg	3	spatial_role	^18:2 20:36 5:13 0:5 56:1
+base	3419311249.jpg	1	spatial_role	0:1 41:20 5:4 28:13 1:5 9:18 61:1
+base	3420338549.jpg	5	spatial_role	^25:2 27:16 12:13 4:9 ^0:1 1:2 43:1
+base	3420660565.jpg	4	spatial_role	^18:2 34:8 25:7 3:1 1:24 42:1
+added	3424861467.jpg	4	action_role	0:2 24:12 8:16 2:6 36:15
+base	3424861467.jpg	5	action_role	0:2 22:4 8:14 2:6 26:14
+base	3425685827.jpg	1	spatial_role	0:2 51:30 42:9 2:40 81:1
+base	3425685827.jpg	5	spatial_role	^35:1 36:14 6:5 29:6 3:1 1:6 11:17 50:1
+base	3426933951.jpg	1	spatial_role	^46:2 48:22 33:13 17:1 1:32
+added	3427118504.jpg	1	spatial_role	^84:2 86:8 26:4 72:12 11:4 4:23 30:41 94:1
+base	3427233064.jpg	5	action_role	0:2 37:5 25:12 2:23 42:1
+base	3428386573.jpg	1	action_role	0:2 70:10 16:54 2:14 80:62
+base	3429236278.jpg	5	action_role	0:2 4:34 2:16 52:9
+base	3429465163.jpg	2	spatial_role	0:2 45:11 30:15 2:28 56:1
+base	3431636707.jpg	2	action_role	0:2 20:18 6:14 2:4 38:33
+base	3432656291.jpg	5	spatial_role	0:2 32:13 17:15 2:15 45:1
+base	3435319805.jpg	3	spatial_role	^51:2 53:3 38:13 30:9 0:29 56:1
+base	343662720.jpg	2	spatial_role	^10:1 61:10 47:13 19:3 3:44 71:1
+added	343662720.jpg	4	spatial_role	0:2 38:14 23:15 2:21
+base	3437693401.jpg	1	action_role	0:57 93:9 66:27 57:9 102:1
+base	3437702351.jpg	4	spatial_role	^27:2 29:14 14:13 22:1 1:13 43:1
+base	3437758644.jpg	4	spatial_role	^10:1 30:18 16:13 9:1 1:3 8:9 4:3 48:1
+base	3441132495.jpg	4	spatial_role	0:2 51:11 36:15 2:34 62:1
+base	3442519111.jpg	4	spatial_role	0:2 41:10 26:15 2:24 51:1
+base	3443351431.jpg	5	spatial_role	0:4 25:6 14:11 4:10 31:1
+base	344403580.jpg	3	spatial_role	0:1 45:16 25:4 37:8 28:9 2:23 61:1
+base	344403580.jpg	4	spatial_role	0:1 37:17 16:4 29:8 19:10 2:14 54:1
+base	3446762868.jpg	1	spatial_role	0:4 55:14 16:4 39:16 4:13 20:18 69:1
+base	3446762868.jpg	3	spatial_role	^38:1 39:4 25:13 ^0:2 2:23 43:1
+base	344841963.jpg	3	spatial_role	^16:2 38:10 23:13 31:1 1:22 48:1
+added	3449891876.jpg	1	action_role	0:2 75:19 35:40 2:33 94:32
+added	3450135702.jpg	1	action_role	0:2 118:21 28:90 2:26 139:9
+base	3450776690.jpg	2	action_role	0:2 24:28 13:11 2:11 52:1
+base	3450776690.jpg	4	action_role	0:2 33:12 22:11 2:20 45:1
+added	3451360781.jpg	2	spatial_role	0:2 39:22 5:4 25:14 2:4 9:15 61:1
+added	3452411712.jpg	2	action_role	0:2 22:11 6:16 2:4 33:13
+added	3452411712.jpg	3	action_role	^19:2 21:5 8:11 39:1 1:7 26:19
+added	3452411712.jpg	5	action_role	0:2 15:5 6:9 2:4 20:11
+base	3454199170.jpg	1	spatial_role	^51:1 66:15 52:13 44:4 4:48 81:1
+added	3454727622.jpg	1	action_role	0:2 25:7 9:16 2:7 32:66
+base	3457210101.jpg	5	action_role	0:2 4:17 2:5 24:1
+base	3458125058.jpg	1	spatial_role	0:31 102:12 38:64 31:7 114:4
+base	3461049169.jpg	4	action_role	0:2 18:5 8:10 2:6 23:26
+added	3465353601.jpg	4	action_role	0:2 20:8 10:10 2:8 28:22
+base	3465396606.jpg	4	action_role	0:2 32:6 6:26 34:22
+base	3466015690.jpg	1	action_role	^87:2 89:30 61:26 14:4 4:57 119:55
+added	3466015690.jpg	3	action_role	0:2 43:18 25:18 2:23 61:28
+base	3467376543.jpg	3	action_role	0:2 22:22 8:14 2:6 44:8
+base	3468694409.jpg	3	spatial_role	^37:1 43:6 29:13 ^0:2 2:9 22:8 11:10 49:1
+added	3473528220.jpg	1	action_role	0:4 48:14 16:32 4:12 62:17
+added	3473528220.jpg	4	action_role	^26:2 28:14 15:12 1:14 42:21
+base	3473742715.jpg	1	spatial_role	^52:2 54:15 45:7 7:1 1:44 69:62
+base	347396250.jpg	4	spatial_role	0:2 50:11 35:15 2:33 61:1
+base	3474945364.jpg	1	action_role	0:2 76:37 41:35 2:39 113:24
+base	3476237185.jpg	5	action_role	0:2 27:15 17:10 2:15 42:1
+base	3478084305.jpg	2	spatial_role	0:2 48:13 11:4 34:14 2:10 15:18 61:1
+base	3482974845.jpg	2	action_role	0:2 27:10 12:15 2:10 37:16
+base	3484393667.jpg	3	action_role	^39:2 41:4 11:28 17:1 1:10 45:24
+base	3484526708.jpg	1	action_role	0:28 47:11 39:8 28:11 58:28
+base	3484526708.jpg	2	action_role	0:37 14:5 41:36 6:3 81:1
+added	3484842724.jpg	3	action_role	^21:1 52:11 18:33 38:6 6:12 63:17
+added	3487046589.jpg	3	spatial_role	0:2 33:19 13:4 24:9 2:12 17:6 52:1
+base	3487378989.jpg	2	spatial_role	0:2 51:15 36:15 2:34 66:1
+base	3489037458.jpg	1	action_role	0:45 111:4 51:60 45:6 115:19
+added	3489153328.jpg	4	action_role	^6:1 39:9 16:22 ^0:1 1:15 48:29
+base	3494059.jpg	1	action_role	^44:2 46:8 31:13 114:2 2:29 54:75
+added	3495453699.jpg	2	action_role	0:2 64:11 6:58 2:4 75:9
+base	3496461505.jpg	1	action_role	0:2 23:10 6:17 2:4 33:64
+base	3497255828.jpg	4	spatial_role	0:2 34:15 19:15 2:17 49:1
+base	3497260786.jpg	2	spatial_role	0:2 65:5 50:15 2:48 70:1
+base	3497485793.jpg	2	action_role	0:2 56:14 35:21 2:33 70:1
+added	3498423815.jpg	3	action_role	0:2 33:4 6:27 2:4 37:21
+added	3498423815.jpg	4	action_role	0:2 31:4 6:25 2:4 35:20
+base	3501908484.jpg	4	action_role	0:2 35:8 21:14 2:19 43:19
+base	3503011427.jpg	1	spatial_role	^16:2 72:14 46:4 58:12 21:1 1:3 50:8 4:42 86:1
+added	3503011427.jpg	4	spatial_role	^39:3 42:16 5:4 33:8 2:4 9:23 58:1
+added	3503471307.jpg	2	spatial_role	0:2 56:9 11:4 42:14 2:10 15:26 65:1
+added	3503483247.jpg	4	spatial_role	0:2 35:9 7:4 21:14 2:6 11:9 44:1
+base	3504105665.jpg	2	spatial_role	0:2 62:5 35:4 48:14 39:9 2:33 67:1
+base	3504158556.jpg	2	spatial_role	^40:2 42:9 27:13 6:1 1:5 19:9 6:12
+base	3504158556.jpg	3	spatial_role	^31:2 33:17 18:13 11:1 1:5 10:9 6:3
+base	3504945641.jpg	3	spatial_role	^11:1 26:21 16:9 51:1 1:15 47:28
+base	3504945641.jpg	4	spatial_role	0:4 33:20 16:17 8:9 4:3 53:1
+base	3505587834.jpg	2	spatial_role	0:2 40:14 25:15 2:9 18:8 11:6 54:1
+base	3510219078.jpg	1	action_role	0:3 23:19 12:11 3:9 42:25
+base	3510219078.jpg	2	action_role	0:3 26:19 12:14 3:9 45:17
+added	3510402371.jpg	3	spatial_role	0:2 34:17 7:4 20:14 11:9 2:5 51:1
+base	3514281858.jpg	3	spatial_role	0:2 40:15 7:4 26:14 2:6 11:14 55:1
+added	3515451715.jpg	1	action_role	0:2 17:6 8:9 2:6 23:49
+base	3516653997.jpg	4	action_role	0:2 27:16 15:12 2:13 43:1
+added	3517035380.jpg	1	action_role	0:2 51:12 30:21 2:28 63:26
+base	3517040752.jpg	4	action_role	^17:1 18:5 8:9 23:1 1:7 23:24
+base	3518822380.jpg	1	spatial_role	0:2 131:10 117:14 2:115 141:43
+base	3520050692.jpg	2	spatial_role	0:2 48:9 39:9 2:37 57:12
+base	352053049.jpg	3	spatial_role	0:2 47:6 22:3 33:14 25:8 2:20 53:17
+base	3520869880.jpg	2	spatial_role	0:2 56:5 31:4 42:14 2:30 35:6 61:1
+base	3520869880.jpg	4	spatial_role	0:2 29:13 14:15 2:12 42:1
+base	3525514625.jpg	5	action_role	0:2 37:6 6:31 39:12
+base	3527320221.jpg	1	spatial_role	0:45 114:6 50:64 45:5 120:28
+added	3529211822.jpg	1	action_role	0:2 68:16 24:44 2:22 84:20
+added	3529211822.jpg	2	action_role	0:3 51:9 12:39 3:9 60:23
+added	3529211822.jpg	3	action_role	^24:2 56:10 14:40 34:4 4:10 66:10
+added	3529211822.jpg	4	action_role	0:3 45:10 13:32 3:10 55:10
+base	3535664885.jpg	2	spatial_role	^29:1 50:7 15:4 37:12 ^0:2 2:14 19:17 57:1
+base	3535664885.jpg	4	spatial_role	^23:1 50:2 36:13 0:36 52:1
+added	3536361671.jpg	1	action_role	0:2 47:21 14:33 2:12 68:9
+base	3536361671.jpg	2	action_role	0:2 26:5 6:20 2:4 31:28
+base	3536361671.jpg	4	action_role	0:2 21:7 9:12 2:7 28:25
+added	3537201804.jpg	4	action_role	^11:1 38:6 9:28 62:2 2:7 44:21
+base	3539840291.jpg	1	action_role	0:19 59:5 22:37 19:3 64:1
+base	3540241710.jpg	3	spatial_role	0:1 32:13 24:8 1:23 45:1
+base	3540416981.jpg	2	action_role	0:2 25:39 11:14 2:9 64:1
+base	3543378438.jpg	2	action_role	0:2 50:9 9:41 52:25
+base	3543378438.jpg	3	action_role	0:2 57:6 32:25 2:30 63:6
+added	3544573946.jpg	2	action_role	0:2 26:4 13:13 2:11 30:40
+base	3546474710.jpg	1	spatial_role	0:13 59:21 30:29 13:17 80:8
+added	3546474710.jpg	5	action_role	0:2 29:7 5:24 2:3 36:1
+added	3548430221.jpg	1	action_role	0:2 97:45 47:50 2:45 142:9
+base	3549011001.jpg	5	spatial_role	^20:1 38:8 24:13 23:1 1:23
+base	35505698.jpg	1	action_role	0:1 73:27 40:33 1:39 100:28
+base	35505698.jpg	2	spatial_role	0:42 79:10 52:27 42:10 89:24
+added	3556037801.jpg	1	action_role	0:2 65:23 26:39 2:24 88:18
+base	3556571710.jpg	5	spatial_role	^23:2 45:4 30:13 19:2 2:28 49:1
+base	3557871242.jpg	1	spatial_role	0:2 42:11 31:11 2:9 19:9 11:8 50:10
+added	3557886648.jpg	3	action_role	0:4 44:24 28:16 4:24 68:1
+base	3558438174.jpg	5	spatial_role	^29:2 31:6 16:13 24:1 1:15 37:1
+added	3559425864.jpg	3	spatial_role	^46:2 48:13 33:13 26:1 1:32 61:1
+base	3560977956.jpg	3	action_role	^18:1 27:9 6:20 13:2 32:12
+added	3561314880.jpg	2	spatial_role	0:2 40:35 13:4 26:14 17:9 2:11 75:1
+base	3561314880.jpg	3	spatial_role	0:1 42:30 28:14 19:10 2:17
+base	3561363155.jpg	1	action_role	0:2 62:23 24:38 2:22 85:31
+base	3564157681.jpg	1	action_role	0:2 21:4 6:15 2:4 25:61
+base	3564157681.jpg	4	action_role	0:2 20:4 6:14 2:4 24:26
+base	3564548129.jpg	4	spatial_role	0:2 41:10 26:15 18:9 2:15 51:1
+added	35652137.jpg	1	action_role	0:2 101:19 8:93 2:6 120:9
+base	3569416047.jpg	3	spatial_role	0:2 34:14 19:15 2:17 48:1
+added	3572864628.jpg	3	action_role	0:2 28:8 18:10 2:16 36:19
+added	3577744721.jpg	3	spatial_role	0:2 47:8 5:4 33:14 2:4 9:23 55:1
+base	3581549187.jpg	5	action_role	0:2 16:21 5:11 2:3 37:1
+added	3582362126.jpg	4	spatial_role	0:2 43:5 33:10 2:31 48:25
+base	3582814058.jpg	5	spatial_role	0:4 43:13 26:15 18:9 2:15
+base	3583092048.jpg	2	action_role	^2:1 90:9 59:30 27:1 1:58 99:32
+base	3583903436.jpg	3	spatial_role	0:2 48:11 5:4 34:14 2:4 9:24 59:1
+base	3584860179.jpg	3	spatial_role	0:2 54:4 39:15 2:37 58:1
+base	3584860179.jpg	4	spatial_role	0:2 39:12 24:15 2:22 51:1
+base	358770558.jpg	3	spatial_role	0:2 48:8 11:4 34:14 2:10 15:18 56:1
+base	3590049329.jpg	2	action_role	^9:1 17:32 7:9 3:1 1:6 49:29
+added	3595795231.jpg	1	action_role	0:2 52:8 13:39 2:11 60:21
+added	3602603745.jpg	5	spatial_role	0:2 40:5 7:4 26:14 2:6 11:14 45:1
+base	3606355203.jpg	1	action_role	0:2 46:24 6:40 2:4 70:6
+base	3609259984.jpg	2	spatial_role	0:19 47:8 32:15 19:13 55:49
+base	3610189629.jpg	5	action_role	0:2 23:9 11:12 2:9
+base	3610836023.jpg	1	spatial_role	0:2 59:9 23:4 45:14 2:22 27:17 68:1
+base	3611925069.jpg	1	action_role	0:44 46:5 71:13 44:26 88:26
+added	3612451934.jpg	2	action_role	^26:2 28:11 10:16 47:4 4:6 39:21
+base	3619381206.jpg	4	spatial_role	0:2 44:8 29:15 2:27 52:1
+added	3620565950.jpg	4	action_role	^26:2 28:12 13:14 1:12 40:22
+base	3621972977.jpg	1	spatial_role	0:171 203:9 178:25 171:7 212:15
+base	3623047508.jpg	2	action_role	0:17 47:33 27:20 17:10 80:7
+added	3627929314.jpg	1	action_role	^13:1 50:8 13:36 ^0:2 2:11 58:45
+added	3629615546.jpg	1	action_role	0:1 63:32 36:27 1:35 95:8
+base	363050622.jpg	1	spatial_role	^32:2 64:25 54:9 1:53 89:1
+base	363701704.jpg	1	spatial_role	0:2 74:16 37:4 60:14 2:36 41:18 90:1
+base	3638374272.jpg	2	spatial_role	0:44 65:6 49:16 44:5 71:9
+added	3643087589.jpg	1	action_role	0:2 40:16 22:18 2:20 56:22
+added	3643666111.jpg	2	action_role	0:42 75:7 50:25 42:8 82:18
+base	3643684688.jpg	5	spatial_role	^27:2 29:5 19:8 ^0:1 1:4 12:8 5:6 34:1
+added	3644690490.jpg	3	action_role	0:2 48:7 12:36 2:10 55:15
+added	3646970605.jpg	2	spatial_role	0:2 71:4 46:25 2:44
+added	3652859271.jpg	2	action_role	0:2 51:21 30:21 2:28 72:8
+added	3652859271.jpg	3	action_role	0:2 4:32 2:6 40:26
+base	3653484549.jpg	2	action_role	0:21 58:7 35:23 21:14 65:9
+added	365504466.jpg	2	spatial_role	0:2 67:11 40:4 53:14 2:38 78:2 44:9 80:13
+base	365504466.jpg	4	spatial_role	^42:1 52:13 26:4 39:12 14:2 30:9 2:24 65:1
+added	3656010396.jpg	3	action_role	0:2 21:11 8:13 2:6 32:15
+base	3658733605.jpg	1	spatial_role	0:2 58:10 14:4 44:14 2:13 18:25 68:1
+base	3665421893.jpg	1	action_role	0:2 79:22 66:13 2:64 101:71
+added	3665549027.jpg	2	action_role	0:2 49:20 12:37 59:28
+added	3665987581.jpg	5	action_role	^14:1 15:9 6:8 ^0:2 2:4 24:8
+base	3671612380.jpg	2	action_role	0:2 16:8 8:8 2:6 24:46
+base	3671694723.jpg	1	action_role	0:47 119:11 73:46 47:26 130:12
+base	3671777903.jpg	3	spatial_role	^9:1 49:4 27:4 42:6 17:2 2:27 32:9 53:1
+added	3671935691.jpg	5	action_role	0:2 34:9 16:18 2:14 43:8
+base	3672309620.jpg	3	spatial_role	^32:2 34:17 19:13 12:1 1:3 11:9 4:6 51:1
+base	3673165148.jpg	2	spatial_role	^47:2 49:18 22:4 35:13 1:22 26:8 67:1
+base	3674168459.jpg	5	action_role	^28:2 30:15 21:7 13:1 1:20
+base	3675345761.jpg	2	action_role	0:2 79:11 31:48 2:29 90:8
+base	3676788491.jpg	5	spatial_role	0:2 29:15 14:15 6:9 2:3
+added	3678941452.jpg	2	spatial_role	0:2 70:11 5:4 56:14 2:4 9:46 81:1
+base	3678941452.jpg	4	action_role	0:2 34:22 5:29 2:3 56:1
+base	3682338188.jpg	5	spatial_role	0:2 48:22 21:4 34:14 25:9 2:19 70:1
+base	368332373.jpg	4	action_role	^15:1 16:34 5:10 ^0:2 2:3 50:1
+base	3686078365.jpg	1	spatial_role	0:2 78:13 40:4 64:14 2:39 44:19 91:1
+base	3687996569.jpg	2	action_role	^1:1 66:9 26:39 0:26 75:19
+base	3691642887.jpg	5	action_role	0:2 18:10 8:10 2:6 28:11
+base	3693297007.jpg	1	action_role	0:2 45:37 23:22 2:21 82:1
+base	3694164936.jpg	5	spatial_role	0:2 32:5 5:4 18:14 9:9 2:3 37:1
+base	3694480979.jpg	3	action_role	0:6 39:16 21:18 6:15 55:28
+base	3694480979.jpg	5	action_role	0:2 26:13 10:16 2:8 39:1
+base	3695517194.jpg	1	spatial_role	0:2 92:44 54:38 2:52 136:11
+base	3697902123.jpg	2	spatial_role	0:22 80:14 57:23 22:35 94:1
+base	3697902123.jpg	5	spatial_role	0:2 32:15 5:4 18:14 2:4 9:8 47:1
+added	3698507219.jpg	1	action_role	0:2 30:4 6:24 2:4 34:61
+base	370442541.jpg	4	action_role	^19:1 40:6 29:10 17:2 2:27 46:1
+base	3705470430.jpg	1	action_role	0:2 125:48 65:60 2:63 173:24
+base	3706019259.jpg	1	action_role	0:91 132:7 98:34 91:7 139:88
+base	3708172446.jpg	4	spatial_role	^36:2 38:14 23:13 21:1 1:22 52:1
+base	3713324467.jpg	3	spatial_role	^10:1 30:21 16:13 9:1 1:3 8:9 4:3
+added	3714870764.jpg	1	action_role	0:12 42:11 22:20 12:10 53:65
+base	3715423893.jpg	1	spatial_role	0:43 94:10 53:41 43:10 104:1
+base	3715790408.jpg	3	spatial_role	^10:1 31:9 17:13 ^0:2 9:9 2:6
+base	3717886615.jpg	3	action_role	0:2 45:7 10:35 2:8 52:31
+base	3720930427.jpg	1	action_role	0:41 86:11 77:9 41:36 97:9
+added	372243070.jpg	2	spatial_role	0:2 100:8 49:4 86:14 2:48 53:32 108:1
+base	3722457086.jpg	2	spatial_role	^18:1 41:21 27:13 3:1 1:26 62:1
+base	3723850224.jpg	3	spatial_role	0:2 54:4 39:15 2:37 58:1
+base	3726215814.jpg	2	spatial_role	0:2 62:16 47:15 2:45 78:1
+base	3726215814.jpg	5	spatial_role	0:2 22:11 7:15 2:5 33:1
+base	3731335528.jpg	1	action_role	^45:2 96:10 29:65 85:3 3:26 106:11
+base	3731335528.jpg	3	action_role	^53:2 55:14 42:11 19:4 4:38 69:19
+base	3731803474.jpg	1	action_role	^4:1 74:36 36:37 9:2 2:34 110:63
+base	3733543762.jpg	2	spatial_role	0:2 54:16 17:4 40:14 2:16 21:18 70:1
+base	373743287.jpg	1	action_role	^129:2 131:34 92:38 1:91 165:16
+added	3741048728.jpg	1	spatial_role	0:2 58:10 5:4 44:14 2:4 9:34 68:1
+base	3742963998.jpg	1	action_role	^4:1 70:14 38:31 16:2 2:36 84:21
+base	374538975.jpg	2	spatial_role	0:2 40:5 25:16 19:7 2:15 45:1
+added	3745405944.jpg	1	action_role	0:2 10:5 38:28 2:35 70:21
+added	3747031933.jpg	3	action_role	0:2 21:6 8:13 2:6 27:9
+base	374707236.jpg	3	spatial_role	0:2 51:6 24:4 37:14 28:9 2:22 57:1
+base	3760793412.jpg	2	action_role	0:8 70:4 11:59 8:3 74:1
+base	3760799822.jpg	3	action_role	0:25 81:16 45:36 25:20 97:1
+base	3775526174.jpg	4	action_role	0:2 15:4 6:9 2:4 19:25
+base	3782404759.jpg	1	spatial_role	0:135 153:18 148:5 135:13 171:11
+base	3787108012.jpg	4	action_role	^17:1 18:14 8:9 54:2 2:6 32:30
+base	3789230623.jpg	5	spatial_role	^22:2 24:4 15:7 ^0:1 1:14 28:1
+base	3792602083.jpg	5	spatial_role	0:2 27:4 12:15 2:10 31:1
+base	3796818804.jpg	1	spatial_role	0:95 23:11 106:111 95:11 228:38
+added	3797595159.jpg	2	action_role	0:1 49:13 13:36 1:12 62:9
+base	3797595159.jpg	3	action_role	0:2 28:5 14:14 2:12 33:28
+base	380034515.jpg	1	spatial_role	0:2 57:22 18:39 2:16 79:1
+base	3805877081.jpg	4	spatial_role	0:2 35:11 8:4 21:15 13:8 2:6 46:1
+base	3806961324.jpg	4	spatial_role	^16:2 18:20 3:13 ^0:1 1:2 38:1
+added	3810304603.jpg	2	action_role	0:2 77:7 21:56 2:19 84:1
+base	3820940921.jpg	2	action_role	^16:1 42:24 27:14 20:1 1:26 66:9
+base	3824451716.jpg	1	action_role	^18:1 26:18 5:16 44:3 23:2 15:2 2:4 46:40
+base	3826505145.jpg	5	spatial_role	^31:2 33:8 18:13 26:1 1:3 11:8 4:6 41:1
+base	3827161885.jpg	3	action_role	0:2 19:6 6:13 21:65
+base	3827175236.jpg	3	spatial_role	0:4 62:6 21:4 46:16 4:18 25:20 68:1
+base	3827302666.jpg	4	spatial_role	0:2 47:14 32:15 25:8 2:22 61:1
+added	3827686564.jpg	2	spatial_role	0:2 78:11 32:4 64:14 2:31 36:27 89:1
+base	3830027232.jpg	1	spatial_role	^27:2 50:22 11:37 12:1 1:10 72:18
+base	3830027232.jpg	2	action_role	^17:1 18:9 12:5 20:1 1:11 27:44
+base	383027310.jpg	1	action_role	0:15 66:18 31:35 15:16 84:1
+base	383027310.jpg	2	action_role	0:23 60:16 40:20 23:17 76:1
+base	3831079795.jpg	4	spatial_role	^31:1 32:8 18:13 11:8 ^0:1 1:9 40:1
+base	3835344299.jpg	1	spatial_role	0:2 61:26 34:4 47:14 38:9 2:32 87:1
+base	3851157121.jpg	3	action_role	^27:2 29:18 15:12 25:1 1:14
+added	3851415674.jpg	2	action_role	0:1 37:12 14:23 1:13 49:34
+added	385186343.jpg	1	spatial_role	0:2 67:12 29:4 53:14 2:28 33:19 79:1
+base	3855396443.jpg	1	spatial_role	^54:2 56:57 28:27 1:27 113:91
+added	3859203305.jpg	3	action_role	0:2 47:6 6:41 2:4 53:12
+base	3863054776.jpg	1	action_role	0:2 48:44 16:32 2:14 92:1
+added	3863054776.jpg	2	action_role	0:2 53:12 24:29 2:22 65:25
+added	3863054776.jpg	3	action_role	0:2 24:5 8:16 2:6 29:18
+added	3863054776.jpg	4	action_role	0:2 16:11 8:8 2:6 27:15
+added	3863054776.jpg	5	action_role	0:2 20:8 10:10 2:8 28:10
+base	3864680925.jpg	2	spatial_role	^44:2 46:6 31:13 20:1 1:3 23:9 4:18 52:1
+base	3878630626.jpg	3	action_role	0:2 35:6 6:29 37:17
+base	387974450.jpg	3	action_role	0:2 20:14 10:10 2:8 34:28
+base	38803368.jpg	3	action_role	0:2 53:12 20:33 2:18 65:1
+base	388526913.jpg	4	spatial_role	0:2 41:10 31:10 23:9 2:20 51:1
+base	388813855.jpg	3	action_role	0:4 25:11 14:11 4:10 36:25
+added	3888267140.jpg	1	spatial_role	^33:2 35:23 14:4 26:8 1:14 18:7 58:1
+base	3888267140.jpg	3	spatial_role	0:2 25:18 15:10 2:13 43:1
+added	3888575744.jpg	1	spatial_role	0:22 43:17 33:10 22:11 60:1
+base	3890223491.jpg	3	spatial_role	^31:2 33:13 23:8 7:1 1:22 46:1
+added	3893267383.jpg	1	action_role	0:2 73:28 56:17 2:54 101:1
+added	3896057129.jpg	4	spatial_role	0:2 61:5 5:4 47:14 2:4 9:37 66:1
+base	3902152203.jpg	5	spatial_role	41:7 17:24 10:2 2:15 48:1
+base	3903603264.jpg	1	action_role	0:6 14:21 85:31 59:26 6:8 35:24 116:1
+added	3903603264.jpg	3	action_role	0:2 30:16 6:24 2:4 46:13
+added	3903603264.jpg	4	action_role	0:2 39:5 6:33 2:4 44:16
+added	3912412153.jpg	5	action_role	0:2 30:4 6:24 2:4 34:20
+base	3917122097.jpg	5	action_role	0:2 35:5 5:30 2:3
+base	3921480074.jpg	2	spatial_role	^35:2 37:15 10:4 23:13 1:10 14:8 52:1
+base	3926139835.jpg	3	spatial_role	^62:2 64:8 49:13 17:1 1:3 41:9 4:36 72:1
+added	3934856289.jpg	1	spatial_role	0:2 65:10 27:4 51:14 2:26 31:19 75:1
+base	3935633359.jpg	1	spatial_role	0:65 86:13 78:8 65:13 99:19
+base	3945002182.jpg	2	spatial_role	0:28 72:15 31:41 28:3 87:3
+added	3945005060.jpg	1	action_role	0:2 44:7 24:20 2:22 51:36
+base	39494353.jpg	1	spatial_role	0:1 69:11 43:4 56:13 46:10 2:41 80:1
+base	3954483544.jpg	2	action_role	0:2 28:13 13:15 30:56
+base	3955648022.jpg	1	action_role	0:40 88:7 46:42 89:52
+added	3955648022.jpg	3	spatial_role	0:2 39:6 6:33 2:4 45:43
+base	3956420030.jpg	2	spatial_role	0:2 49:5 23:4 35:14 2:22 27:7 54:1
+base	3957644036.jpg	3	action_role	^69:2 71:27 15:54 0:15 98:1
+base	3959884639.jpg	1	action_role	0:2 47:9 27:20 2:25 56:33
+base	3965588075.jpg	2	spatial_role	0:2 106:29 91:15 2:89 135:1
+added	3968045166.jpg	1	spatial_role	0:2 67:23 52:15 2:50 90:1
+base	397014085.jpg	1	action_role	0:1 105:13 87:18 1:86 118:20
+base	3970619779.jpg	2	spatial_role	0:15 60:16 32:28 15:17 76:23
+base	3970646119.jpg	2	spatial_role	^10:2 68:4 53:13 47:2 2:51 72:1
+base	3971423752.jpg	2	action_role	0:104 149:8 112:37 104:8 157:21
+base	3971423752.jpg	5	spatial_role	0:2 31:4 5:4 17:14 2:4 9:7 35:1
+base	3978287285.jpg	1	action_role	0:2 83:39 33:50 2:31 122:110
+base	3980305243.jpg	1	action_role	0:2 23:6 12:11 2:10 29:75
+base	3980305243.jpg	3	action_role	0:2 47:4 21:26 2:19 51:8
+base	3980305243.jpg	4	action_role	0:2 17:16 5:12 2:3 33:1
+added	3980476965.jpg	1	action_role	0:2 68:6 6:62 70:36
+base	3992703753.jpg	2	spatial_role	^20:1 40:28 26:13 48:2 18:9 2:15 68:1
+base	3996401.jpg	2	spatial_role	^59:2 61:6 46:13 32:2 2:4 38:9 6:31 67:1
+base	39999879.jpg	1	spatial_role	^17:1 78:12 25:52 112:4 4:21 90:58
+base	4001021645.jpg	2	action_role	0:25 61:15 44:17 25:19 76:1
+base	400106578.jpg	4	spatial_role	0:2 46:8 8:4 32:14 2:7 12:19 54:1
+added	400242803.jpg	2	action_role	0:2 34:5 9:25 2:7 39:25
+base	4006075273.jpg	3	action_role	0:2 4:27 2:6 35:13
+added	4011368227.jpg	1	spatial_role	0:2 66:4 51:15 2:49 70:1
+base	4011394505.jpg	1	action_role	0:2 82:23 36:46 2:34 105:9
+added	4011629669.jpg	2	action_role	0:8 62:4 29:33 8:21 66:8
+base	4014210988.jpg	1	action_role	0:9 102:50 51:51 9:42 152:1
+base	4014210988.jpg	3	spatial_role	0:32 74:4 37:37 32:5 78:1
+base	4026365920.jpg	1	action_role	0:25 105:11 9:2 120:10 53:52 25:11 116:4 38:15 130:1
+base	4026365920.jpg	2	action_role	0:2 4:45 2:6 53:45
+added	4026365920.jpg	4	action_role	0:2 39:23 11:28 2:9 62:20
+added	402668805.jpg	1	action_role	^35:1 47:13 5:41 63:1 1:4 60:8
+added	40267450.jpg	2	action_role	0:3 51:10 18:33 3:15 61:1
+added	40267450.jpg	5	action_role	0:2 42:15 5:37 2:3 57:1
+added	4030022254.jpg	5	spatial_role	^23:2 25:9 10:13 0:10 34:1
+added	40302299.jpg	4	action_role	^23:1 24:9 8:15 12:1 1:7 33:7
+base	4037153114.jpg	3	spatial_role	^42:1 43:3 29:13 ^0:2 2:27 46:1
+base	4038121720.jpg	1	action_role	0:1 76:35 24:52 1:23 111:25
+base	404216567.jpg	4	spatial_role	0:2 46:11 19:4 32:14 23:9 2:17 57:1
+base	4045661794.jpg	1	action_role	0:105 185:6 124:61 105:19 191:30
+added	4046178292.jpg	1	action_role	0:2 4:4 23:27 2:21 54:79
+added	4046178292.jpg	2	action_role	0:2 73:23 33:40 2:31 96:35
+base	404895945.jpg	2	spatial_role	^70:2 72:15 57:13 43:1 1:3 49:9 4:44 87:1
+base	404895945.jpg	5	spatial_role	^10:1 30:25 16:13 9:1 1:3 8:9 4:3 55:1
+added	405405965.jpg	3	action_role	0:2 46:6 6:40 2:4 52:24
+base	405534893.jpg	1	action_role	0:8 59:12 31:28 8:23 71:1
+added	4060562740.jpg	3	action_role	0:2 61:5 29:32 2:27 66:1
+added	4061669575.jpg	3	action_role	0:19 47:7 35:12 19:16 54:30
+base	406248253.jpg	1	action_role	0:6 66:25 30:36 6:24 91:1
+base	4063847257.jpg	1	action_role	0:1 48:48 33:15 1:32 96:81
+base	4073086719.jpg	2	action_role	^12:1 40:22 7:32 56:2 2:5 62:38
+base	4076675949.jpg	4	action_role	^21:2 49:5 37:11 1:36 54:1
+added	4077607563.jpg	1	action_role	0:2 65:6 17:48 2:15 71:18
+base	408627152.jpg	1	action_role	0:2 48:20 35:13 2:33 68:23
+base	408627152.jpg	5	action_role	0:2 40:13 28:12 2:26 53:1
+base	4089361660.jpg	2	action_role	0:2 43:21 25:18 2:23 64:1
+base	4089361660.jpg	5	action_role	0:2 33:7 22:11 2:20 40:1
+base	409315256.jpg	1	action_role	^15:2 31:6 9:20 18:1 1:8 37:139
+base	4094247545.jpg	2	spatial_role	^22:2 44:12 29:13 13:1 1:28 56:1
+base	409575025.jpg	2	action_role	0:2 30:26 21:9 2:19 56:1
+base	4099278366.jpg	1	action_role	0:47 68:47 54:14 47:7 115:20
+added	4100783560.jpg	1	action_role	0:12 78:20 29:49 12:17 98:33
+base	4100944178.jpg	3	spatial_role	0:4 35:8 7:4 19:16 11:8 4:3 43:1
+base	4103009351.jpg	2	spatial_role	0:7 98:10 17:81 7:10 108:72
+added	410325904.jpg	3	action_role	^30:2 32:11 14:17 1:13 43:40
+added	4103920923.jpg	2	spatial_role	0:2 56:16 23:4 42:14 2:22 27:14 72:1
+added	4112704699.jpg	1	spatial_role	^8:1 34:13 2:6 11:23 9:2 45:48
+added	4115581760.jpg	1	spatial_role	^8:1 34:13 2:31 45:31
+base	412082368.jpg	2	action_role	0:2 31:12 14:17 2:12 43:17
+base	4123816289.jpg	1	action_role	0:2 64:19 45:19 2:43 83:64
+base	4123816289.jpg	4	action_role	^37:2 65:7 47:17 1:46 72:1
+base	4123894799.jpg	3	action_role	0:2 22:9 7:15 2:5 31:1
+base	413426348.jpg	5	spatial_role	0:2 34:11 19:15 2:17
+added	4142920196.jpg	1	action_role	0:2 71:53 43:28 2:41 124:18
+base	4145054037.jpg	2	spatial_role	0:2 53:4 27:4 39:14 2:26 31:7 57:1
+base	4146513330.jpg	1	action_role	0:2 71:24 31:40 2:29 95:8
+base	4152801351.jpg	1	spatial_role	0:1 31:41 17:14 1:16 72:1
+base	415603021.jpg	1	action_role	0:2 50:36 23:27 2:21 86:22
+added	415603021.jpg	3	action_role	0:2 4:21 2:6 29:30
+added	415604639.jpg	5	action_role	0:2 49:18 20:29 2:18 67:9
+base	4158603367.jpg	5	action_role	^34:1 35:8 25:9 9:2 2:23 43:11
+added	4159174548.jpg	4	action_role	0:2 24:6 6:18 2:4 30:12
+base	4165414625.jpg	1	action_role	0:2 23:9 15:8 2:13 32:35
+added	4166059793.jpg	3	action_role	^22:1 23:16 12:10 40:2 2:10 39:13
+base	4172764408.jpg	3	spatial_role	^15:1 62:24 48:13 25:1 1:47 86:1
+base	4173843036.jpg	2	spatial_role	58:15 22:36 11:2 2:20 73:31
+base	4177309448.jpg	2	action_role	^29:2 31:46 17:13 1:16 77:1
+base	417839691.jpg	1	action_role	0:2 30:26 22:8 2:20 56:20
+added	417839691.jpg	2	action_role	0:2 63:3 14:49 2:12 66:1
+added	417839691.jpg	5	action_role	0:2 19:6 6:13 2:4 25:11
+base	417951306.jpg	5	action_role	^4:1 13:17 3:9 ^0:1 1:2 30:1
+added	4179668555.jpg	5	spatial_role	38:6 25:13 7:1 1:3 19:7 4:14 44:1
+base	418652422.jpg	4	spatial_role	0:2 28:15 7:4 19:9 11:8 2:5 43:1
+added	419147172.jpg	1	action_role	0:2 114:9 30:84 2:28 123:25
+added	419147172.jpg	4	action_role	0:2 36:14 18:18 2:16 50:24
+base	4201783749.jpg	1	action_role	0:37 127:27 90:37 37:53 154:41
+base	4202255358.jpg	2	spatial_role	0:2 65:7 38:4 51:14 42:9 2:36 72:1
+base	4202255358.jpg	4	spatial_role	0:2 50:3 35:15 28:8 2:25 53:1
+base	4202372092.jpg	3	spatial_role	^29:2 31:15 17:12 ^0:1 1:16 46:29
+base	421730441.jpg	2	spatial_role	^45:2 47:14 32:13 24:9 ^0:1 1:22 61:1
+base	421730441.jpg	5	spatial_role	0:2 29:14 14:15 6:9 2:3 43:1
+base	4222067827.jpg	1	action_role	^23:2 109:29 64:43 140:4 4:60 138:11
+base	4224555124.jpg	4	action_role	0:8 47:3 12:35 8:4 50:1
+base	422763475.jpg	1	action_role	0:2 73:9 43:30 2:41
+base	423140781.jpg	4	action_role	^10:1 39:14 14:24 3:1 1:13 53:6
+base	423167388.jpg	3	action_role	0:17 43:11 34:9 17:17 54:9
+base	4232695890.jpg	2	action_role	0:1 59:13 25:34 1:24 72:29
+added	4232753024.jpg	2	action_role	0:2 56:11 5:51 2:3
+base	4236435111.jpg	2	action_role	0:1 66:12 30:36 1:29 78:1
+base	424268604.jpg	5	spatial_role	0:3 28:8 5:4 18:9 9:9 2:3 36:1
+base	4244133155.jpg	1	action_role	0:2 4:4 23:30 2:21 57:29
+added	424416723.jpg	1	spatial_role	0:2 50:33 11:4 36:14 2:10 15:20 83:1
+base	4249149516.jpg	4	spatial_role	0:2 20:13 5:15 2:3 33:1
+base	425706089.jpg	2	spatial_role	^35:2 37:14 22:13 15:1 1:3 14:9 4:9 51:1
+base	4260753296.jpg	3	action_role	^16:2 18:6 8:8 40:1 1:7 24:18
+base	42637987.jpg	2	spatial_role	0:39 89:8 49:40 39:10 97:1
+base	42640383.jpg	5	spatial_role	0:2 29:4 14:15 6:9 2:3
+base	4264591578.jpg	1	action_role	0:2 76:14 68:8 2:66 90:35
+base	4267614055.jpg	5	action_role	0:2 27:4 11:16 2:9 31:1
+base	4267992897.jpg	2	action_role	0:2 24:13 13:11 26:37
+added	4270193435.jpg	3	action_role	0:2 32:10 8:24 2:6 42:29
+base	4270956712.jpg	1	spatial_role	0:2 91:45 82:9 2:80 136:37
+base	427683329.jpg	2	spatial_role	^47:2 49:21 34:14 1:33 70:39
+added	427683329.jpg	4	spatial_role	^41:2 43:21 28:14 1:27 64:1
+base	427709177.jpg	5	action_role	0:2 36:4 24:12 2:22 40:1
+base	4282385196.jpg	1	action_role	0:2 155:31 49:106 2:47 186:1
+base	428483413.jpg	3	spatial_role	0:2 36:15 21:15 13:9 2:10
+base	4294289975.jpg	5	spatial_role	^16:1 17:8 9:7 19:1 1:8
+base	4297527221.jpg	5	action_role	0:2 20:26 9:11 2:7 46:1
+base	4307968.jpg	3	spatial_role	0:2 32:8 17:15 2:15 40:1
+base	431373722.jpg	2	action_role	^38:2 40:25 26:12 40:4 4:22 65:35
+base	4326538699.jpg	3	action_role	0:2 21:9 8:13 2:6 30:50
+base	433017870.jpg	3	spatial_role	0:2 41:38 26:15 18:9 2:15 79:1
+base	433379122.jpg	2	spatial_role	0:45 83:5 49:34 45:4 88:1
+base	4337739734.jpg	5	action_role	0:2 23:3 5:18 2:3 26:1
+base	434643459.jpg	5	spatial_role	^47:2 49:6 34:14 1:33 55:1
+base	4348808646.jpg	1	action_role	0:2 19:10 8:11 2:6 29:43
+base	4348808646.jpg	5	action_role	^16:1 17:8 7:9 32:1 1:6 25:20
+base	434932657.jpg	2	action_role	0:2 51:31 27:24 2:25 82:27
+base	4349347144.jpg	4	action_role	^3:1 67:25 42:24 14:1 1:41 92:1
+base	4351584735.jpg	2	action_role	0:2 38:20 8:30 2:6 58:13
+base	4351738795.jpg	3	action_role	0:2 34:6 6:28 36:21
+base	4358399798.jpg	3	action_role	0:1 75:17 12:63 1:11 92:22
+base	4365035558.jpg	2	action_role	0:1 60:19 26:34 1:25 79:14
+base	436608339.jpg	4	spatial_role	0:2 30:12 15:15 2:13
+added	4369970740.jpg	2	spatial_role	0:2 34:24 8:4 20:14 2:7 12:7 58:1
+added	437057062.jpg	1	action_role	0:2 73:37 30:43 2:28 110:49
+base	437057062.jpg	3	action_role	0:2 4:39 2:9 50:12
+base	4378559088.jpg	3	spatial_role	0:2 36:20 21:15 13:9 2:10 56:1
+base	4381281855.jpg	5	spatial_role	0:2 36:5 15:4 27:9 2:14 19:7 41:1
+base	4389771657.jpg	2	spatial_role	0:33 61:7 45:16 33:12 68:31
+base	439830368.jpg	1	action_role	0:2 27:5 6:21 2:4 32:60
+base	439916996.jpg	2	action_role	^37:1 51:11 12:38 20:2 2:10 62:8
+base	439916996.jpg	3	action_role	0:2 18:48 7:11 2:5 66:1
+base	440536046.jpg	1	action_role	0:2 39:40 22:17 2:20 79:1
+base	4406792181.jpg	1	spatial_role	0:2 55:4 32:4 42:13 2:31 36:5 59:1
+base	4406792181.jpg	2	spatial_role	0:2 39:18 30:9 2:28 57:1
+base	4406792181.jpg	3	spatial_role	0:4 51:4 30:4 41:10 4:27 34:6 55:1
+base	4406792181.jpg	4	spatial_role	^25:2 27:18 18:7 0:18 45:1
+base	440737340.jpg	3	action_role	0:6 48:3 27:21 6:21 51:1
+base	440737340.jpg	5	action_role	0:2 29:13 17:12 2:15
+base	4409805003.jpg	2	action_role	0:2 68:7 32:36 2:30 75:18
+added	4410366569.jpg	2	action_role	0:2 19:6 6:13 21:50
+base	4410366569.jpg	3	action_role	0:2 20:25 9:11 2:7 45:1
+base	4412825867.jpg	1	action_role	0:45 79:6 49:30 45:4 85:61
+base	4413966798.jpg	1	action_role	0:2 93:15 45:48 2:43 108:1
+base	4418943038.jpg	3	spatial_role	^15:2 53:4 38:13 30:9 ^0:1 1:28 57:1
+base	4425756308.jpg	1	spatial_role	^43:2 45:19 30:13 12:1 1:29 64:1
+base	4429770139.jpg	5	spatial_role	0:3 30:3 7:4 20:9 11:9 2:5 33:1
+base	4431674065.jpg	2	action_role	^9:1 44:12 33:10 3:1 1:32 56:1
+added	4431675863.jpg	2	spatial_role	0:2 52:13 26:4 43:9 2:25 30:12 65:1
+base	4431675863.jpg	4	spatial_role	0:2 26:12 16:10 2:14 38:1
+added	4436634122.jpg	2	spatial_role	0:2 46:25 24:4 37:9 28:9 2:22 71:1
+base	4436916291.jpg	4	spatial_role	0:1 32:9 24:8 1:23 41:1
+base	443906029.jpg	2	spatial_role	0:2 40:14 25:15 2:9 18:8 11:6 54:1
+base	4439145639.jpg	3	spatial_role	0:14 51:10 24:27 14:10 61:40
+base	4439654945.jpg	1	action_role	^15:1 56:5 14:41 44:1 1:13 61:52
+base	4440674531.jpg	5	action_role	^17:1 18:20 5:12 ^0:1 1:4 38:1
+base	4440806599.jpg	5	action_role	0:2 46:6 6:40 48:17
+base	4441594448.jpg	1	action_role	0:9 88:21 24:64 9:15 109:33
+added	4442258103.jpg	3	action_role	0:2 66:28 34:32 2:32 94:20
+base	4442488355.jpg	2	spatial_role	^10:1 45:13 31:13 16:2 2:29 58:1
+base	4442488355.jpg	4	spatial_role	0:2 46:8 31:15 2:29 54:1
+base	4443437862.jpg	2	action_role	0:2 47:25 15:32 2:13 72:11
+base	4444360528.jpg	3	spatial_role	0:2 46:4 25:4 38:8 29:9 2:23 50:1
+added	444481722.jpg	3	action_role	0:2 30:6 19:11 2:17 36:23
+base	4445556540.jpg	1	action_role	0:44 97:6 54:43 44:10 103:1
+base	4445707837.jpg	1	action_role	0:6 30:16 20:10 6:14 46:48
+base	4446608333.jpg	1	action_role	0:2 96:28 37:59 2:35 124:20
+added	4448063160.jpg	4	spatial_role	53:1 16:13 2:13 27:37
+base	4448895750.jpg	4	spatial_role	^43:2 45:4 30:13 18:2 2:28 49:1
+base	4449702228.jpg	2	spatial_role	0:19 63:17 36:27 19:17 80:1
+base	4450422489.jpg	2	spatial_role	0:2 64:24 49:15 42:8 2:39 88:1
+base	4458393364.jpg	1	spatial_role	0:6 98:16 57:41 6:51 114:11
+base	4458984161.jpg	3	spatial_role	0:4 39:14 16:23 41:56
+added	4460706852.jpg	4	spatial_role	^5:1 56:17 28:27 10:23 4:5 73:1
+added	4460718932.jpg	4	spatial_role	0:2 38:14 5:4 24:14 2:4 9:14 52:1
+added	4461519605.jpg	2	action_role	0:11 84:30 38:46 11:27 114:9
+base	4461621138.jpg	2	spatial_role	0:2 65:18 21:4 51:14 2:20 25:25 83:1
+base	4461720604.jpg	5	spatial_role	^28:1 29:18 15:13 ^0:2 8:8 2:5
+base	4463063933.jpg	2	action_role	^30:1 31:33 18:12 28:1 1:17 64:1
+base	4463205759.jpg	3	spatial_role	0:2 35:15 20:18 16:5 2:10 50:1
+added	4465857504.jpg	4	action_role	0:2 37:6 18:19 2:16 43:9
+added	4465873365.jpg	4	spatial_role	0:2 54:14 5:4 40:14 2:4 9:30 68:1
+base	4467098318.jpg	2	action_role	0:11 66:15 38:28 11:27 81:1
+base	4470861434.jpg	1	spatial_role	0:15 48:6 20:72 15:5 98:59
+base	447357501.jpg	3	spatial_role	0:2 48:4 13:4 34:14 2:12 17:16 52:1
+added	4474053436.jpg	2	action_role	0:1 53:7 22:31 1:21 60:1
+added	4474053436.jpg	3	action_role	0:2 21:5 9:12 2:7 26:26
+added	4474053436.jpg	5	action_role	0:4 34:7 20:14 4:16 41:10
+base	4478363092.jpg	1	action_role	0:50 86:11 61:25 50:11 97:74
+added	4478571009.jpg	1	spatial_role	^9:1 42:13 2:39 53:29
+base	4479330885.jpg	4	spatial_role	^43:2 45:6 30:13 23:1 1:7 23:8 8:14 51:1
+base	4479482872.jpg	2	action_role	0:2 35:8 6:29 2:4 43:18
+base	4480393247.jpg	1	action_role	0:4 75:27 27:48 4:23 102:17
+base	448257345.jpg	4	action_role	0:2 34:7 12:22 2:10 41:9
+base	4485496482.jpg	3	spatial_role	0:1 58:7 51:7 41:10 2:40 65:16
+base	4485658806.jpg	3	spatial_role	0:1 43:25 29:14 1:28 68:1
+base	4486439055.jpg	2	spatial_role	^6:1 32:13 2:4 23:11 9:14 43:16
+base	4486439055.jpg	5	spatial_role	0:2 44:8 29:15 22:8 2:19 52:1
+added	4493639153.jpg	1	spatial_role	^8:1 55:13 2:26 52:2 66:21 28:24 87:1
+added	4493639153.jpg	2	spatial_role	^12:1 49:13 2:46 60:25
+base	4494075018.jpg	2	spatial_role	0:31 81:10 41:40 31:10 91:14
+base	4496738245.jpg	1	action_role	0:31 118:19 82:36 31:51 137:1
+base	4497873178.jpg	1	action_role	0:6 120:28 6:114 148:21
+added	4505846203.jpg	2	spatial_role	0:2 46:12 20:4 32:14 2:19 24:7 58:1
+base	4505846203.jpg	4	spatial_role	0:2 28:16 13:15 6:8 2:3 44:1
+base	4505867963.jpg	2	action_role	0:2 61:22 47:14 2:45 83:9
+base	4508983604.jpg	2	spatial_role	0:2 50:13 23:4 36:14 2:22 27:8 63:1
+base	4510135650.jpg	5	spatial_role	^3:1 57:4 43:15 37:7 0:34
+base	4511879942.jpg	4	action_role	0:1 35:38 13:22 1:12 73:1
+base	4511956396.jpg	3	spatial_role	0:2 49:18 22:4 35:14 26:9 2:20 67:1
+base	4515628939.jpg	1	action_role	0:3 25:45 16:9 3:13 70:68
+base	4515628939.jpg	2	action_role	^4:1 72:15 30:41 39:2 2:28 87:17
+base	4517305548.jpg	2	spatial_role	^38:1 56:8 42:13 30:2 2:40 64:1
+base	4517839542.jpg	2	action_role	0:21 62:17 38:24 21:17 79:19
+added	4520523965.jpg	3	action_role	0:11 78:4 22:56 11:11 82:1
+added	4521610782.jpg	4	spatial_role	^20:2 22:19 12:8 ^0:1 1:11 41:1
+base	452385803.jpg	1	action_role	0:13 43:20 22:21 13:9 63:69
+base	4524196235.jpg	4	spatial_role	0:2 35:5 26:9 2:24 40:1
+base	4524224528.jpg	1	spatial_role	0:66 128:10 76:52 66:10 138:24
+added	4524364495.jpg	1	action_role	0:2 80:15 43:37 2:41 95:37
+base	4524407264.jpg	2	spatial_role	^58:2 60:14 45:13 13:1 1:3 38:8 4:33 74:1
+added	4530484184.jpg	5	spatial_role	0:2 47:4 7:4 33:14 2:6 11:21 51:1
+base	4530519681.jpg	2	action_role	0:1 69:11 41:28 1:40 80:25
+base	4531042534.jpg	5	spatial_role	^31:2 33:5 18:13 11:1 1:5 10:9 6:3 38:1
+added	4531460062.jpg	3	action_role	0:31 33:26 31:10 67:5
+base	4533955542.jpg	1	action_role	0:2 29:19 21:8 2:19 48:38
+base	4534889800.jpg	1	action_role	0:1 67:11 18:49 1:17 78:62
+base	4540467837.jpg	1	spatial_role	0:2 57:24 14:48 7:7 81:1
+base	4540467837.jpg	4	spatial_role	0:2 34:12 19:15 2:17 46:1
+base	4541695561.jpg	1	action_role	0:53 55:22 53:5 80:1
+base	4542426243.jpg	1	action_role	0:1 60:10 30:30 1:29 70:52
+base	4543597515.jpg	5	spatial_role	^23:1 43:4 29:13 19:1 1:28 47:1
+base	4543797560.jpg	1	spatial_role	^21:2 98:27 83:14 1:82 125:1
+added	4544197412.jpg	2	spatial_role	0:1 60:17 39:21 1:7 26:14 8:17 77:1
+base	4544246166.jpg	4	spatial_role	^14:2 35:11 20:13 0:20 46:1
+base	4545487394.jpg	1	action_role	0:4 78:40 8:70 4:4 118:6
+base	4545487394.jpg	5	action_role	^29:1 33:11 8:24 34:1 1:7 44:6
+base	4546834565.jpg	3	spatial_role	0:2 61:17 34:4 47:14 2:33 38:8 78:1
+added	454686980.jpg	4	spatial_role	^47:2 49:10 34:13 54:1 1:33 59:1
+base	4548933629.jpg	1	spatial_role	^12:2 16:65 21:1 1:19 87:17
+base	4548933629.jpg	5	spatial_role	^28:2 30:18 15:13 7:9 3:1 1:5 48:1
+base	4548958921.jpg	5	spatial_role	0:2 47:8 32:15 24:9 2:21 55:1
+base	4550501222.jpg	2	spatial_role	0:2 51:13 36:15 28:9 2:25 64:1
+base	4550501222.jpg	4	spatial_role	0:1 33:21 7:4 20:13 10:10 2:5 54:1
+added	4551325396.jpg	1	action_role	0:2 4:66 2:6 74:11
+base	4552368228.jpg	1	spatial_role	0:2 72:16 37:4 63:9 2:36 41:21 88:1
+base	4552608823.jpg	4	action_role	0:1 32:30 19:13 1:18 62:1
+base	4552688825.jpg	1	action_role	0:1 101:12 23:78 1:22 113:16
+base	4552731904.jpg	4	spatial_role	^28:2 30:18 21:7 36:2 2:4 13:9 6:6 48:1
+base	4552850835.jpg	5	spatial_role	0:4 50:4 10:4 38:12 4:7 14:23 54:1
+base	4555563603.jpg	4	spatial_role	0:33 45:7 38:7 47:24
+added	4559148111.jpg	1	action_role	0:22 76:10 30:46 78:27
+base	4559823713.jpg	5	spatial_role	^25:2 27:10 12:13 4:9 28:2 2:1 37:1
+added	4562181881.jpg	1	action_role	0:2 39:4 12:27 2:10 43:62
+base	4562181881.jpg	4	action_role	0:2 33:4 6:27 2:4 37:32
+base	4562632645.jpg	5	spatial_role	0:2 35:5 20:15 2:18 40:1
+added	4563111678.jpg	4	spatial_role	^35:1 41:8 28:12 21:2 2:26 49:14
+added	4564451257.jpg	1	action_role	0:2 69:6 38:31 2:36 75:47
+added	4564452393.jpg	5	action_role	0:2 37:4 5:32 2:3 41:1
+base	4565356389.jpg	2	action_role	0:62 12:6 66:18 86:4
+base	4567983478.jpg	5	spatial_role	0:1 29:5 15:13 7:9 3:1 1:5 34:1
+base	4568583173.jpg	3	spatial_role	0:2 40:9 25:15 2:23 49:1
+added	4569391692.jpg	3	action_role	0:2 32:12 6:26 2:4 44:8
+added	4574570790.jpg	1	action_role	0:36 78:28 66:12 36:30 106:1
+added	457757906.jpg	1	action_role	0:2 40:10 6:34 2:4 50:43
+base	4582536661.jpg	3	spatial_role	0:21 69:17 34:35 21:13 86:1
+base	4585470754.jpg	4	action_role	0:32 51:18 31:19 69:42
+base	4586247564.jpg	2	spatial_role	^29:1 47:8 39:7 21:2 2:37 55:1
+base	4587710350.jpg	3	spatial_role	0:2 42:8 13:4 28:14 2:12 17:10 50:1
+base	4587802803.jpg	1	action_role	^26:1 27:12 20:6 10:1 1:19 39:19
+base	4587802803.jpg	2	action_role	^25:1 26:10 16:9 44:1 1:15 36:15
+added	4588427619.jpg	3	action_role	0:2 17:14 6:11 2:4 31:28
+base	4588947862.jpg	1	action_role	0:57 87:12 67:20 89:26
+base	4588947862.jpg	3	action_role	0:74 75:16 74:11 101:4
+base	4588947862.jpg	4	action_role	0:2 4:64 2:20 86:11
+base	4589015431.jpg	1	spatial_role	^5:1 55:13 2:52 66:15
+base	4589964880.jpg	5	spatial_role	^25:2 27:5 12:13 20:1 1:11 32:1
+base	459560684.jpg	1	action_role	0:2 84:29 33:51 2:31 113:13
+base	4595984953.jpg	2	action_role	0:6 58:20 5:52 78:1
+base	4598104098.jpg	2	spatial_role	^3:1 27:12 58:2 72:15 14:4 60:14 2:13 18:8 40:18 87:1
+base	459996676.jpg	3	action_role	0:2 26:7 16:10 2:14 33:31
+base	4602993681.jpg	2	spatial_role	^11:1 47:13 2:20 25:22 23:2 58:21
+added	4603099689.jpg	3	action_role	0:11 51:10 21:30 11:10 61:15
+base	460326010.jpg	1	action_role	0:2 22:5 12:10 2:10 27:63
+base	460326010.jpg	2	action_role	^34:2 36:29 25:9 4:1 1:24 65:1
+base	460326010.jpg	4	action_role	0:2 16:16 5:11 2:3 32:1
+added	4603790455.jpg	3	action_role	0:2 4:43 2:5 50:1
+base	4604848309.jpg	1	action_role	0:11 93:10 29:64 11:18 103:1
+base	4606525245.jpg	1	spatial_role	^89:1 90:78 70:19 40:1 1:69 168:1
+base	4608463080.jpg	3	spatial_role	0:2 44:14 7:4 30:14 2:6 11:18 58:1
+added	460869455.jpg	2	spatial_role	^6:1 34:11 9:24 40:1 1:8 45:23
+base	460921330.jpg	1	action_role	0:27 82:30 50:32 27:23 112:1
+base	4610507935.jpg	3	action_role	^22:2 24:26 10:12 20:1 1:9 50:1
+base	461085759.jpg	2	action_role	0:11 41:10 22:19 11:11 51:16
+added	4611964104.jpg	2	action_role	0:2 74:22 32:42 2:30 96:14
+base	4612024952.jpg	5	spatial_role	^13:1 32:13 18:13 3:1 1:17 45:1
+base	4612142419.jpg	2	action_role	0:2 33:29 25:8 2:23 62:38
+base	4612747178.jpg	5	spatial_role	^28:2 30:4 21:7 16:1 1:3 14:8 4:9 34:1
+base	4614358086.jpg	3	action_role	0:2 22:28 12:10 2:10 50:22
+base	4614816401.jpg	2	action_role	0:12 70:6 19:51 12:7 76:11
+base	4616443347.jpg	4	spatial_role	0:32 69:5 38:31 32:6 74:34
+base	4617732753.jpg	4	action_role	0:11 50:12 23:27 11:12 62:28
+added	4617745058.jpg	2	action_role	0:2 50:4 13:37 2:11 54:18
+added	4618572855.jpg	1	spatial_role	0:2 66:33 33:33 2:31 99:7
+base	4618622923.jpg	4	spatial_role	0:3 31:12 15:16 3:12 43:1
+added	4621219089.jpg	2	action_role	0:2 4:34 2:9 45:13
+base	4621603389.jpg	4	action_role	^9:1 46:9 35:10 12:2 2:33 55:1
+base	4623878206.jpg	1	action_role	0:2 104:7 72:32 2:70 111:21
+added	4624341277.jpg	5	spatial_role	0:2 31:10 5:26 2:3 41:1
+base	4626192243.jpg	2	action_role	0:1 75:14 26:49 1:25 89:60
+added	4631265529.jpg	3	spatial_role	0:2 47:11 22:4 33:14 2:21 26:6 58:1
+base	4631832689.jpg	3	spatial_role	0:2 43:15 6:4 29:14 2:5 10:18 58:1
+base	4631832689.jpg	4	spatial_role	0:2 39:16 24:15 2:22 55:1
+base	4631915030.jpg	5	spatial_role	^41:2 43:10 32:9 16:1 1:3 24:9 4:19 53:1
+base	4632905427.jpg	5	spatial_role	0:2 26:5 6:3 17:9 9:8 2:4 31:14
+added	4634174359.jpg	1	action_role	0:9 72:17 25:47 9:16 89:13
+base	46348868.jpg	1	action_role	0:6 94:17 38:56 6:32 111:62
+base	4636277239.jpg	5	spatial_role	0:2 36:11 26:10 2:9 18:9 11:6 47:1
+base	4637290045.jpg	1	action_role	0:164 239:9 179:60 164:15 248:43
+base	4640122647.jpg	2	spatial_role	0:2 73:5 58:15 2:56 78:1
+added	4640148862.jpg	3	spatial_role	44:16 31:13 17:2 2:29 60:1
+added	4641889254.jpg	2	action_role	0:2 45:5 7:38 2:5 50:44
+base	4642208620.jpg	5	spatial_role	0:2 29:5 14:15 6:9 2:3 34:1
+base	4642442935.jpg	5	spatial_role	0:2 45:8 30:15 2:28 53:1
+base	4644327815.jpg	4	action_role	^53:1 54:15 11:42 17:1 1:10 69:6
+added	4645706851.jpg	1	action_role	0:1 82:14 19:63 1:18 96:20
+base	4645807725.jpg	2	spatial_role	0:2 38:31 23:15 2:21 69:1
+base	4645807725.jpg	3	spatial_role	0:2 27:19 5:4 18:9 9:9 2:3 46:1
+base	4647462263.jpg	5	action_role	0:1 31:10 21:10 1:20 41:1
+added	4647908531.jpg	1	action_role	0:1 73:38 22:51 1:21 111:1
+base	4647908531.jpg	2	action_role	0:1 66:35 16:50 1:15 101:1
+base	4649427913.jpg	3	spatial_role	0:8 43:8 23:20 8:15 51:1
+base	4649735839.jpg	1	action_role	0:2 63:19 31:32 2:29 82:18
+added	4650790184.jpg	1	action_role	^13:2 6:5 34:14 90:4 4:29 54:46
+added	4650790184.jpg	2	action_role	0:2 64:11 6:58 71:13
+base	4650790184.jpg	5	action_role	0:2 4:14 2:6 22:18
+base	465166412.jpg	1	action_role	^54:2 99:14 32:65 ^0:1 1:31 113:26
+base	4653229880.jpg	4	spatial_role	^9:1 30:5 16:13 ^0:2 8:9 2:5 35:1
+base	4653320440.jpg	1	action_role	0:12 46:13 22:24 12:10 59:36
+base	4655469873.jpg	1	action_role	0:2 112:7 43:69 2:41 119:24
+base	4658347592.jpg	5	spatial_role	^43:1 44:12 9:5 31:12 16:1 1:9 14:16 56:1
+base	4658483278.jpg	3	spatial_role	0:2 35:15 8:4 21:14 12:9 2:6 50:1
+added	4659370314.jpg	3	spatial_role	0:11 67:11 37:30 11:26 78:1
+added	4661245968.jpg	4	spatial_role	0:2 43:18 16:4 29:14 20:9 2:14 61:1
+base	4661621240.jpg	1	action_role	0:2 90:49 58:32 2:56 139:1
+base	466176275.jpg	2	spatial_role	^6:1 48:14 34:13 40:2 2:32
+base	4663401740.jpg	5	spatial_role	0:2 39:13 30:9 22:9 2:19 52:1
+base	4663465317.jpg	2	spatial_role	^7:1 36:18 15:20 ^0:2 2:13 54:1
+base	4663944118.jpg	1	spatial_role	0:94 133:5 98:35 94:4 138:39
+base	4663944118.jpg	2	spatial_role	^41:2 43:26 28:13 3:1 1:27 69:1
+base	4665880785.jpg	2	action_role	0:26 77:20 51:26 26:25 97:1
+base	4668657397.jpg	5	spatial_role	^27:2 29:9 14:13 7:8 3:1 1:5 38:1
+added	4668912499.jpg	2	action_role	^49:2 51:17 18:32 1:17 68:45
+base	4669711863.jpg	3	spatial_role	0:2 61:23 46:15 2:44 84:1
+base	4669711863.jpg	4	spatial_role	0:2 47:9 8:4 33:14 2:7 12:20 56:1
+base	4669966159.jpg	2	spatial_role	0:2 69:9 43:4 55:14 47:8 2:41 78:1
+base	4670354134.jpg	3	spatial_role	^19:1 72:16 58:13 ^0:1 1:57
+base	4670355422.jpg	2	spatial_role	^6:1 32:12 1:30 43:26
+base	4670355422.jpg	3	spatial_role	0:2 59:9 34:4 45:14 2:33 38:6 68:1
+base	4670356028.jpg	1	spatial_role	0:2 68:5 27:4 54:14 2:26 31:22 73:1
+base	4670356028.jpg	3	spatial_role	0:2 49:14 22:4 35:14 26:9 2:20 63:1
+base	4671295213.jpg	2	spatial_role	0:15 61:9 42:19 15:27 70:1
+base	4671642676.jpg	1	spatial_role	^23:2 51:21 36:13 ^0:1 1:35 72:1
+base	4672034241.jpg	5	action_role	0:2 33:22 22:11 2:20 55:1
+added	4672131242.jpg	5	spatial_role	0:2 44:8 22:4 35:9 26:9 2:20 52:1
+base	4672453085.jpg	3	action_role	0:41 67:6 48:19 41:7 73:1
+base	4674781735.jpg	2	action_role	0:2 58:22 28:30 2:26 80:45
+base	4675539672.jpg	3	action_role	0:2 16:40 6:10 2:4 56:12
+added	4675918984.jpg	1	action_role	0:4 38:27 20:18 4:16 65:14
+added	4675918984.jpg	4	action_role	0:2 24:7 10:14 2:8 31:17
+base	4676729156.jpg	2	spatial_role	^11:1 60:11 24:4 47:12 ^0:2 2:23 28:18 71:1
+base	4676904695.jpg	1	action_role	0:2 23:6 6:17 25:78
+added	4677106896.jpg	3	spatial_role	0:2 29:4 8:21 2:6 33:20
+added	4677535056.jpg	4	spatial_role	0:2 49:4 22:4 35:14 26:9 2:20 53:1
+base	4678734913.jpg	1	spatial_role	0:28 77:51 59:18 28:31 128:1
+base	4680385998.jpg	3	spatial_role	0:2 33:12 7:4 19:14 11:8 2:5 45:1
+added	4680409635.jpg	2	action_role	0:1 33:15 11:22 1:10 48:17
+base	4683080278.jpg	1	action_role	0:18 62:8 21:41 18:3 70:58
+base	4683080278.jpg	2	action_role	0:25 96:12 35:61 98:11
+base	4683080278.jpg	3	action_role	0:41 67:7 48:19 41:7 74:32
+base	4683142737.jpg	2	spatial_role	^30:2 32:15 17:13 10:1 1:3 9:9 4:4 47:1
+base	4683961369.jpg	3	spatial_role	0:2 40:12 31:9 2:29 52:1
+added	4685142270.jpg	3	spatial_role	0:2 40:15 25:15 2:23 55:1
+base	4685287275.jpg	1	action_role	0:40 55:29 40:15 84:55
+base	468613340.jpg	2	spatial_role	0:2 57:22 32:25 2:30 79:1
+base	468637112.jpg	3	spatial_role	39:1 15:6 ^0:2 2:11 ^37:3 22:15 38:12
+base	468694416.jpg	1	action_role	^23:1 88:9 42:45 0:42 97:6
+base	4687564321.jpg	4	action_role	^14:1 21:19 11:9 ^0:2 2:9 40:1
+base	4687986765.jpg	1	spatial_role	^29:2 56:22 41:14 1:40 78:1
+base	4688319411.jpg	2	spatial_role	0:2 53:25 31:4 44:9 35:9 2:29 78:1
+added	4688493146.jpg	2	action_role	0:2 75:12 6:69 83:15
+base	4688493146.jpg	4	action_role	0:2 16:22 6:10 2:4 38:19
+base	4690414746.jpg	4	spatial_role	^13:1 32:11 18:13 3:1 1:17 43:1
+base	4692101430.jpg	4	spatial_role	0:2 36:10 21:15 2:19 46:1
+base	4693542894.jpg	1	spatial_role	0:2 102:26 36:66 2:34 128:21
+base	4693817697.jpg	5	spatial_role	0:2 34:11 13:4 26:10 19:7 2:11 45:1
+base	4694086907.jpg	1	action_role	0:11 91:59 29:62 11:18 150:30
+base	4695471709.jpg	3	spatial_role	^37:2 39:18 24:13 3:1 1:23 57:1
+base	4695704555.jpg	2	spatial_role	^6:1 39:14 12:26 27:1 1:11 53:10
+base	4695704555.jpg	3	spatial_role	^6:1 28:13 2:4 9:19 7:2 39:13
+added	4696819207.jpg	3	action_role	^25:1 32:8 12:19 9:1 1:11 40:23
+added	4697314878.jpg	1	spatial_role	^13:1 14:13 2:11 25:51
+base	4697344340.jpg	1	spatial_role	0:24 92:55 78:14 2:1 25:53 147:35
+added	4697417481.jpg	2	action_role	0:2 37:4 23:14 2:21 41:55
+base	4699585441.jpg	5	spatial_role	^28:2 30:11 21:7 14:1 1:5 13:9 6:6 41:1
+base	4700233871.jpg	1	spatial_role	^15:1 71:26 49:21 34:2 2:47 97:24
+base	4700563855.jpg	5	spatial_role	^24:1 43:8 6:5 30:12 3:1 1:6 11:18 51:1
+base	4701104270.jpg	4	spatial_role	^31:2 33:3 18:13 11:1 1:3 10:9 4:5 36:1
+base	4702439354.jpg	2	spatial_role	0:2 64:8 37:4 50:17 44:6 2:35 72:1
+base	4705589602.jpg	2	spatial_role	^54:1 55:17 41:13 7:1 1:40 72:1
+added	4705913066.jpg	3	action_role	0:2 31:5 6:25 2:4 36:23
+added	4707111500.jpg	1	action_role	0:2 51:22 38:13 2:36 73:28
+base	4707111500.jpg	2	action_role	0:11 69:9 41:28 11:30 78:1
+base	4707111500.jpg	5	action_role	0:2 34:11 20:14 2:18 45:1
+added	470887791.jpg	2	action_role	0:2 38:29 5:33 2:3 67:1
+base	4710230599.jpg	2	spatial_role	^27:1 33:60 19:13 45:2 2:17 93:1
+base	4710471707.jpg	4	action_role	0:4 47:29 30:17 4:26 76:1
+added	471094546.jpg	2	action_role	^32:1 33:20 14:18 25:2 2:12 53:25
+added	471094546.jpg	5	action_role	0:2 22:11 8:14 2:6 33:13
+base	4710990069.jpg	2	spatial_role	0:2 45:14 19:4 31:14 23:8 2:17 59:1
+added	471159272.jpg	1	action_role	0:2 74:6 6:68 76:18
+base	4711903148.jpg	2	action_role	^36:1 66:15 14:51 12:2 2:12 81:27
+added	4712369861.jpg	3	action_role	^17:1 20:24 4:15 40:29
+base	4715216920.jpg	4	spatial_role	0:2 58:21 32:4 44:14 36:8 2:30 79:1
+base	4715258195.jpg	1	spatial_role	0:10 47:12 35:12 10:25 59:35
+base	4715586059.jpg	5	spatial_role	^32:2 34:4 19:13 34:1 1:18 38:1
+base	4715879084.jpg	1	action_role	0:7 36:55 6:29 91:8
+base	4716228900.jpg	4	spatial_role	^35:1 36:13 22:13 ^0:1 1:21
+base	471668102.jpg	1	spatial_role	^37:2 39:26 24:13 ^0:1 1:23 65:1
+base	471668102.jpg	2	spatial_role	^22:1 40:14 26:13 3:1 1:25 54:1
+added	471694463.jpg	1	action_role	0:2 4:4 26:22 2:24 52:24
+base	4716960048.jpg	5	action_role	0:2 17:5 6:11 2:4 22:17
+base	4718146904.jpg	5	action_role	^23:1 24:17 6:17 38:2 2:4 41:1
+base	4718615348.jpg	3	spatial_role	^15:3 33:20 20:12 2:18 53:1
+base	4719170123.jpg	4	action_role	^46:1 47:6 13:33 34:1 1:12 53:22
+base	472152529.jpg	1	action_role	0:2 79:4 6:73 2:4 83:38
+added	472152529.jpg	3	spatial_role	62:11 49:13 15:2 2:47 73:1
+added	4724221486.jpg	2	action_role	0:2 4:12 2:6 20:62
+added	4724995701.jpg	2	action_role	^22:1 46:10 10:35 32:1 1:9 56:8
+base	4725670422.jpg	4	spatial_role	0:2 46:7 19:4 32:14 23:9 2:17 53:1
+base	4725884184.jpg	4	spatial_role	^42:2 44:10 29:13 ^0:1 1:28 54:1
+base	4726111025.jpg	1	action_role	0:2 59:4 12:47 2:10 63:8
+added	4727856108.jpg	1	action_role	0:2 45:25 5:40 2:3 70:1
+base	4728183104.jpg	4	spatial_role	0:2 32:4 5:4 18:14 9:9 2:3 36:1
+base	472860064.jpg	2	spatial_role	0:2 26:5 12:14 2:10 31:30
+added	4729067306.jpg	3	spatial_role	0:2 59:17 21:4 45:14 2:20 25:19 76:1
+base	473113241.jpg	1	spatial_role	0:1 102:30 73:29 1:72 132:1
+base	4731580287.jpg	1	action_role	^17:1 38:9 9:28 2:1 1:8 47:6
+added	4732859171.jpg	2	spatial_role	0:2 43:17 5:4 29:14 2:4 9:19 60:1
+base	4733383158.jpg	1	action_role	0:2 79:8 40:39 2:38 87:30
+base	473499987.jpg	5	spatial_role	0:2 48:7 33:15 25:9 2:22 55:1
+added	4735742933.jpg	2	action_role	^44:2 46:22 25:20 1:24 68:22
+base	4735742933.jpg	4	action_role	0:2 35:8 20:15 2:18 43:18
+base	4736257831.jpg	1	action_role	0:30 110:7 67:43 30:37 117:1
+base	4737084949.jpg	2	spatial_role	^8:1 65:19 8:56 76:120
+base	4737084949.jpg	3	action_role	0:2 60:26 33:27 2:31 86:8
+base	4741726894.jpg	2	spatial_role	0:1 74:16 60:14 1:59 90:1
+base	4741991547.jpg	3	action_role	^25:2 40:11 17:22 1:16 51:1
+base	4741991547.jpg	4	action_role	^23:2 25:12 13:11 1:12 37:10
+base	4743644732.jpg	1	action_role	0:2 50:39 29:21 2:27 77:1
+base	4743795506.jpg	5	spatial_role	0:2 27:6 5:4 18:9 9:9 2:3 33:1
+base	4745009944.jpg	2	action_role	0:2 4:21 2:9 32:15
+base	4747501990.jpg	1	action_role	0:28 40:47 119:47 87:22 28:12 109:10 166:1
+added	4747501990.jpg	4	action_role	0:2 4:37 2:6 45:14
+added	4749074780.jpg	1	spatial_role	0:2 59:39 38:4 50:9 42:8 2:36 98:1
+added	475073313.jpg	3	action_role	0:2 40:21 19:21 2:17 61:1
+added	4751650255.jpg	2	spatial_role	0:2 47:11 37:10 29:9 2:26 58:1
+base	4754077178.jpg	5	action_role	0:2 43:16 26:17 2:24 59:1
+base	4756001265.jpg	1	spatial_role	^24:2 59:19 44:13 52:1 1:43 78:1
+base	4756096575.jpg	5	spatial_role	^27:2 29:19 14:13 7:8 3:1 1:5 48:1
+base	4757246740.jpg	2	spatial_role	0:56 74:5 60:14 56:4 79:44
+base	4758348295.jpg	4	spatial_role	0:3 44:4 17:4 29:14 21:8 2:15 48:1
+base	4758458155.jpg	1	action_role	0:66 128:38 98:30 66:32 166:1
+base	4758576771.jpg	2	action_role	^15:2 37:7 5:30 39:23
+base	4758576771.jpg	5	action_role	^10:1 41:5 10:30 11:1 1:9 46:10
+added	4759106610.jpg	1	action_role	0:2 85:33 36:49 2:34 118:9
+added	4759106610.jpg	3	action_role	0:2 47:12 32:15 2:30 59:14
+added	4759106610.jpg	4	action_role	0:2 25:11 6:19 2:4 36:17
+added	4759106610.jpg	5	action_role	^18:2 20:12 10:8 21:1 1:9 32:10
+base	4760372043.jpg	5	spatial_role	0:2 37:8 22:15 2:20 45:1
+base	4762365885.jpg	2	action_role	0:4 54:19 15:39 4:11 73:1
+base	4762649269.jpg	1	spatial_role	0:59 125:10 69:56 59:10 135:1
+base	4764102456.jpg	3	action_role	0:2 45:19 25:20 2:23 64:1
+added	476477265.jpg	3	spatial_role	0:2 52:6 37:15 2:35 58:1
+base	4767434218.jpg	3	spatial_role	0:2 52:12 5:4 34:18 2:4 9:24 64:1
+added	4768359807.jpg	5	action_role	0:2 19:12 6:13 2:4 31:15
+base	4769459188.jpg	1	action_role	0:6 28:44 6:30 80:93
+base	4770745669.jpg	2	spatial_role	^18:1 46:33 20:4 33:12 57:2 24:9 2:18 79:1
+base	4771247095.jpg	1	spatial_role	0:2 70:8 28:4 56:14 2:27 32:23 78:1
+base	4771247095.jpg	5	spatial_role	0:2 31:4 5:4 17:14 9:8 2:3 35:1
+added	4772268645.jpg	3	action_role	0:6 39:17 6:33 56:22
+added	4776818689.jpg	1	action_role	0:2 4:4 71:40 2:69 115:53
+base	4778593226.jpg	3	spatial_role	^45:2 47:10 32:13 9:1 1:31 57:1
+base	4779910502.jpg	1	spatial_role	0:2 38:21 18:20 2:16 59:33
+base	4781123502.jpg	4	spatial_role	0:2 41:8 26:15 2:9 18:9 11:6 49:1
+base	47820985.jpg	3	spatial_role	0:2 31:26 16:15 8:9 2:5 57:1
+base	4782269293.jpg	1	action_role	0:1 53:14 37:16 1:36 67:53
+base	4782619449.jpg	1	spatial_role	0:68 103:5 74:29 68:6 108:14
+base	4783260890.jpg	3	action_role	0:2 19:6 6:13 21:19
+base	4784479869.jpg	2	action_role	0:11 69:11 19:50 11:8 80:12
+base	4784816870.jpg	4	spatial_role	0:2 27:10 5:4 18:9 9:9 2:3 37:1
+base	47871819.jpg	2	action_role	^37:1 42:28 23:18 ^0:2 2:21 70:1
+base	4788709442.jpg	1	spatial_role	^10:1 45:12 1:13 19:25 14:5 56:27
+added	4788709442.jpg	3	spatial_role	0:2 45:24 7:4 31:14 2:6 11:19 69:1
+base	4789374589.jpg	2	action_role	^25:2 43:23 14:28 1:13 66:1
+base	4789374589.jpg	4	action_role	^55:2 57:3 40:15 12:4 4:36 60:1
+base	4789374589.jpg	5	spatial_role	0:1 19:31 5:14 1:4 50:1
+base	4791890474.jpg	2	spatial_role	^20:1 47:12 1:13 15:18 14:2 58:38 33:12 96:1
+base	4791890474.jpg	5	spatial_role	0:3 38:3 11:3 23:15 3:8 14:9 41:16
+added	4794460787.jpg	4	spatial_role	0:2 33:20 13:4 24:9 2:12 17:6 53:1
+added	4794461173.jpg	1	action_role	^22:1 34:6 11:22 ^0:1 1:10 40:19
+base	4795241726.jpg	2	spatial_role	0:2 52:5 28:4 39:13 2:27 32:6 57:1
+base	4795292403.jpg	5	action_role	^14:1 15:25 5:9 0:5 40:1
+base	4796732957.jpg	3	spatial_role	0:2 53:18 38:15 31:8 2:28 71:1
+added	4796742329.jpg	2	spatial_role	0:2 80:9 65:15 2:4 14:22 64:2 6:8 37:27 89:1
+added	4797991515.jpg	4	action_role	^12:1 27:10 4:22 66:1 1:3 37:43
+added	4797991515.jpg	5	action_role	0:2 39:6 6:33 2:4 45:8
+base	4801369809.jpg	1	spatial_role	0:2 59:12 34:4 45:14 2:33 38:6 71:1
+base	4801849846.jpg	3	spatial_role	^22:1 48:20 5:4 35:12 ^0:2 2:4 9:25 68:1
+base	480505313.jpg	4	spatial_role	^24:2 48:8 33:13 7:1 1:32 56:1
+base	4805560739.jpg	2	spatial_role	0:2 69:18 54:15 46:9 2:11 29:2 14:30 87:1
+base	4805567702.jpg	3	action_role	0:2 54:39 22:32 2:20 93:41
+base	4806158094.jpg	1	spatial_role	0:2 41:13 26:15 2:24 54:1
+base	4806158094.jpg	3	spatial_role	0:2 39:8 24:15 2:22 47:1
+base	480653124.jpg	3	spatial_role	^32:2 34:21 19:13 27:1 1:5 12:8 6:5 55:1
+base	4807594495.jpg	1	spatial_role	0:2 58:11 17:4 44:14 2:16 21:22 69:1
+base	4808255993.jpg	2	spatial_role	0:2 58:11 43:15 2:41 69:1
+base	4808904644.jpg	2	spatial_role	0:2 33:14 7:4 19:14 11:8 2:5 47:1
+base	4809864612.jpg	1	spatial_role	^38:2 40:8 25:13 15:1 1:3 18:8 4:13 48:1
+base	4810076865.jpg	1	spatial_role	^39:2 41:33 26:14 1:25 74:1
+base	4811269979.jpg	2	spatial_role	0:4 46:27 5:4 30:16 4:2 9:20 73:1
+base	4811270159.jpg	4	spatial_role	^35:2 37:11 22:14 1:21 48:1
+base	4811585142.jpg	4	action_role	0:2 32:14 20:12 2:18 46:1
+added	4811861915.jpg	1	spatial_role	0:2 60:10 7:4 46:14 2:6 11:34 70:1
+base	4811895630.jpg	1	spatial_role	0:2 81:24 66:15 45:19 9:2 2:30 64:3 32:10 105:1
+base	4812310213.jpg	1	spatial_role	0:2 43:20 33:10 25:9 2:22 63:1
+base	4813619552.jpg	1	spatial_role	0:1 67:23 44:23 1:43 90:18
+base	4814584955.jpg	1	action_role	^14:1 44:7 14:29 60:1 1:13 51:19
+added	4818381346.jpg	2	action_role	0:2 28:5 6:22 2:4 33:64
+base	4818426478.jpg	4	spatial_role	0:2 38:10 24:14 2:22 48:16
+base	4820830153.jpg	3	spatial_role	0:2 42:5 27:16 21:7 2:17 47:1
+base	4820986969.jpg	3	spatial_role	0:2 43:32 5:4 29:14 2:4 9:19 75:1
+base	4821054372.jpg	2	action_role	0:2 10:5 35:19 2:32 58:16
+base	4821121646.jpg	4	spatial_role	0:1 34:9 20:14 1:19 43:1
+added	4822404949.jpg	1	action_role	0:2 53:12 6:47 2:4 65:23
+base	4822495419.jpg	3	spatial_role	^7:2 59:10 44:13 36:9 ^0:1 1:34 69:1
+added	4822495419.jpg	4	spatial_role	0:2 48:18 5:4 34:14 2:4 9:24 66:1
+base	4823178827.jpg	2	spatial_role	0:19 51:27 38:13 31:8 19:11 78:1
+base	4824252063.jpg	2	spatial_role	0:2 68:9 41:4 54:14 45:9 2:39 77:1
+base	4824548067.jpg	1	action_role	0:8 49:34 13:36 8:5 83:1
+base	4824738139.jpg	5	spatial_role	0:2 29:9 11:18 2:9 38:1
+base	4824883554.jpg	4	spatial_role	0:2 29:10 14:15 6:9 2:3 39:1
+base	4826295152.jpg	1	spatial_role	^30:2 32:4 17:13 40:2 2:15 36:46
+base	4826810171.jpg	4	action_role	^21:1 22:11 9:12 ^0:2 2:7 33:22
+base	4827151208.jpg	3	action_role	0:2 44:21 25:19 2:23 65:1
+base	4827151208.jpg	4	action_role	0:2 31:28 19:12 2:17 59:1
+base	4828071602.jpg	4	spatial_role	0:1 28:13 14:14 1:13 41:1
+base	4828143860.jpg	3	action_role	^13:1 14:14 6:7 28:2 2:4 28:45
+added	4828415127.jpg	5	spatial_role	0:2 47:5 20:4 33:14 2:19 24:8 52:1
+added	482882307.jpg	3	spatial_role	^26:1 27:22 15:11 ^0:2 2:13 49:1
+base	4829026306.jpg	4	spatial_role	^35:2 37:10 22:13 15:1 1:3 14:9 4:9 47:1
+base	4830165439.jpg	2	spatial_role	^48:2 50:6 35:14 1:34 56:1
+base	4830292666.jpg	4	spatial_role	0:2 39:14 13:4 25:15 18:7 2:11 53:1
+base	4833270517.jpg	2	action_role	0:10 43:5 15:28 10:5 48:30
+base	4834218911.jpg	5	spatial_role	45:14 7:4 33:12 ^0:2 2:6 11:21 59:1
+base	4835656519.jpg	4	spatial_role	39:10 26:13 3:1 1:25 49:1
+base	4835689161.jpg	2	spatial_role	0:53 66:3 56:10 53:3 69:1
+added	4838314321.jpg	2	action_role	^28:2 30:6 8:20 31:1 1:7 36:47
+base	4838314321.jpg	3	action_role	0:2 4:31 2:6 39:31
+base	483925806.jpg	3	spatial_role	^46:2 48:11 33:13 16:1 1:32 59:1
+added	4840867184.jpg	1	action_role	0:2 63:27 48:15 2:46 90:12
+base	4844407687.jpg	4	action_role	0:2 24:15 7:17 2:5 39:1
+base	4846961687.jpg	3	spatial_role	^9:1 52:17 38:13 56:2 2:36 69:1
+base	4846961687.jpg	4	spatial_role	0:2 31:21 16:17 10:7 2:5 52:1
+base	4847415790.jpg	3	spatial_role	0:2 59:18 32:4 45:14 2:12 36:12 17:15 77:19
+base	4847577630.jpg	4	spatial_role	^53:2 55:3 28:4 41:13 1:6 32:9 7:21 58:1
+base	484814224.jpg	4	action_role	^23:2 25:12 15:9 1:14 37:20
+added	4851047049.jpg	2	action_role	0:2 60:26 30:30 2:28 86:13
+added	4851047049.jpg	3	action_role	0:2 42:6 6:36 44:38
+added	4851249911.jpg	2	action_role	0:2 60:4 8:52 2:6 64:31
+added	4851249911.jpg	3	action_role	^10:1 48:9 6:41 36:1 1:5 57:26
+base	4851512952.jpg	3	spatial_role	0:2 53:12 14:4 39:14 2:13 18:20 65:1
+base	4851552952.jpg	5	action_role	0:2 30:19 8:22 2:6 49:1
+added	4851553712.jpg	5	action_role	0:2 22:4 8:14 2:6 26:23
+added	485184060.jpg	4	action_role	^2:1 3:26 6:1 1:5 33:18
+base	4852825505.jpg	1	spatial_role	0:2 47:22 32:15 2:30 69:73
+base	4852825505.jpg	2	spatial_role	35:1 33:34 19:13 27:1 1:3 12:8 4:7 67:1
+base	485312202.jpg	4	spatial_role	0:2 37:4 5:4 28:9 2:4 9:18 41:1
+base	485341861.jpg	1	spatial_role	^34:2 36:42 21:13 41:2 2:4 13:9 6:6 78:1
+base	4853819204.jpg	3	spatial_role	0:2 55:3 13:4 41:14 2:12 17:23 58:1
+base	4854666133.jpg	2	action_role	0:2 54:85 39:15 2:37 139:1
+added	4854810336.jpg	3	action_role	0:2 42:6 6:36 44:21
+base	4855045103.jpg	1	spatial_role	0:2 64:16 49:15 2:47 80:1
+added	4855463348.jpg	2	action_role	0:2 65:9 32:33 2:30 74:21
+base	4857090523.jpg	3	spatial_role	^50:1 51:9 25:4 38:12 ^0:2 29:9 2:23
+base	4858070078.jpg	4	spatial_role	^24:2 26:9 11:13 4:8 ^0:1 1:2 35:1
+base	4859002730.jpg	4	action_role	0:2 20:4 12:8 2:10 24:20
+base	4860408552.jpg	2	spatial_role	0:2 62:15 35:4 48:14 2:34 39:8 77:1
+base	4861232893.jpg	2	spatial_role	^4:1 91:9 77:13 8:1 1:76 100:1
+base	4862148055.jpg	1	spatial_role	^46:2 48:26 33:13 13:1 1:32 74:1
+base	4863999220.jpg	5	action_role	0:2 21:22 7:14 2:5 43:1
+base	4864050589.jpg	1	spatial_role	^22:1 44:13 2:10 34:9 12:22 55:43
+base	4865205856.jpg	4	action_role	^2:1 29:16 18:10 45:2 2:16 45:17
+added	4865390214.jpg	2	action_role	0:2 57:6 6:51 2:4 63:23
+base	4866182412.jpg	3	spatial_role	^33:2 35:8 25:8 ^0:1 1:24 43:1
+added	4866398248.jpg	2	spatial_role	0:2 42:8 6:4 28:14 2:5 10:17 50:1
+base	4867697780.jpg	3	spatial_role	0:2 67:34 17:4 53:14 2:16 21:31 101:1
+base	4868496157.jpg	4	spatial_role	40:18 27:13 18:2 2:25
+base	4868496157.jpg	5	spatial_role	31:17 5:4 19:12 12:2 2:4 9:9 48:1
+base	4869523413.jpg	1	spatial_role	0:64 97:5 70:27 64:6 102:89
+base	487071033.jpg	2	action_role	^16:2 18:38 7:9 3:1 1:6 56:14
+base	4871136587.jpg	3	action_role	0:21 60:6 25:35 62:15
+base	4871136587.jpg	5	action_role	0:2 23:10 9:14 2:7 33:8
+base	4871427223.jpg	4	spatial_role	0:2 56:12 41:17 35:7 2:30 68:1
+base	4871427223.jpg	5	spatial_role	0:4 45:4 16:4 29:14 20:9 2:14 49:1
+base	4871750892.jpg	3	spatial_role	0:1 65:13 40:4 52:13 43:9 2:38 78:1
+added	4872490297.jpg	3	action_role	0:2 59:4 28:31 2:26 63:8
+base	4878415659.jpg	5	action_role	0:1 40:7 26:14 1:25 47:1
+base	4878432074.jpg	1	spatial_role	0:2 79:18 31:4 65:14 2:30 35:29 97:1
+base	4878557563.jpg	1	spatial_role	0:37 86:10 47:39 37:10 96:1
+base	4879539161.jpg	2	spatial_role	0:2 54:8 39:15 2:37 62:1
+base	488030111.jpg	2	spatial_role	^58:1 83:7 69:13 85:1 1:68 90:1
+added	4881829141.jpg	4	action_role	0:2 49:22 7:42 2:5 71:1
+base	4884153815.jpg	1	spatial_role	^19:1 65:30 51:13 57:1 1:50 95:1
+base	4886651712.jpg	3	spatial_role	0:3 41:12 25:16 3:22 53:1
+base	4886651712.jpg	5	spatial_role	^18:1 33:7 19:13 ^0:2 2:17 40:1
+added	4886969953.jpg	2	spatial_role	0:3 40:26 12:4 25:15 3:10 16:8 66:1
+added	4886969953.jpg	4	spatial_role	^16:2 38:10 23:13 ^0:1 1:22 48:1
+added	4887724305.jpg	5	spatial_role	^14:1 15:24 6:8 ^0:2 2:4 39:1
+base	4888497463.jpg	1	spatial_role	^48:2 69:51 54:13 18:1 1:53 120:1
+base	4889128774.jpg	2	spatial_role	0:2 62:22 33:4 48:14 2:32 37:10 84:1
+base	4890064956.jpg	5	action_role	0:2 25:19 5:20 2:3 44:1
+base	4890379428.jpg	1	spatial_role	61:26 7:4 49:12 ^0:2 2:6 11:37 87:1
+base	48909006.jpg	1	action_role	0:84 200:20 109:91 84:25 220:5
+added	489134459.jpg	1	action_role	0:2 67:16 14:53 2:12 83:5
+base	489134459.jpg	4	action_role	0:2 29:5 8:21 2:6 34:23
+base	4892334228.jpg	5	spatial_role	0:2 50:8 35:15 27:9 2:24 58:1
+base	4893339483.jpg	1	spatial_role	0:3 72:35 56:16 3:53 107:1
+added	4893487832.jpg	2	spatial_role	^22:1 23:43 11:11 8:1 1:10 66:1
+base	4893958897.jpg	5	spatial_role	0:2 31:25 16:15 8:9 2:5 56:1
+base	4894124300.jpg	2	action_role	0:5 33:4 16:17 5:11 37:20
+added	4895924026.jpg	1	action_role	0:2 103:15 24:79 2:22 118:29
+base	4900546628.jpg	2	action_role	44:1 88:38 25:62 153:3 3:22 126:31
+base	4900546628.jpg	3	spatial_role	^20:2 22:16 7:13 15:1 1:6 38:22
+base	4900937408.jpg	1	spatial_role	0:2 40:22 31:9 2:29 62:1
+base	4901112400.jpg	5	action_role	0:2 34:5 19:15 2:17 39:1
+base	4902026887.jpg	2	action_role	0:4 42:33 26:16 4:22 75:40
+base	4902805416.jpg	2	spatial_role	^39:2 41:11 26:13 50:2 2:4 18:9 6:11 52:1
+base	4903031459.jpg	5	spatial_role	^24:2 26:5 11:13 5:1 1:10 31:1
+base	4903160129.jpg	1	spatial_role	0:2 76:8 34:4 62:14 2:33 38:23 84:1
+base	4903291011.jpg	1	spatial_role	0:41 100:10 51:49 41:10
+base	4903293024.jpg	1	action_role	^52:1 59:5 52:6 79:2 2:50 64:22
+base	4904276466.jpg	5	action_role	0:2 19:5 6:13 2:4 24:12
+base	4905040710.jpg	1	action_role	0:4 33:23 13:20 4:9 56:1
+base	4905040710.jpg	2	action_role	0:1 22:25 9:13 1:8 47:1
+base	4906044830.jpg	5	spatial_role	0:2 31:29 5:4 17:14 9:8 2:3 60:1
+base	4906688029.jpg	2	spatial_role	0:2 49:25 21:4 35:14 2:20 25:9 74:1
+added	4907832234.jpg	1	action_role	0:51 77:17 65:12 51:14 94:51
+added	4908835309.jpg	4	action_role	0:2 44:23 6:38 2:4 67:1
+base	4909077063.jpg	2	spatial_role	^25:1 64:16 50:13 30:2 42:9 2:39 80:1
+base	49102426.jpg	2	action_role	^18:2 20:37 6:12 3:1 1:5 57:1
+base	4910559956.jpg	2	action_role	0:26 68:16 39:29 26:13 84:1
+base	4911612023.jpg	2	spatial_role	0:2 88:12 45:4 74:14 2:44 49:24 100:1
+base	4911985199.jpg	4	spatial_role	^8:1 30:18 16:13 ^0:2 8:9 2:5
+added	4912348669.jpg	4	spatial_role	0:2 48:8 5:4 34:14 2:4 9:24 56:1
+base	4914411263.jpg	5	spatial_role	^19:2 21:12 11:8 ^0:1 1:10 33:1
+base	4914567687.jpg	4	spatial_role	0:2 28:5 13:15 6:8 2:3 33:1
+added	4916780082.jpg	2	action_role	0:2 73:23 44:29 2:42 96:32
+base	4917929879.jpg	3	action_role	0:2 4:32 2:21 55:52
+added	4919857185.jpg	2	action_role	0:2 42:33 21:21 2:19 75:1
+base	4921366636.jpg	3	spatial_role	0:2 56:21 7:4 42:14 2:6 11:30 77:1
+base	4922148937.jpg	3	spatial_role	0:6 47:5 28:15 21:8 2:18 52:1
+added	4922680345.jpg	3	action_role	0:2 36:7 10:26 2:8 43:18
+base	4922687043.jpg	2	spatial_role	0:1 51:25 16:4 38:13 1:16 20:17 76:1
+base	4922742734.jpg	3	spatial_role	0:2 50:10 23:4 36:14 27:9 2:21 60:1
+added	492493570.jpg	3	action_role	0:2 16:5 7:9 2:5 21:41
+base	492493570.jpg	5	action_role	0:3 32:4 22:10 3:19 36:11
+base	4926024571.jpg	5	spatial_role	^31:2 33:6 18:13 11:10 2:8 39:1
+base	4926115712.jpg	2	action_role	^21:2 9:13 1:12 27:38
+base	4926115712.jpg	3	action_role	0:2 29:26 17:12 2:15 55:1
+base	4926735881.jpg	3	action_role	0:2 47:10 13:34 2:11 57:24
+base	4928886631.jpg	4	spatial_role	^33:2 35:6 20:13 77:2 2:18 41:43
+added	4930690081.jpg	5	action_role	^8:1 15:6 8:6 16:1 1:7 21:10
+base	4931229672.jpg	1	action_role	0:2 50:5 18:32 2:16 55:1
+base	4931423774.jpg	1	action_role	0:36 58:10 47:11 36:11 68:1
+added	4932403516.jpg	2	spatial_role	0:3 49:13 5:4 34:15 3:3 9:24 62:1
+base	493272889.jpg	2	spatial_role	0:4 44:15 32:10 25:8 2:22 59:1
+base	493272889.jpg	4	spatial_role	0:2 25:17 15:10 2:13 42:1
+base	493276179.jpg	4	spatial_role	^33:2 35:5 25:8 18:8 ^0:1 1:16 40:1
+base	4933367985.jpg	5	action_role	0:2 17:6 6:11 2:4 23:23
+base	4933572022.jpg	2	action_role	0:2 50:22 27:23 2:25 72:1
+base	4933572022.jpg	5	action_role	0:2 4:29 2:5 36:1
+added	4934536380.jpg	1	action_role	0:2 58:6 25:33 2:23 64:12
+base	4934611602.jpg	4	spatial_role	^24:2 26:13 16:8 8:9 3:1 1:6
+base	4935946626.jpg	4	spatial_role	^31:2 33:13 18:13 26:1 1:3 11:8 4:6 46:1
+base	4936169836.jpg	1	spatial_role	0:1 74:9 48:4 61:13 51:10 2:46 83:1
+base	4936302238.jpg	3	spatial_role	56:1 46:18 8:4 33:12 23:2 2:7 12:20 64:1
+base	4937485860.jpg	1	action_role	^22:1 45:15 24:20 11:2 2:22 60:24
+added	4939482606.jpg	2	action_role	0:2 4:4 21:16 2:19 41:58
+base	4939912673.jpg	4	spatial_role	0:2 34:9 22:12 2:20 43:1
+base	4941360966.jpg	2	spatial_role	0:2 59:13 5:7 48:11 2:5 10:34 72:1
+base	4942012087.jpg	4	spatial_role	0:2 45:8 5:4 31:14 2:4 9:21 53:1
+base	4942654560.jpg	3	spatial_role	0:2 37:13 12:4 23:15 17:6 2:10 50:1
+base	4942654560.jpg	4	spatial_role	^31:2 33:14 18:13 13:1 1:3 11:8 4:6 47:1
+base	4943870853.jpg	2	spatial_role	^42:2 44:17 29:13 21:2 2:27 61:1
+base	4946245832.jpg	4	spatial_role	^39:1 40:9 26:13 11:1 1:25 49:1
+base	4948224114.jpg	4	spatial_role	^2:1 29:14 15:13 7:9 14:1 1:5 43:1
+base	4948224114.jpg	5	spatial_role	^10:1 29:10 16:12 8:9 ^0:1 1:6 39:1
+base	4948943251.jpg	1	spatial_role	0:2 62:25 36:4 48:14 2:35 40:7 87:1
+base	4949723702.jpg	5	action_role	0:2 24:28 7:17 2:5
+base	4950282251.jpg	3	spatial_role	0:2 28:12 13:15 6:8 2:3 40:1
+base	4951097174.jpg	3	spatial_role	^33:2 35:19 21:12 ^0:1 1:4 12:9 5:7 54:33
+base	4952298835.jpg	4	spatial_role	^35:2 37:5 22:13 40:2 2:6 15:8 8:6 42:1
+base	4957739389.jpg	2	spatial_role	0:32 88:10 42:46 32:10 98:1
+base	4958945147.jpg	4	spatial_role	0:2 47:9 10:4 33:14 2:9 14:18 56:1
+base	4960139534.jpg	1	spatial_role	0:2 85:8 43:4 71:14 2:42 47:23 93:1
+base	4961577452.jpg	1	action_role	^52:1 53:25 12:40 67:3 3:9 78:13
+base	4965437220.jpg	5	spatial_role	^31:2 33:12 18:13 26:1 1:3 11:8 4:6 45:1
+added	496608949.jpg	2	spatial_role	0:2 57:8 23:4 43:14 2:22 27:15 65:1
+base	4966261267.jpg	2	spatial_role	^17:1 44:8 30:13 ^0:3 23:8 2:19 52:1
+base	4966265765.jpg	2	action_role	0:1 29:14 12:17 1:11 43:9
+base	4967237527.jpg	1	action_role	^85:2 87:47 60:26 1:59 134:1
+added	4967237955.jpg	1	action_role	^22:1 42:9 14:27 31:2 2:12 51:16
+base	4967841904.jpg	3	action_role	0:2 4:20 2:6 28:13
+base	4968343509.jpg	5	spatial_role	0:2 28:16 13:15 6:8 2:3 44:1
+base	49695753.jpg	3	spatial_role	^42:1 43:14 29:13 23:2 2:27 57:1
+added	4970493577.jpg	3	action_role	0:1 55:13 11:44 1:10 68:14
+base	4971484184.jpg	5	spatial_role	0:2 21:8 11:10 2:9 29:1
+added	4973437002.jpg	1	spatial_role	0:2 49:12 12:37 51:43
+base	4973437002.jpg	3	action_role	0:2 18:6 6:12 20:28
+base	4973530552.jpg	3	spatial_role	0:3 45:12 35:10 3:32 57:1
+base	4973605952.jpg	3	spatial_role	0:2 42:16 26:16 2:24 58:1
+base	4973929160.jpg	3	spatial_role	^34:2 36:15 21:13 29:1 1:3 19:1 5:16 51:1
+base	4974263771.jpg	1	action_role	0:1 40:16 19:21 1:18 56:10
+added	4975172155.jpg	1	spatial_role	0:2 41:60 25:16 2:23 101:1
+base	4975221752.jpg	1	spatial_role	0:2 47:27 21:4 33:14 25:8 2:19 74:1
+added	4976246643.jpg	4	spatial_role	^35:2 37:58 22:13 7:1 1:21 95:1
+added	4978901111.jpg	2	action_role	0:3 49:11 23:26 3:20 60:33
+base	4979680901.jpg	1	spatial_role	0:2 54:17 27:4 40:14 31:9 2:25 71:1
+base	4980042533.jpg	4	action_role	^19:1 35:18 20:14 14:2 2:18 53:1
+base	4981398759.jpg	1	action_role	0:2 62:21 52:10 2:50 83:15
+added	4981398759.jpg	3	action_role	0:2 37:12 6:31 45:13
+base	4981441948.jpg	3	action_role	0:4 34:25 14:20 4:10 59:1
+base	4984550402.jpg	4	spatial_role	^47:1 50:14 29:5 42:7 ^0:1 1:4 34:8 5:24 64:1
+base	4986354808.jpg	1	action_role	0:2 31:21 21:10 2:19 52:23
+base	5006952535.jpg	1	spatial_role	0:2 64:12 42:4 55:9 46:9 2:40 76:1
+base	5009013963.jpg	1	action_role	0:62 90:12 73:17 62:11
+added	5009013963.jpg	2	action_role	^5:1 60:18 34:25 ^0:2 2:32 78:1
+base	5009047021.jpg	4	action_role	^5:1 53:15 32:20 26:2 2:30 68:1
+added	5016198622.jpg	3	action_role	0:2 52:6 6:46 2:4 58:21
+base	50162920.jpg	4	action_role	0:2 42:11 8:34 2:6 53:18
+base	503357436.jpg	1	action_role	0:2 52:13 25:27 2:23 65:48
+added	503357436.jpg	4	action_role	0:2 33:7 11:22 2:9 40:16
+base	5045035726.jpg	2	action_role	0:20 66:17 38:28 20:18 83:1
+added	5045035726.jpg	3	action_role	0:2 40:4 26:14 2:24 44:33
+base	5049383578.jpg	1	action_role	^20:2 104:37 48:54 87:8 8:40 141:16
+base	5049383578.jpg	4	action_role	0:2 56:15 19:37 2:17 71:11
+added	5054184499.jpg	1	spatial_role	0:38 39:34 32:2 92:50 73:18 142:1
+base	5054184499.jpg	3	spatial_role	0:2 48:22 38:10 2:36 70:1
+base	506343925.jpg	1	spatial_role	^19:1 60:23 17:4 47:12 ^0:2 2:16 21:25 83:1
+added	5067768316.jpg	3	spatial_role	0:2 64:8 37:4 50:14 2:36 41:8 72:1
+base	507596434.jpg	3	spatial_role	0:2 43:7 22:4 34:9 2:21 26:7 50:1
+added	508958120.jpg	2	action_role	0:2 42:23 10:32 2:8 65:1
+added	5091237679.jpg	2	spatial_role	0:2 59:21 24:4 45:14 2:23 28:16 80:1
+base	5092327821.jpg	2	action_role	0:28 94:29 89:5 28:61 123:13
+added	5093235185.jpg	1	action_role	0:23 48:25 23:26 189:31 142:26 78:25 168:25 121:21 73:5 103:13 220:1
+base	509987636.jpg	5	spatial_role	^1:1 32:6 18:13 11:8 ^0:1 1:9 38:1
+added	510046396.jpg	4	spatial_role	0:2 40:14 8:4 26:14 2:7 12:13 54:1
+added	5104045.jpg	3	spatial_role	0:2 29:33 8:4 21:8 12:9 2:6 62:1
+added	510531976.jpg	1	action_role	0:2 39:6 6:33 2:4 45:42
+added	510531976.jpg	2	spatial_role	0:2 71:13 26:4 57:14 2:25 30:26 84:1
+base	51146227.jpg	2	spatial_role	0:4 43:8 15:4 27:16 19:8 4:11 51:1
+base	5114891455.jpg	5	spatial_role	^16:1 43:13 34:8 0:34
+base	512520703.jpg	3	spatial_role	^47:2 49:14 34:13 33:1 1:33
+base	5133656004.jpg	5	action_role	^19:2 21:7 7:12 17:1 1:6 28:1
+base	513382879.jpg	2	spatial_role	0:60 33:7 66:15 60:6 88:1
+base	513382879.jpg	3	action_role	0:1 47:13 6:41 1:5 60:26
+added	513382879.jpg	4	action_role	0:2 50:12 6:44 2:4 62:17
+base	5135010022.jpg	2	action_role	0:19 90:30 67:23 19:48 120:1
+base	514036362.jpg	5	spatial_role	^25:2 27:11 12:13 ^0:1 1:11 38:1
+base	5144840876.jpg	1	spatial_role	0:54 93:10 64:29 54:10 103:1
+added	5148650470.jpg	1	action_role	0:2 89:6 24:65 2:22 95:21
+base	515684832.jpg	1	action_role	0:2 90:10 58:32 2:56 100:1
+added	515702827.jpg	2	spatial_role	0:2 39:5 23:16 2:21 44:20
+base	515797344.jpg	2	spatial_role	^21:2 49:31 34:13 25:1 1:33 80:1
+base	516201581.jpg	1	spatial_role	^15:1 41:27 14:5 28:12 20:1 1:5 19:9 6:8 68:1
+base	516394876.jpg	3	spatial_role	^28:1 29:24 15:13 7:9 0:6 53:1
+base	516771358.jpg	3	spatial_role	^42:2 44:12 29:13 37:1 1:3 23:7 4:18 56:1
+base	5171029614.jpg	4	spatial_role	0:2 49:15 21:4 35:14 2:20 25:9 64:1
+base	5196783191.jpg	1	action_role	0:2 39:13 15:24 2:13 52:68
+added	5217022503.jpg	3	action_role	^29:1 43:39 12:30 84:1 1:11 82:6
+base	521819800.jpg	1	spatial_role	0:2 75:14 49:4 61:15 54:7 2:47 89:1
+base	5230968.jpg	3	spatial_role	0:2 43:10 13:2 29:14 2:10 15:17 55:8
+base	5235783452.jpg	1	action_role	0:53 141:19 64:77 53:11 160:1
+added	5241628958.jpg	1	action_role	0:2 107:6 6:101 2:4 113:33
+added	5243694558.jpg	3	action_role	^27:2 29:34 15:13 1:14 63:20
+added	5243694558.jpg	4	action_role	^23:2 25:12 15:9 1:14 37:24
+base	526746449.jpg	1	action_role	0:2 62:3 40:22 2:38 65:1
+added	526955751.jpg	1	action_role	0:1 57:8 8:49 1:7 65:24
+base	5279140646.jpg	2	action_role	0:2 4:34 2:6 42:41
+base	5293561334.jpg	3	spatial_role	0:2 35:38 20:15 13:8 2:10 73:1
+base	530454257.jpg	4	action_role	^21:2 23:30 9:12 25:1 1:8 53:1
+base	530454257.jpg	5	action_role	0:2 23:23 11:12 2:9 46:1
+added	5304817530.jpg	1	action_role	0:12 95:14 42:53 12:30 109:1
+base	530888330.jpg	3	spatial_role	^14:1 31:17 17:13 0:17
+base	531124063.jpg	4	action_role	0:10 60:8 32:28 10:22 68:1
+base	531347711.jpg	2	action_role	0:2 14:11 6:8 2:4 25:36
+added	531347711.jpg	4	action_role	0:2 19:11 6:13 2:4 30:13
+added	5316470320.jpg	1	action_role	0:2 95:6 14:81 2:12 101:60
+base	5321755236.jpg	3	spatial_role	0:2 39:15 13:4 25:14 2:12 17:7 54:1
+added	532457586.jpg	2	action_role	0:2 93:13 18:75 2:16 106:1
+added	532457586.jpg	5	spatial_role	0:2 49:13 7:42 2:5 62:1
+added	533507406.jpg	1	action_role	0:2 35:4 12:23 2:10 39:62
+base	533854547.jpg	2	spatial_role	^22:2 43:14 28:13 36:1 1:27 57:1
+base	5338988058.jpg	1	spatial_role	0:116 155:5 120:35 116:4 160:1
+base	534056823.jpg	3	spatial_role	^15:1 54:5 40:13 ^0:1 1:39 59:1
+added	534570169.jpg	3	spatial_role	0:2 69:11 17:4 55:14 2:16 21:33 80:1
+base	53499099.jpg	4	spatial_role	0:1 31:18 17:14 8:10 2:6 49:1
+base	5352303362.jpg	2	spatial_role	^38:1 39:8 29:9 2:27 45:15
+base	5352741450.jpg	5	action_role	0:1 28:8 8:20 1:7 36:16
+base	535313948.jpg	4	action_role	0:19 102:14 29:73 106:11
+base	5356236664.jpg	1	action_role	0:46 81:13 53:28 46:7 94:51
+base	536721406.jpg	1	action_role	0:3 39:4 22:17 3:19 43:24
+added	536721406.jpg	2	action_role	0:2 27:13 18:9 2:16 40:17
+base	536721406.jpg	5	action_role	0:2 15:24 5:10 2:3 39:1
+base	5380554509.jpg	1	action_role	^27:2 82:4 71:9 24:1 1:16 38:2 18:52 86:1
+base	5380554509.jpg	3	action_role	0:21 42:27 27:15 21:6 69:1
+base	5380554509.jpg	5	action_role	^33:2 35:4 24:9 0:24
+base	5381657104.jpg	2	action_role	0:52 67:5 58:9 52:6 72:1
+base	5386097747.jpg	2	action_role	0:20 70:18 25:45 20:5 88:1
+added	539493431.jpg	1	spatial_role	^19:2 47:10 7:4 33:12 28:1 1:7 11:21 57:1
+base	540338917.jpg	1	spatial_role	0:2 53:21 26:4 39:15 31:8 2:24 74:1
+base	540338917.jpg	2	spatial_role	0:2 47:21 32:16 25:8 2:21 68:1
+added	5405213054.jpg	1	action_role	0:14 87:19 35:52 14:21 106:30
+base	5406927495.jpg	3	spatial_role	^39:2 41:15 4:4 27:12 14:1 1:4 8:18 56:1
+base	541046380.jpg	3	spatial_role	0:1 30:24 16:14 1:15 54:1
+base	542605701.jpg	1	action_role	0:21 119:26 46:73 21:25 145:67
+base	542605701.jpg	2	action_role	0:2 51:12 6:45 59:48
+added	543102698.jpg	1	action_role	0:9 72:5 13:59 9:4 77:26
+base	543291644.jpg	4	spatial_role	0:2 51:4 36:15 2:34 55:1
+base	5446138396.jpg	4	spatial_role	^44:1 45:9 36:8 19:1 1:35 54:1
+added	5453806694.jpg	2	action_role	^72:2 74:31 58:14 39:6 6:52 105:1
+base	5468029953.jpg	5	action_role	^42:2 44:10 16:26 24:1 1:15 54:1
+base	5488532211.jpg	5	action_role	0:2 24:7 13:11 2:11 31:1
+base	5500695312.jpg	3	action_role	0:2 69:11 23:46 2:21 80:1
+added	5501819854.jpg	3	spatial_role	0:2 58:8 17:4 44:14 2:16 21:22 66:1
+base	5518762299.jpg	3	action_role	^22:1 47:13 12:34 25:2 2:10 60:8
+added	5523001543.jpg	4	action_role	^17:2 52:5 31:20 1:30 57:15
+base	5526034.jpg	3	spatial_role	^31:2 33:5 24:7 16:9 18:1 1:14 38:1
+added	5533686373.jpg	1	spatial_role	0:1 73:17 24:4 60:13 1:24 28:31 90:1
+base	5542771977.jpg	1	action_role	^14:1 95:10 12:82 28:2 2:10 105:34
+base	5542771977.jpg	2	action_role	0:2 79:9 6:73 2:4 88:9
+base	55442802.jpg	1	action_role	0:7 14:32 55:27 46:10 7:6 82:1
+base	55442802.jpg	2	spatial_role	^36:1 67:10 53:13 ^0:2 2:51 77:1
+base	5547783051.jpg	1	action_role	102:1 41:29 31:9 42:1 1:30 70:132
+base	5547783051.jpg	2	action_role	0:40 77:39 35:37 116:1
+base	555014891.jpg	3	spatial_role	0:2 42:20 5:4 28:14 2:4 9:18 62:1
+base	5561301943.jpg	1	spatial_role	^24:1 84:20 63:4 76:7 9:2 67:9 2:61 104:1
+base	5561301943.jpg	4	spatial_role	0:2 29:16 19:10 11:9 2:8 45:1
+base	5563345549.jpg	3	action_role	0:16 45:23 33:12 68:10 15:17 78:1
+base	5585791618.jpg	4	spatial_role	0:2 31:13 16:15 2:14 44:1
+base	5609573810.jpg	3	spatial_role	^20:2 50:15 35:13 32:1 1:34 65:1
+base	5615652514.jpg	1	spatial_role	0:19 49:11 30:19 19:11 60:53
+base	5615711650.jpg	5	spatial_role	^11:1 32:10 18:13 26:1 1:17 42:1
+added	562928217.jpg	4	action_role	0:9 42:18 27:15 9:18 60:1
+base	563508330.jpg	2	action_role	0:32 85:4 44:41 32:12 89:1
+base	5651347663.jpg	1	action_role	0:47 109:25 89:20 47:42 134:40
+base	5651347663.jpg	2	action_role	0:99 131:37 114:17 99:15 168:1
+base	5651347663.jpg	3	action_role	0:52 123:38 97:26 52:45 161:1
+base	5654749179.jpg	5	spatial_role	^34:2 36:17 21:13 14:1 1:3 13:9 4:8 53:1
+base	5658123607.jpg	1	action_role	0:62 83:16 72:11 62:10 99:91
+added	568765229.jpg	3	spatial_role	0:1 32:41 18:14 1:17 73:1
+base	5687832945.jpg	1	action_role	0:13 129:11 23:106 13:10 140:44
+base	5687832945.jpg	3	action_role	^12:1 36:25 6:29 0:6 61:35
+added	5687833791.jpg	1	spatial_role	0:1 70:19 23:4 57:13 1:23 27:29 89:1
+added	5703140155.jpg	4	action_role	0:2 47:5 6:41 2:4 52:39
+added	5706454140.jpg	1	action_role	0:2 60:20 30:30 2:28 80:97
+base	5706454140.jpg	2	action_role	0:44 69:10 62:7 44:18 79:41
+added	5706454140.jpg	3	action_role	0:2 33:18 9:24 2:7 51:53
+base	5712096379.jpg	3	spatial_role	0:2 45:10 23:4 36:9 27:9 2:21 55:1
+base	572135297.jpg	1	spatial_role	0:2 72:23 57:15 50:8 2:47 95:1
+added	573385626.jpg	4	spatial_role	0:2 35:6 6:29 37:38
+base	5738816035.jpg	4	action_role	0:7 72:16 23:49 7:16 88:1
+added	5750611277.jpg	2	action_role	0:2 44:23 28:16 2:26 67:17
+base	5753038227.jpg	1	action_role	0:2 48:6 32:16 2:30 54:59
+base	5759427006.jpg	4	action_role	^11:1 38:5 28:9 16:2 2:26 43:5
+base	5761877589.jpg	3	action_role	0:2 32:3 5:27 2:3 35:1
+base	5766437977.jpg	5	action_role	0:1 31:13 13:18 1:12 44:1
+base	5779172980.jpg	1	spatial_role	0:63 106:12 76:30 63:13 118:8
+added	5788678128.jpg	3	spatial_role	^47:2 49:36 22:4 35:13 1:22 26:8 85:1
+base	5790434381.jpg	3	spatial_role	0:2 58:46 40:18 2:38 104:1
+base	58046927.jpg	2	action_role	0:2 44:22 5:39 2:3 66:1
+added	5821129557.jpg	1	action_role	0:2 123:19 7:116 2:5 142:1
+added	5823012892.jpg	1	action_role	0:9 92:5 13:79 9:4 97:23
+base	5826678076.jpg	5	action_role	0:2 36:32 14:22 2:12 68:1
+added	583087629.jpg	1	spatial_role	0:2 49:11 6:4 35:14 2:5 10:24 60:1
+base	583090328.jpg	3	spatial_role	0:2 31:19 16:15 2:14 50:1
+base	583090328.jpg	4	spatial_role	^18:2 43:5 28:13 3:1 1:27 48:1
+base	5831085623.jpg	1	action_role	0:2 84:4 68:16 2:66 88:18
+base	5831085623.jpg	2	action_role	0:2 43:10 30:13 2:28 53:28
+base	5831085623.jpg	3	action_role	0:2 43:5 6:37 2:4 48:22
+base	5836131322.jpg	1	action_role	0:61 132:10 106:26 61:45 142:1
+base	58867718.jpg	1	spatial_role	0:1 40:20 31:9 22:10 2:20 60:1
+base	5888746167.jpg	1	action_role	0:30 61:40 47:14 30:17 101:62
+base	5893495086.jpg	2	action_role	54:21 38:16 0:38 75:1
+base	5894545772.jpg	5	spatial_role	^4:1 26:29 12:13 ^0:2 2:10 55:1
+base	5897843552.jpg	4	spatial_role	0:1 35:13 21:14 1:20
+added	5901845159.jpg	3	action_role	0:2 59:13 26:33 2:24 72:8
+base	5901845159.jpg	4	action_role	0:2 28:23 11:17 2:9 51:1
+added	5902372520.jpg	3	action_role	0:2 22:12 8:14 2:6 34:12
+added	5914789066.jpg	2	action_role	0:2 63:8 35:28 2:33 71:25
+base	5921176217.jpg	1	action_role	^18:2 118:26 42:75 1:41 144:28
+added	5922747284.jpg	3	action_role	0:2 4:35 2:6 43:46
+base	5922747284.jpg	4	spatial_role	0:2 57:4 41:16 2:39 61:1
+base	5929073261.jpg	1	action_role	0:74 125:40 96:29 74:22 165:1
+base	5957177594.jpg	1	action_role	0:2 85:4 55:30 2:53 89:12
+base	5968876205.jpg	1	action_role	0:2 71:49 50:21 2:48 120:114
+added	5971653128.jpg	3	action_role	0:2 61:13 10:51 2:8 74:29
+added	599366440.jpg	1	action_role	0:3 36:9 22:14 3:19 45:41
+base	6011146197.jpg	5	action_role	0:1 22:27 11:11 1:10 49:1
+base	60347149.jpg	1	spatial_role	0:95 186:5 99:87 95:4 191:1
+base	6039211337.jpg	3	spatial_role	0:28 71:5 32:39 28:4 76:1
+base	6039213023.jpg	5	spatial_role	0:2 28:18 13:15 2:11 46:1
+base	6041156608.jpg	3	action_role	0:1 57:18 9:48 1:8 75:6
+base	6044445148.jpg	3	spatial_role	0:2 59:5 44:15 2:42 64:1
+base	605691297.jpg	4	spatial_role	0:2 65:13 5:4 51:14 2:4 9:41 78:1
+base	6065938960.jpg	1	spatial_role	0:109 207:5 115:92 109:6 212:10
+base	6068386039.jpg	5	spatial_role	^26:2 28:10 19:7 20:2 2:17 38:1
+base	6072179885.jpg	2	spatial_role	0:2 71:23 56:15 2:54 94:1
+added	6141144133.jpg	1	action_role	0:8 77:25 28:49 8:20 102:31
+base	6154676236.jpg	2	action_role	0:2 61:22 39:22 2:37 83:1
+added	6158752589.jpg	2	spatial_role	0:2 71:8 21:4 57:14 2:20 25:31 79:1
+base	6160193920.jpg	1	action_role	0:2 69:12 49:20 2:47 81:30
+base	6161755456.jpg	3	action_role	^13:1 41:10 19:21 27:4 4:15 51:8
+added	6166659366.jpg	1	spatial_role	0:2 55:8 18:4 41:14 2:17 22:18 63:1
+base	6179362236.jpg	3	action_role	0:2 41:9 11:30 2:9 50:1
+base	618771382.jpg	5	spatial_role	^7:1 23:18 9:13 17:1 1:8
+base	6188752802.jpg	1	action_role	^21:1 77:31 35:41 144:2 2:33 108:69
+base	6191612418.jpg	3	action_role	^23:2 59:27 24:33 83:1 1:23 86:1
+base	6201072279.jpg	1	action_role	^5:1 30:31 8:21 61:2 2:6 61:70
+base	6201295346.jpg	2	action_role	0:2 48:27 30:18 2:28 75:43
+base	6204719881.jpg	1	action_role	0:21 201:29 60:141 21:39 230:9
+base	6214447.jpg	1	action_role	0:48 80:27 58:22 48:10 107:1
+added	6214447.jpg	5	action_role	0:2 29:6 6:23 31:19
+base	6215043582.jpg	1	action_role	0:15 29:16 20:9 58:15 45:14 16:5 74:43
+added	6221812098.jpg	5	action_role	^11:1 25:6 9:15 16:1 1:8 31:8
+base	6221946312.jpg	2	action_role	0:1 65:28 34:31 1:33 93:1
+base	6228224680.jpg	1	spatial_role	0:2 75:4 66:9 2:64 79:1
+added	6234683720.jpg	2	action_role	0:2 62:22 10:52 2:8 84:9
+base	6250563782.jpg	1	action_role	0:47 91:8 53:38 47:6 99:16
+base	6250563782.jpg	2	action_role	0:49 85:8 55:30 49:6 93:4
+added	6283492657.jpg	4	spatial_role	0:2 44:8 29:15 2:27 52:1
+added	6296537344.jpg	3	action_role	^27:1 58:13 26:31 45:2 2:24 71:9
+base	6307281128.jpg	3	action_role	0:2 17:22 6:11 2:4 39:32
+base	6307281128.jpg	4	action_role	0:2 27:34 13:14 2:11 61:1
+base	6307540579.jpg	2	action_role	0:15 28:28 15:13 56:27
+added	63108800.jpg	2	action_role	0:11 43:9 35:8 11:24 52:26
+base	6314474316.jpg	1	action_role	0:72 126:14 89:37 72:17 140:1
+base	6315045481.jpg	3	spatial_role	^30:2 56:12 15:40 1:14 68:25
+base	6318408733.jpg	4	action_role	^2:1 41:12 16:24 25:2 2:14 53:6
+base	6320911874.jpg	2	spatial_role	0:2 52:21 20:4 38:14 2:19 24:13 73:1
+base	6331630561.jpg	1	action_role	^2:1 44:10 14:29 24:1 1:13 54:26
+added	6332384430.jpg	1	action_role	0:2 143:6 31:112 2:29 149:29
+base	6342144735.jpg	1	action_role	0:54 99:7 62:37 54:8 106:54
+base	6342144735.jpg	3	action_role	0:2 19:6 7:12 2:5 25:31
+added	6353804827.jpg	2	action_role	0:2 51:12 14:37 2:12 63:8
+base	6376516937.jpg	5	action_role	^28:2 30:12 19:9 6:2 2:17 42:19
+added	6376797975.jpg	1	spatial_role	0:2 53:4 13:4 44:9 2:12 17:26 57:1
+base	638855308.jpg	2	spatial_role	0:2 45:21 19:4 31:14 23:8 2:17 66:1
+base	640290673.jpg	4	action_role	0:2 18:41 8:10 2:6 59:8
+base	640290739.jpg	1	action_role	0:2 22:33 8:14 2:6 55:34
+base	6462908751.jpg	2	action_role	0:31 77:5 36:41 31:5 82:68
+base	64748723.jpg	4	spatial_role	0:3 49:28 33:15 25:9 2:22 77:1
+base	6526219567.jpg	1	spatial_role	^32:2 34:23 19:13 12:1 1:3 11:9 4:6 57:52
+added	65298461.jpg	4	action_role	0:2 45:17 5:40 2:3 62:1
+added	6536482681.jpg	1	action_role	0:2 59:31 31:28 2:29 90:19
+base	6553168529.jpg	1	action_role	0:2 35:39 26:9 2:24 74:48
+added	6556863679.jpg	3	action_role	0:2 23:11 14:9 2:12 34:20
+base	6575692515.jpg	2	action_role	0:1 74:14 14:60 1:13 88:9
+added	65757777.jpg	5	action_role	0:2 4:34 2:6 42:16
+base	6578870925.jpg	2	action_role	0:1 58:17 15:43 1:14 75:10
+added	6578870925.jpg	3	action_role	^11:2 50:25 28:20 34:1 1:27 75:10
+added	6592762429.jpg	3	spatial_role	0:2 48:27 33:15 2:31 75:1
+added	6599202227.jpg	2	action_role	0:2 59:15 7:52 2:5 74:1
+added	6617044713.jpg	1	action_role	0:11 113:12 35:78 11:24 125:10
+added	6625916149.jpg	3	spatial_role	0:2 42:14 22:4 33:9 2:21 26:6 56:1
+base	66452145.jpg	4	spatial_role	0:2 53:10 43:10 2:41 63:1
+base	6655092517.jpg	2	spatial_role	0:2 72:9 45:4 58:14 49:9 2:43 81:1
+base	6664029089.jpg	4	spatial_role	0:2 70:11 55:15 2:53 81:1
+base	6674237545.jpg	2	action_role	0:2 30:4 6:24 2:4 34:48
+base	6674237545.jpg	5	action_role	0:2 32:6 6:26 2:4 38:12
+added	6681702227.jpg	1	action_role	0:2 4:29 2:6 37:64
+base	6681703035.jpg	2	action_role	0:2 35:10 10:5 17:18 37:14 15:13 62:18
+base	6692176291.jpg	1	spatial_role	0:64 96:15 74:22 64:10 111:1
+base	6696752037.jpg	3	action_role	0:1 48:29 5:43 1:4 77:1
+base	6707604119.jpg	1	action_role	0:60 125:39 99:26 60:39 164:6
+base	672619672.jpg	3	action_role	0:4 48:6 9:39 4:5 54:27
+base	6744211811.jpg	4	action_role	0:1 41:20 20:21 1:19 61:1
+added	6744212617.jpg	2	action_role	0:4 45:6 13:32 4:9 51:25
+base	67494245.jpg	1	spatial_role	0:13 56:11 24:32 13:11 67:30
+base	6762541983.jpg	5	spatial_role	^24:1 25:10 6:4 18:6 ^0:2 2:5 10:7 35:1
+added	6775385802.jpg	1	action_role	0:1 62:12 12:50 1:11 74:10
+base	6775385802.jpg	5	action_role	0:2 16:5 7:9 2:5 21:14
+added	6796767853.jpg	5	action_role	^20:2 41:6 11:29 1:10 47:8
+added	6805643630.jpg	1	action_role	0:2 66:7 16:50 2:14 73:27
+base	6836166265.jpg	1	action_role	0:14 105:17 67:38 14:53 122:65
+base	6852123904.jpg	2	spatial_role	0:2 66:17 44:4 57:9 48:9 2:42 83:1
+base	685711383.jpg	5	action_role	0:12 31:4 17:14 12:5 35:1
+base	685717421.jpg	4	spatial_role	0:2 31:10 22:9 2:20 41:1
+base	685717421.jpg	5	spatial_role	^34:2 36:4 22:12 ^0:1 1:21 40:1
+added	6864661881.jpg	2	spatial_role	0:2 32:46 19:13 2:17 78:1
+base	686550300.jpg	5	action_role	0:2 27:5 12:15 2:10 32:1
+base	687019615.jpg	1	action_role	0:3 39:25 28:11 3:25 64:16
+base	687019615.jpg	2	action_role	0:6 38:13 21:17 6:15 51:18
+added	6878447190.jpg	1	action_role	^41:2 43:14 30:11 22:1 1:29 57:61
+added	6878448774.jpg	1	action_role	^38:2 50:5 30:8 23:1 1:28 44:35
+base	6878448774.jpg	4	action_role	0:1 25:8 12:13 1:11 33:26
+added	6887014959.jpg	5	spatial_role	0:2 63:10 5:4 49:14 2:4 9:39 73:1
+base	6889203488.jpg	2	action_role	^30:1 48:10 6:41 14:2 2:4 58:19
+base	68897277.jpg	1	spatial_role	0:48 104:10 58:46 48:10 114:1
+added	6897153076.jpg	3	action_role	0:2 65:22 40:25 2:38 87:11
+base	6897760270.jpg	2	action_role	0:2 14:11 6:8 2:4 25:43
+base	6914677094.jpg	1	action_role	0:26 62:20 42:20 26:16 82:1
+base	6914913606.jpg	1	spatial_role	0:138 179:7 144:35 138:6 186:100
+base	6915111992.jpg	1	action_role	0:9 54:3 15:39 9:6 57:57
+base	6915111992.jpg	2	action_role	0:6 55:26 25:30 6:19 81:32
+base	6915308239.jpg	5	action_role	0:2 30:13 15:15 2:13 43:1
+base	6918335278.jpg	5	spatial_role	0:2 34:8 19:15 2:17 42:1
+base	6921501861.jpg	1	action_role	^5:1 73:31 70:2 62:8 21:42 1:20 104:1
+base	6921501861.jpg	5	action_role	^20:2 22:19 9:12 1:8 41:15
+base	6924031104.jpg	2	spatial_role	0:73 99:5 79:20 73:6 104:1
+base	6926407076.jpg	3	action_role	^50:1 81:9 32:48 2:1 1:31 90:23
+base	693450725.jpg	3	spatial_role	0:2 39:8 24:15 2:22 47:1
+base	693450725.jpg	5	spatial_role	0:2 33:8 18:15 2:16 41:1
+added	69395535.jpg	4	action_role	^4:1 36:3 25:10 11:2 2:23 39:19
+base	6939568656.jpg	1	action_role	0:2 86:25 20:66 2:18 111:38
+added	6943202340.jpg	2	action_role	^2:1 52:22 30:21 ^0:2 2:28 74:16
+base	6943740971.jpg	2	action_role	0:25 88:12 39:49 25:14 100:52
+base	6944520638.jpg	1	action_role	0:22 111:69 52:59 22:30 180:68
+base	6952515138.jpg	5	action_role	^18:2 20:4 9:9 12:3 3:6 24:19
+added	6957702889.jpg	1	action_role	0:2 41:20 22:19 2:20 61:52
+base	6964379609.jpg	2	spatial_role	0:79 112:5 83:29 48:4 117:1
+base	6966309732.jpg	2	spatial_role	0:4 93:21 43:50 4:39 114:1
+base	6968629522.jpg	1	spatial_role	0:33 70:7 37:33 33:4 77:16
+base	6969679155.jpg	5	action_role	0:2 16:27 5:11 2:3 43:1
+base	6970448638.jpg	1	action_role	0:46 124:30 57:67 46:11 154:1
+added	6970448638.jpg	4	action_role	0:2 56:6 6:50 58:13
+base	6984208731.jpg	1	action_role	0:45 131:16 55:5 179:9 87:44 45:10 147:32 60:27 188:1
+base	6988434736.jpg	2	action_role	0:2 48:26 17:31 2:15 74:45
+base	6988434736.jpg	4	action_role	0:1 33:22 8:25 1:7 55:1
+base	6998288112.jpg	4	spatial_role	^39:2 41:6 26:13 30:1 1:4 18:9 5:12 47:1
+base	6999353542.jpg	4	action_role	0:40 55:12 48:7 40:8 67:10
+base	7000016959.jpg	3	action_role	6:1 38:16 23:14 24:1 1:22 54:12
+added	7007309854.jpg	1	action_role	0:2 46:6 8:38 2:6 52:96
+base	70074570.jpg	2	spatial_role	0:2 86:19 71:15 2:69 105:1
+base	7009203493.jpg	2	spatial_role	70:11 46:3 58:12 9:2 2:4 49:12 9:37 81:22
+added	701816897.jpg	4	action_role	^10:1 18:8 8:9 37:2 2:6 26:18
+added	7024546549.jpg	4	action_role	^31:2 33:4 19:13 1:18 37:30
+base	7024546693.jpg	3	action_role	0:2 40:31 29:11 2:27 71:1
+added	7024547933.jpg	3	action_role	0:4 20:6 11:9 4:7 26:29
+base	7024549111.jpg	3	action_role	^14:1 43:10 12:30 59:2 2:10 53:30
+base	7033675245.jpg	1	action_role	0:2 105:4 27:78 2:25 109:8
+base	7033675245.jpg	5	action_role	0:2 52:16 13:39 2:11 68:8
+base	7033865735.jpg	3	action_role	0:2 19:6 8:11 2:6 25:48
+added	7045051315.jpg	3	action_role	0:2 47:6 14:33 2:12 53:9
+added	7045051315.jpg	5	action_role	0:2 26:6 6:20 28:12
+added	7051459033.jpg	3	action_role	0:2 29:13 5:24 2:3 42:1
+base	7052167961.jpg	1	spatial_role	0:56 105:12 70:35 56:14 117:9
+added	7052167961.jpg	4	action_role	0:2 29:7 10:19 2:8 36:24
+base	7061854373.jpg	1	spatial_role	0:128 200:6 133:67 128:5 206:15
+added	7063636373.jpg	3	action_role	0:5 25:28 13:12 5:8 53:72
+base	706771512.jpg	3	action_role	^5:1 38:12 8:29 40:1 1:7 50:17
+base	707941195.jpg	2	spatial_role	0:22 30:12 28:2 22:6 42:12
+added	71007788.jpg	2	spatial_role	0:9 60:72 32:28 9:23 132:1
+base	71007788.jpg	5	action_role	0:3 23:8 9:14 3:6 31:18
+added	7113951085.jpg	1	action_role	0:2 9:16 47:23 2:45 86:36
+base	712563326.jpg	1	spatial_role	0:7 116:10 17:99 7:10 126:101
+added	7139378209.jpg	3	action_role	0:2 27:9 15:12 2:13 36:39
+base	7150684289.jpg	2	spatial_role	^84:2 86:29 71:13 32:1 1:70 115:1
+base	7160600905.jpg	4	action_role	0:2 40:13 21:19 2:19
+base	7160600905.jpg	5	action_role	0:9 39:6 13:26 9:4 45:1
+base	7168990123.jpg	1	action_role	0:2 93:6 71:22 2:21 5:2 24:46 99:1
+base	7171239994.jpg	1	spatial_role	0:43 66:10 53:13 43:10 76:65
+base	7171635796.jpg	3	spatial_role	^28:2 30:4 15:13 7:9 3:1 1:5 34:1
+base	7173663269.jpg	2	action_role	^5:1 48:19 13:34 11:1 1:12 67:27
+base	7175177764.jpg	1	spatial_role	0:75 101:10 90:11 75:15 111:47
+base	7190066807.jpg	4	action_role	^51:2 53:8 28:24 1:27 61:1
+base	7190066807.jpg	5	action_role	^27:1 28:6 6:21 ^0:2 2:4 34:8
+added	7199344342.jpg	1	action_role	0:2 44:10 8:36 2:6 54:38
+base	72010195.jpg	1	action_role	0:1 34:11 27:7 1:26 45:52
+base	72010195.jpg	2	action_role	0:11 69:26 27:42 11:16 95:1
+base	72090503.jpg	2	action_role	0:2 41:10 6:35 2:4 51:9
+added	7222833228.jpg	4	spatial_role	0:2 51:8 11:4 37:14 2:10 15:21 59:1
+base	7247347662.jpg	1	action_role	0:2 119:18 43:76 2:41 137:58
+base	7249185350.jpg	4	spatial_role	^53:2 55:6 45:8 37:9 9:1 1:35 61:1
+base	7263168156.jpg	2	spatial_role	^6:1 53:30 41:11 65:11 11:30 83:1
+base	7274653822.jpg	1	action_role	0:1 72:14 35:37 1:34 86:27
+base	730083159.jpg	3	spatial_role	0:2 46:26 31:15 2:29 72:1
+base	7300844816.jpg	1	action_role	^1:1 82:9 51:30 ^0:1 1:50 91:6
+base	7341402886.jpg	4	action_role	0:9 47:26 26:21 9:17
+base	73636277.jpg	1	spatial_role	0:18 141:10 28:113 18:10 151:1
+added	7376745804.jpg	3	action_role	0:2 4:4 46:16 2:44 66:27
+base	7376745804.jpg	5	action_role	^45:1 46:5 20:25 11:1 1:19 51:5
+added	7380257738.jpg	1	action_role	0:9 55:5 13:42 9:4 60:45
+base	7380257738.jpg	5	spatial_role	^16:2 38:9 23:13 14:1 1:22 47:1
+added	74213476.jpg	3	action_role	^29:2 31:14 16:14 1:15 45:15
+added	74213476.jpg	4	action_role	0:2 19:30 7:12 2:5 49:1
+base	7422345584.jpg	2	action_role	0:1 44:11 20:24 1:19 55:60
+base	7422345584.jpg	3	action_role	^5:1 56:11 30:25 22:1 1:29 67:40
+added	742586128.jpg	2	action_role	0:2 43:25 9:34 2:7 68:29
+base	74306574.jpg	2	spatial_role	0:2 47:26 32:15 24:9 2:21 73:1
+base	7439117786.jpg	2	action_role	0:1 26:12 13:13 1:12 38:20
+base	7439117786.jpg	4	action_role	0:1 34:13 12:22 1:11 47:1
+base	7439117786.jpg	5	action_role	^12:2 14:4 5:7 5:2 2:3 18:10
+base	7444755272.jpg	2	action_role	0:2 40:19 14:26 2:12 59:52
+base	7454547004.jpg	1	action_role	0:2 46:16 38:8 2:36 62:48
+added	745880539.jpg	3	spatial_role	0:2 26:20 11:15 2:9 46:1
+base	7473971602.jpg	3	spatial_role	0:2 53:19 7:4 39:14 2:6 11:27 72:1
+added	7489648970.jpg	2	action_role	^31:1 32:7 10:21 80:2 2:8 39:61
+base	749297208.jpg	1	action_role	0:2 106:20 52:54 2:50 126:6
+base	7501548316.jpg	4	spatial_role	^4:1 58:16 44:13 30:2 2:42 74:1
+base	7512556880.jpg	1	action_role	0:6 76:33 44:32 6:38 109:72
+base	751737218.jpg	1	action_role	^23:2 46:20 17:27 53:2 2:15 66:13
+added	751737218.jpg	4	action_role	0:1 23:15 12:11 1:11 38:22
+added	7527739826.jpg	2	spatial_role	0:2 61:14 11:4 47:14 2:10 15:31 75:1
+base	754552706.jpg	3	action_role	0:2 18:4 8:10 2:6 22:43
+base	754552706.jpg	5	action_role	0:2 16:6 6:10 2:4 22:20
+base	7550561674.jpg	1	action_role	0:71 138:16 92:46 71:21 154:1
+added	7558565322.jpg	2	action_role	0:2 4:60 2:6 68:14
+base	756658973.jpg	2	spatial_role	^26:2 28:22 13:13 7:1 1:12 50:1
+added	7586156760.jpg	1	action_role	0:54 73:7 59:14 75:15
+added	7586156760.jpg	4	action_role	0:2 19:7 7:12 21:28
+base	7598674.jpg	1	spatial_role	0:2 69:10 54:15 2:52 79:1
+added	7598946.jpg	1	spatial_role	0:2 36:19 5:4 22:14 2:4 9:12 55:1
+base	7617087498.jpg	1	action_role	0:2 63:23 27:36 2:25 86:74
+added	7621713378.jpg	1	action_role	0:1 89:27 59:4 119:17 59:30 1:8 31:2 12:47 136:1
+base	7631372276.jpg	3	action_role	^26:1 32:22 5:26 14:2 2:3 54:1
+base	7651090648.jpg	5	spatial_role	^22:1 23:5 14:8 6:9 ^0:1 1:4 28:1
+added	7670346550.jpg	1	action_role	^6:1 111:16 60:50 49:1 1:8 126:10 9:50 136:1
+base	7671653534.jpg	1	spatial_role	0:104 186:15 123:63 104:19 201:1
+added	7697046306.jpg	5	action_role	^15:1 48:15 13:34 10:3 3:10 63:34
+base	7697342662.jpg	1	spatial_role	0:15 110:11 26:84 15:11 121:64
+added	7700080224.jpg	3	action_role	^28:1 29:12 6:22 29:2 2:4 41:16
+base	7712229454.jpg	4	action_role	^1:1 19:28 9:9 ^0:1 1:8 47:1
+base	771366843.jpg	2	spatial_role	^10:1 40:19 26:13 34:1 1:25 59:1
+base	7724191016.jpg	5	action_role	0:2 21:33 9:12 2:7 54:1
+added	7725132206.jpg	1	action_role	^51:1 60:9 24:35 ^0:1 1:23 69:28
+base	7745071706.jpg	1	action_role	0:13 74:18 20:54 13:7 92:11
+added	7752899970.jpg	1	action_role	0:2 46:19 23:23 2:21 65:23
+base	7757242158.jpg	1	action_role	0:76 200:40 120:80 76:44 240:74
+base	7757245162.jpg	3	action_role	0:4 26:9 8:18 4:4 35:27
+base	7765548908.jpg	2	spatial_role	0:2 76:3 66:10 2:64 79:1
+base	7766600788.jpg	1	action_role	0:24 82:11 46:36 24:22 93:54
+added	7778048288.jpg	1	action_role	0:121 159:16 139:20 121:18 175:13
+base	7787559214.jpg	2	action_role	^20:2 41:7 4:35 ^0:1 1:3 48:37
+added	779266595.jpg	1	action_role	0:6 28:18 6:23 47:27
+base	780260019.jpg	2	action_role	^2:1 48:9 24:23 3:1 1:23 57:24
+base	7803483544.jpg	1	spatial_role	0:51 92:10 61:31 51:10 102:1
+added	7803483544.jpg	2	action_role	0:2 93:7 57:36 2:55 100:1
+base	7811652612.jpg	1	action_role	0:4 103:11 35:68 4:31 114:24
+base	782680629.jpg	5	action_role	0:2 4:18 2:6 26:18
+base	7847188568.jpg	1	action_role	0:2 123:11 28:95 2:26 134:13
+added	7854434658.jpg	2	spatial_role	0:2 33:12 13:20 2:11 45:34
+base	7863357892.jpg	2	action_role	^33:1 34:9 4:29 74:1 1:3 43:63
+base	7885411338.jpg	1	spatial_role	0:35 90:22 46:44 35:11 112:1
+base	78984436.jpg	1	spatial_role	0:22 68:37 21:46 105:1
+base	78984436.jpg	2	action_role	0:18 56:28 21:35 18:3 84:1
+added	790145736.jpg	3	action_role	0:2 35:19 13:22 2:11 54:1
+base	7953086682.jpg	1	action_role	0:2 143:58 71:72 2:69 201:19
+base	7954265762.jpg	1	action_role	0:2 50:14 23:27 2:21 64:18
+base	7986954235.jpg	4	action_role	^9:1 17:11 7:9 3:1 1:6 28:15
+base	7987908185.jpg	5	action_role	0:32 77:9 64:13 32:32 86:1
+base	7992914279.jpg	4	action_role	0:22 53:5 38:15 22:16 58:1
+base	7998492801.jpg	1	action_role	0:49 131:16 64:67 49:15 147:1
+base	8033603923.jpg	4	spatial_role	^23:2 25:3 15:8 ^0:1 1:14 28:1
+base	8042217958.jpg	2	action_role	0:2 49:6 83:23 44:5 51:35 9:35 106:26
+base	8042217958.jpg	3	action_role	0:2 33:65 22:11 2:20 98:1
+base	8042519212.jpg	4	action_role	0:11 42:21 17:25 11:6 63:1
+base	80474519.jpg	5	spatial_role	^29:1 30:15 16:13 ^0:2 8:9 2:5
+base	8052380671.jpg	2	action_role	^42:2 44:25 32:10 28:2 2:30 69:1
+base	8084763287.jpg	2	action_role	^12:1 36:9 22:13 66:2 2:20 45:38
+base	8084763287.jpg	3	action_role	^16:1 20:9 14:5 ^0:1 1:13 29:34
+base	8086165175.jpg	3	spatial_role	0:2 49:20 34:15 2:32
+base	8086165175.jpg	5	spatial_role	0:2 44:14 24:4 36:8 28:8 2:22 58:1
+base	8119830947.jpg	1	spatial_role	0:69 137:24 92:45 69:23 161:46
+base	8140285876.jpg	1	action_role	0:8 69:45 48:21 8:40 114:1
+base	8154670501.jpg	2	spatial_role	^17:1 64:15 4:54 75:23 57:5 98:1
+base	8155411493.jpg	1	action_role	0:56 122:8 64:58 56:8 130:18
+base	8169402416.jpg	3	action_role	0:2 39:6 6:33 41:28
+base	8169402416.jpg	5	action_role	0:2 4:22 2:6 30:17
+added	8170352192.jpg	1	action_role	0:2 72:7 9:34 44:19 43:2 64:8 2:7 79:87
+added	8218190928.jpg	4	action_role	0:14 70:20 35:35 14:21 90:1
+base	839295615.jpg	1	spatial_role	0:2 51:14 36:15 2:34 65:1
+base	842263436.jpg	3	action_role	0:2 37:21 26:11 2:24 58:1
+base	842263436.jpg	5	action_role	0:2 19:5 7:12 2:5 24:1
+base	84291062.jpg	2	action_role	0:8 56:9 15:41 58:47
+base	84291062.jpg	3	spatial_role	0:13 74:11 24:50 13:11 85:15
+base	84291062.jpg	4	action_role	0:26 76:14 46:30 26:20 90:1
+added	843218288.jpg	2	action_role	0:15 87:18 49:38 15:34 105:15
+base	843616798.jpg	2	action_role	0:2 41:20 21:20 2:19 61:1
+base	844258711.jpg	4	action_role	0:1 29:8 14:15 1:13 37:26
+base	852427632.jpg	3	action_role	0:2 33:7 21:12 2:19 40:15
+base	86112925.jpg	1	action_role	0:1 55:24 28:27 1:27 79:41
+base	86120657.jpg	2	spatial_role	0:2 61:12 33:3 48:13 38:9 2:34 73:11
+added	86120741.jpg	2	action_role	0:2 36:5 18:18 2:16 41:20
+base	863036078.jpg	3	spatial_role	^22:2 24:21 14:8 44:1 1:13
+base	86343902.jpg	2	spatial_role	^13:1 46:11 10:35 22:1 1:9 57:14
+added	867204263.jpg	1	action_role	^17:1 60:7 8:51 23:1 1:7 67:45
+added	867204263.jpg	2	action_role	0:2 19:10 6:13 2:4 29:77
+added	867204263.jpg	3	action_role	0:2 43:10 29:14 2:27 53:53
+base	867599993.jpg	2	action_role	0:2 4:32 2:6 40:30
+base	86987116.jpg	1	spatial_role	^6:1 19:13 2:4 9:12 47:22 85:64 69:6 30:15 7:2 75:10 149:1
+base	88488944.jpg	3	action_role	0:9 11:41 9:7 57:18
+base	899079053.jpg	1	action_role	0:17 38:5 30:8 17:13 43:35
+added	899079053.jpg	3	action_role	0:2 17:10 8:9 2:6 27:27
+base	899079053.jpg	4	action_role	0:2 24:6 8:16 2:6 30:13
+base	90044984.jpg	1	action_role	0:11 90:22 33:57 11:22 112:29
+base	90044984.jpg	4	spatial_role	^16:1 37:15 23:13 ^0:2 15:9 2:12 52:1
+added	906991263.jpg	3	spatial_role	0:2 40:11 5:4 26:14 2:4 9:16 51:1
+base	909191414.jpg	5	spatial_role	^27:2 29:15 20:7 36:1 1:19 44:1
+base	916624251.jpg	1	spatial_role	^12:2 62:16 20:40 43:1 1:19 78:24
+base	92497263.jpg	3	action_role	0:2 45:4 12:33 2:10 49:33
+added	930126921.jpg	2	action_role	0:2 46:23 23:23 2:21 69:15
+added	947664583.jpg	5	action_role	0:2 31:4 8:23 2:6 35:9
+added	95021246.jpg	2	spatial_role	0:2 41:13 21:20 2:19 54:1
+added	95081629.jpg	4	spatial_role	0:2 43:15 5:4 29:14 2:4 9:19 58:1
+base	960092.jpg	4	spatial_role	^8:1 26:8 18:7 3:1 1:17
+base	961611340.jpg	1	action_role	0:2 62:26 29:33 2:27 88:7
+added	963730324.jpg	1	action_role	0:1 41:32 5:36 1:4 73:1
+base	963730324.jpg	3	action_role	0:2 61:3 11:50 2:9 64:1
+added	970958470.jpg	1	action_role	0:2 50:14 12:38 2:10 64:31
+added	98438433.jpg	2	spatial_role	0:2 72:5 5:4 58:14 2:4 9:48 77:1
+base	98438433.jpg	3	spatial_role	0:2 41:12 26:15 2:24 53:1

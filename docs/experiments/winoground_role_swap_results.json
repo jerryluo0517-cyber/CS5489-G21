@@ -1,0 +1,252 @@
+{
+  "provenance": {
+    "archive_commit": "a2b2c49bbc5d00fb87a1ca6f127f66bbb49ba451",
+    "archive_path": "cs5489_sanitized/project/reports/pure_swap_expansion/winoground_groups.csv",
+    "archive_sha256": "7472e05302cc2931cc1d9ed2d7dfc6eaa1716e555cb3d01bf347494a6a805721",
+    "input_sha256_lf": "7472e05302cc2931cc1d9ed2d7dfc6eaa1716e555cb3d01bf347494a6a805721",
+    "matches_archive": true
+  },
+  "groups_per_run": 400,
+  "csv_arm_columns": {
+    "e2": "e2",
+    "mixed": "updated",
+    "pure2046": "pure2046",
+    "expanded": "expanded"
+  },
+  "runs": {
+    "5489": {
+      "e2": {
+        "correct": {
+          "text": 120,
+          "image": 39,
+          "group": 27
+        },
+        "percent": {
+          "text": 30.0,
+          "image": 9.75,
+          "group": 6.75
+        },
+        "both_captions_prefer_same_image": 348
+      },
+      "mixed": {
+        "correct": {
+          "text": 116,
+          "image": 40,
+          "group": 28
+        },
+        "percent": {
+          "text": 29.0,
+          "image": 10.0,
+          "group": 7.0
+        },
+        "both_captions_prefer_same_image": 348
+      },
+      "pure2046": {
+        "correct": {
+          "text": 116,
+          "image": 43,
+          "group": 28
+        },
+        "percent": {
+          "text": 29.0,
+          "image": 10.75,
+          "group": 7.0
+        },
+        "both_captions_prefer_same_image": 346
+      },
+      "expanded": {
+        "correct": {
+          "text": 120,
+          "image": 43,
+          "group": 29
+        },
+        "percent": {
+          "text": 30.0,
+          "image": 10.75,
+          "group": 7.25
+        },
+        "both_captions_prefer_same_image": 344
+      }
+    },
+    "5490": {
+      "e2": {
+        "correct": {
+          "text": 120,
+          "image": 34,
+          "group": 26
+        },
+        "percent": {
+          "text": 30.0,
+          "image": 8.5,
+          "group": 6.5
+        },
+        "both_captions_prefer_same_image": 360
+      },
+      "mixed": {
+        "correct": {
+          "text": 114,
+          "image": 41,
+          "group": 28
+        },
+        "percent": {
+          "text": 28.5,
+          "image": 10.25,
+          "group": 7.0
+        },
+        "both_captions_prefer_same_image": 353
+      },
+      "pure2046": {
+        "correct": {
+          "text": 114,
+          "image": 41,
+          "group": 28
+        },
+        "percent": {
+          "text": 28.5,
+          "image": 10.25,
+          "group": 7.0
+        },
+        "both_captions_prefer_same_image": 352
+      },
+      "expanded": {
+        "correct": {
+          "text": 111,
+          "image": 38,
+          "group": 24
+        },
+        "percent": {
+          "text": 27.75,
+          "image": 9.5,
+          "group": 6.0
+        },
+        "both_captions_prefer_same_image": 353
+      }
+    }
+  },
+  "paired": {
+    "5489": {
+      "mixed_vs_e2": {
+        "text": {
+          "wrong_to_right": 13,
+          "right_to_wrong": 17,
+          "delta_percentage_points": -1.0,
+          "mcnemar_p_two_sided": 0.584664711728692
+        },
+        "image": {
+          "wrong_to_right": 5,
+          "right_to_wrong": 4,
+          "delta_percentage_points": 0.25,
+          "mcnemar_p_two_sided": 1.0
+        },
+        "group": {
+          "wrong_to_right": 3,
+          "right_to_wrong": 2,
+          "delta_percentage_points": 0.25,
+          "mcnemar_p_two_sided": 1.0
+        }
+      },
+      "pure2046_vs_mixed": {
+        "text": {
+          "wrong_to_right": 18,
+          "right_to_wrong": 18,
+          "delta_percentage_points": 0.0,
+          "mcnemar_p_two_sided": 1.0
+        },
+        "image": {
+          "wrong_to_right": 10,
+          "right_to_wrong": 7,
+          "delta_percentage_points": 0.75,
+          "mcnemar_p_two_sided": 0.629058837890625
+        },
+        "group": {
+          "wrong_to_right": 4,
+          "right_to_wrong": 4,
+          "delta_percentage_points": 0.0,
+          "mcnemar_p_two_sided": 1.0
+        }
+      },
+      "expanded_vs_pure2046": {
+        "text": {
+          "wrong_to_right": 8,
+          "right_to_wrong": 4,
+          "delta_percentage_points": 1.0,
+          "mcnemar_p_two_sided": 0.3876953125
+        },
+        "image": {
+          "wrong_to_right": 2,
+          "right_to_wrong": 2,
+          "delta_percentage_points": 0.0,
+          "mcnemar_p_two_sided": 1.0
+        },
+        "group": {
+          "wrong_to_right": 2,
+          "right_to_wrong": 1,
+          "delta_percentage_points": 0.25,
+          "mcnemar_p_two_sided": 1.0
+        }
+      }
+    },
+    "5490": {
+      "mixed_vs_e2": {
+        "text": {
+          "wrong_to_right": 9,
+          "right_to_wrong": 15,
+          "delta_percentage_points": -1.5,
+          "mcnemar_p_two_sided": 0.30745625495910645
+        },
+        "image": {
+          "wrong_to_right": 8,
+          "right_to_wrong": 1,
+          "delta_percentage_points": 1.75,
+          "mcnemar_p_two_sided": 0.0390625
+        },
+        "group": {
+          "wrong_to_right": 3,
+          "right_to_wrong": 1,
+          "delta_percentage_points": 0.5,
+          "mcnemar_p_two_sided": 0.625
+        }
+      },
+      "pure2046_vs_mixed": {
+        "text": {
+          "wrong_to_right": 17,
+          "right_to_wrong": 17,
+          "delta_percentage_points": 0.0,
+          "mcnemar_p_two_sided": 1.0
+        },
+        "image": {
+          "wrong_to_right": 5,
+          "right_to_wrong": 5,
+          "delta_percentage_points": 0.0,
+          "mcnemar_p_two_sided": 1.0
+        },
+        "group": {
+          "wrong_to_right": 4,
+          "right_to_wrong": 4,
+          "delta_percentage_points": 0.0,
+          "mcnemar_p_two_sided": 1.0
+        }
+      },
+      "expanded_vs_pure2046": {
+        "text": {
+          "wrong_to_right": 6,
+          "right_to_wrong": 9,
+          "delta_percentage_points": -0.75,
+          "mcnemar_p_two_sided": 0.60723876953125
+        },
+        "image": {
+          "wrong_to_right": 3,
+          "right_to_wrong": 6,
+          "delta_percentage_points": -0.75,
+          "mcnemar_p_two_sided": 0.5078125
+        },
+        "group": {
+          "wrong_to_right": 0,
+          "right_to_wrong": 4,
+          "delta_percentage_points": -1.0,
+          "mcnemar_p_two_sided": 0.125
+        }
+      }
+    }
+  }
+}

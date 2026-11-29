@@ -1,0 +1,151 @@
+{
+  "benchmark": "facebook/winoground",
+  "split": "test",
+  "groups": 400,
+  "score_file": "winoground_role_swap_scores.csv",
+  "score_file_sha256_lf": "7472e05302cc2931cc1d9ed2d7dfc6eaa1716e555cb3d01bf347494a6a805721",
+  "dataset_revision": "b400e173549071916ad1b3d449293bc8d8b4b763",
+  "test_parquet_sha256": "499e49636d65b5d95f0303ea101840a97ad9fb2f54e96236ecd88ecc0dc0a51c",
+  "runs": {
+    "5489": {
+      "e2": {
+        "checkpoint_sha256": "9936021cca4635aa2489b146fdee2604cc343d9911849ce3e2a215a714d5462e",
+        "epoch": 5,
+        "training_updates": 2270,
+        "training_captions": 145000,
+        "schedule_sha256_by_epoch": [
+          "209a8cacf70501a71bc20654337f0b9f97e5efe1be8a35ac005a4a5dca33bb6a",
+          "daa74db028d18a4ec401a2799a81de5de2301053347e966090732758a99f44b1",
+          "b6dc7cad24d8a7ebe469188dd1874d0aa7b1641eb6307019b92d30c98f9c0a51",
+          "1b3177fca2e735d3c99248b25ea90b82bf71f70ea11dea814962dad7a54d21cd",
+          "a4bf073e054aa13c2c399889bedebab2642292b338477144f80a0d5e1a507847"
+        ],
+        "training_negatives": {
+          "spatial": 9857
+        }
+      },
+      "mixed": {
+        "checkpoint_sha256": "5710d42005c933ed4deecaadb545103df90622efec92945d82e3818c249681ec",
+        "epoch": 5,
+        "training_updates": 2270,
+        "training_captions": 145000,
+        "schedule_sha256_by_epoch": [
+          "209a8cacf70501a71bc20654337f0b9f97e5efe1be8a35ac005a4a5dca33bb6a",
+          "daa74db028d18a4ec401a2799a81de5de2301053347e966090732758a99f44b1",
+          "b6dc7cad24d8a7ebe469188dd1874d0aa7b1641eb6307019b92d30c98f9c0a51",
+          "1b3177fca2e735d3c99248b25ea90b82bf71f70ea11dea814962dad7a54d21cd",
+          "a4bf073e054aa13c2c399889bedebab2642292b338477144f80a0d5e1a507847"
+        ],
+        "training_negatives": {
+          "spatial": 8838,
+          "action_role": 989,
+          "spatial_role": 1057
+        }
+      },
+      "pure2046": {
+        "checkpoint_sha256": "dc0d2656b961b44b78dc4cfe1a6f763412970119a4a994566262916c19ebbb1b",
+        "epoch": 5,
+        "training_updates": 2270,
+        "training_captions": 145000,
+        "schedule_sha256_by_epoch": [
+          "209a8cacf70501a71bc20654337f0b9f97e5efe1be8a35ac005a4a5dca33bb6a",
+          "daa74db028d18a4ec401a2799a81de5de2301053347e966090732758a99f44b1",
+          "b6dc7cad24d8a7ebe469188dd1874d0aa7b1641eb6307019b92d30c98f9c0a51",
+          "1b3177fca2e735d3c99248b25ea90b82bf71f70ea11dea814962dad7a54d21cd",
+          "a4bf073e054aa13c2c399889bedebab2642292b338477144f80a0d5e1a507847"
+        ],
+        "training_negatives": {
+          "action_role": 989,
+          "spatial_role": 1057
+        }
+      },
+      "expanded": {
+        "checkpoint_sha256": "3d7481ba30a72546d1d12c5503de08eaeb36ab8d106098dd80031facf6dd514d",
+        "epoch": 5,
+        "training_updates": 2270,
+        "training_captions": 145000,
+        "schedule_sha256_by_epoch": [
+          "209a8cacf70501a71bc20654337f0b9f97e5efe1be8a35ac005a4a5dca33bb6a",
+          "daa74db028d18a4ec401a2799a81de5de2301053347e966090732758a99f44b1",
+          "b6dc7cad24d8a7ebe469188dd1874d0aa7b1641eb6307019b92d30c98f9c0a51",
+          "1b3177fca2e735d3c99248b25ea90b82bf71f70ea11dea814962dad7a54d21cd",
+          "a4bf073e054aa13c2c399889bedebab2642292b338477144f80a0d5e1a507847"
+        ],
+        "training_negatives": {
+          "action_role": 1482,
+          "spatial_role": 1244
+        }
+      }
+    },
+    "5490": {
+      "e2": {
+        "checkpoint_sha256": "3d911b07ec2b215f2ef44d04c412597b683f832a0ee9be0fbf968b4591153b6d",
+        "epoch": 5,
+        "training_updates": 2270,
+        "training_captions": 145000,
+        "schedule_sha256_by_epoch": [
+          "b43966f48f1cd37e500d3f63681ad550aa78febcf50a4089e6af5210684c40f9",
+          "9fcd17c512dfb1fb7cf4ed3fa5a4a4387701430808c0ad1182c9391857c59122",
+          "271374424af6c30895b6516258808bb8ff731e73879a8b8aa4910de89be0eebd",
+          "a6c49945acc95f7dfc7c157910fe8a7f0b4663f4b19d2cb45d87392dfb081d22",
+          "8f072ef863b0be896c82cec2d3e7cfdaadf8e0e9d02791e34d6d20a3b944e511"
+        ],
+        "training_negatives": {
+          "spatial": 9857
+        }
+      },
+      "mixed": {
+        "checkpoint_sha256": "8b49b0f50fae3c2453b6548b4e13a9d0e0db9cc4095c3ec58276f7da3e3c73d2",
+        "epoch": 5,
+        "training_updates": 2270,
+        "training_captions": 145000,
+        "schedule_sha256_by_epoch": [
+          "b43966f48f1cd37e500d3f63681ad550aa78febcf50a4089e6af5210684c40f9",
+          "9fcd17c512dfb1fb7cf4ed3fa5a4a4387701430808c0ad1182c9391857c59122",
+          "271374424af6c30895b6516258808bb8ff731e73879a8b8aa4910de89be0eebd",
+          "a6c49945acc95f7dfc7c157910fe8a7f0b4663f4b19d2cb45d87392dfb081d22",
+          "8f072ef863b0be896c82cec2d3e7cfdaadf8e0e9d02791e34d6d20a3b944e511"
+        ],
+        "training_negatives": {
+          "spatial": 8838,
+          "spatial_role": 1057,
+          "action_role": 989
+        }
+      },
+      "pure2046": {
+        "checkpoint_sha256": "424c2136dc994ec4467e1b297adffb38a782405f2847308d46462ee4d07d777b",
+        "epoch": 5,
+        "training_updates": 2270,
+        "training_captions": 145000,
+        "schedule_sha256_by_epoch": [
+          "b43966f48f1cd37e500d3f63681ad550aa78febcf50a4089e6af5210684c40f9",
+          "9fcd17c512dfb1fb7cf4ed3fa5a4a4387701430808c0ad1182c9391857c59122",
+          "271374424af6c30895b6516258808bb8ff731e73879a8b8aa4910de89be0eebd",
+          "a6c49945acc95f7dfc7c157910fe8a7f0b4663f4b19d2cb45d87392dfb081d22",
+          "8f072ef863b0be896c82cec2d3e7cfdaadf8e0e9d02791e34d6d20a3b944e511"
+        ],
+        "training_negatives": {
+          "spatial_role": 1057,
+          "action_role": 989
+        }
+      },
+      "expanded": {
+        "checkpoint_sha256": "ce3909555b9bcfade46434d7692d5599a66a660948ec7c9584a6f4b229b69d28",
+        "epoch": 5,
+        "training_updates": 2270,
+        "training_captions": 145000,
+        "schedule_sha256_by_epoch": [
+          "b43966f48f1cd37e500d3f63681ad550aa78febcf50a4089e6af5210684c40f9",
+          "9fcd17c512dfb1fb7cf4ed3fa5a4a4387701430808c0ad1182c9391857c59122",
+          "271374424af6c30895b6516258808bb8ff731e73879a8b8aa4910de89be0eebd",
+          "a6c49945acc95f7dfc7c157910fe8a7f0b4663f4b19d2cb45d87392dfb081d22",
+          "8f072ef863b0be896c82cec2d3e7cfdaadf8e0e9d02791e34d6d20a3b944e511"
+        ],
+        "training_negatives": {
+          "spatial_role": 1244,
+          "action_role": 1482
+        }
+      }
+    }
+  }
+}
