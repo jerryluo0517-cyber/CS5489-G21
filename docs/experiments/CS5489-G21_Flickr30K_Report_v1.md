@@ -14,7 +14,7 @@ Pretrained CLIP passed **35 of 400 groups** in the archived Winoground compariso
 
 ## Project Goals and Retrieval Task
 
-We use the pretrained OpenAI checkpoint for both zero-shot retrieval and the start of fine-tuning. The system caches gallery embeddings and ranks results by cosine similarity. A caption query has one labeled image. An image query can match any of its five labeled captions.
+We evaluate OpenAI’s pretrained CLIP ViT-B/32 model as the zero-shot baseline and use its weights to initialize fine-tuning. The system caches gallery embeddings and ranks results by cosine similarity. A caption query has one labeled image. An image query can match any of its five labeled captions.
 
 ## Methods
 
