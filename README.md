@@ -2,7 +2,7 @@
 
 We use pretrained CLIP to embed images and captions in a shared space and rank matches by cosine similarity. Flickr30K measures bidirectional retrieval. Winoground tests whether the model distinguishes changes in relations and word order.
 
-[Report Version 2 (PDF)](docs/experiments/CS5489-G21_Flickr30K_Report_v2.pdf) · [Markdown](docs/experiments/CS5489-G21_Flickr30K_Report_v2.md) · [Experiment summary](docs/experiments/FLICKR30K_REPORT.md#summary) · [Full-data reproduction](docs/experiments/FLICKR30K_REPRODUCTION.md) · [Small-scale E0–E3 source and results](docs/experiments/FLICKR30K_LOCAL_REPRODUCTION.md)
+[Report Version 2](docs/experiments/CS5489-G21_Flickr30K_Report_v2.md) · [Full-data reproduction](docs/experiments/FLICKR30K_REPRODUCTION.md) · [Small-scale E0–E3 source and results](docs/experiments/FLICKR30K_LOCAL_REPRODUCTION.md)
 
 ## Repository guide
 
@@ -11,7 +11,7 @@ We use pretrained CLIP to embed images and captions in a shared space and rank m
 | Installation and evaluation | [Quickstart](docs/QUICKSTART.md) · [Model configuration and evaluation commands](docs/EVALUATION.md) |
 | Course documents | [Project requirements](docs/course/COURSE_REQUIREMENTS.md) · [Rubric](docs/course/COURSE_RUBRIC.md) · [Project status](docs/project/PROJECT_STATUS.md) |
 | Experiments | [Results and figures](docs/experiments/) · [Winoground reproduction](docs/experiments/WINOGROUND_REPRODUCTION.md) |
-| Code | [Retrieval package](src/clip_retrieval/) · [Experiment scripts](scripts/) · [Configurations](configs/) · [Tests](tests/) |
+| Code | [Retrieval package](src/clip_retrieval/) · [Experiment scripts](scripts/) · [Configurations](configs/) · [Tests](tests/) · [Code submission ZIP](ProjectGroup_21_Code.zip) |
 | Pipeline example | [Eight-image run](docs/experiments/MINIMAL_CLIP_RESULTS.md) · [Sample outputs](output/minimal_clip/) |
 
 ## Retrieval pipeline
@@ -127,7 +127,7 @@ For the full-data run, we fine-tuned the pretrained ViT-B/32 text encoder on 29,
 | Text → image | 59.34% / 84.08% / 90.28% | **68.60%** / 90.20% / 94.86% |
 | Image → text | 78.50% / 95.00% / 98.30% | **86.70%** / 96.80% / 98.90% |
 
-[Experiment record and query-level analysis](docs/experiments/FLICKR30K_REPORT.md)
+[Query-level analysis](docs/experiments/CS5489-G21_Flickr30K_Report_v2.md#how-fine-tuning-changed-the-rankings)
 
 ## Datasets
 

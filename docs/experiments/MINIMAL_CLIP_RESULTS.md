@@ -1,6 +1,6 @@
 # Minimal CLIP Retrieval Baseline
 
-This record documents the initial eight-image pipeline check. The held-out benchmark results are in the [Flickr30K experiment report](FLICKR30K_REPORT.md).
+This record documents the initial eight-image pipeline check. The held-out benchmark results are in the [Flickr30K experiment report](CS5489-G21_Flickr30K_Report_v2.md).
 
 ## What was run
 
@@ -39,8 +39,7 @@ Recall@1, median rank and mAP. The metrics module now takes a relevance matrix, 
 same code will score Flickr30K's five-captions-per-image ground truth without changes;
 these values also match a CPU rerun on 2026-11-15 after updating the basic CLIP code.
 The updated CLI supports multiple captions per image through an explicit relevance
-matrix and encodes each distinct image once. The sample remains 8 images with one
-caption each; formal Flickr30K data splits and benchmark evaluation remain pending.
+matrix and encodes each distinct image once. The sample uses eight images with one caption each.
 
 The first three text queries returned the correct image at rank 1:
 

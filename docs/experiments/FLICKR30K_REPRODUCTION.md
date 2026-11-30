@@ -108,4 +108,4 @@ The two feature caches come from the full E0 and E1 evaluations. Their rows must
   --device cpu --output output/flickr30k-text-fusion/results.json
 ```
 
-The clustering script emits per-cluster hit counts and a montage of representative images. The fusion script selects the weight on the original validation split and evaluates that mixture once on the test set. [English report](CS5489-G21_Flickr30K_Report_v2.md) · [Experiment record](FLICKR30K_REPORT.md)
+The clustering script emits per-cluster hit counts and a montage of representative images. The fusion script selects the weight on the original validation split and evaluates that mixture once on the test set. [Report Version 2](CS5489-G21_Flickr30K_Report_v2.md)

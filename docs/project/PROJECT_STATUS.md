@@ -4,7 +4,7 @@
 |---|---|---|
 | Bidirectional retrieval | Text-to-image and image-to-text retrieval, multi-caption scoring, top-K ranking, and exports | [Quickstart](../QUICKSTART.md) |
 | Model loading and evaluation | OpenCLIP, Hugging Face models, local checkpoints, per-group Winoground scores, and run metadata | [Evaluation guide](../EVALUATION.md) |
-| Full-data Flickr30K | Held-out E0/E1 results, archived E1/E2 comparison, three-fold learning-rate selection, LoRA, K-means, and text feature fusion | [Experiment record](../experiments/FLICKR30K_REPORT.md) · [Reproduction](../experiments/FLICKR30K_REPRODUCTION.md) |
+| Full-data Flickr30K | Held-out E0/E1 results, archived E1/E2 comparison, three-fold learning-rate selection, LoRA, K-means, and text feature fusion | [Reproduction](../experiments/FLICKR30K_REPRODUCTION.md) |
 | Winoground | E0–E2 comparison on 400 groups and role-swap experiments with two seeds | [Reproduction and scores](../experiments/WINOGROUND_REPRODUCTION.md) |
 | Small-scale E0–E3 | Local retrieval and Winoground results with source, training histories, and reproduction commands | [S1–S3 materials](../experiments/FLICKR30K_LOCAL_REPRODUCTION.md) |
 
