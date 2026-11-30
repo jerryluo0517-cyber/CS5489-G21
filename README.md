@@ -2,7 +2,7 @@
 
 We use pretrained CLIP to embed images and captions in a shared space and rank matches by cosine similarity. Flickr30K measures bidirectional retrieval. Winoground tests whether the model distinguishes changes in relations and word order.
 
-[Report Version 2](docs/experiments/CS5489-G21_Flickr30K_Report_v2.md) · [Full-data reproduction](docs/experiments/FLICKR30K_REPRODUCTION.md) · [Small-scale E0–E3 source and results](docs/experiments/FLICKR30K_LOCAL_REPRODUCTION.md)
+[Report Version 2 (PDF)](docs/experiments/CS5489-G21_Flickr30K_Report_v2.pdf) · [Markdown](docs/experiments/CS5489-G21_Flickr30K_Report_v2.md) · [Full-data reproduction](docs/experiments/FLICKR30K_REPRODUCTION.md) · [Small-scale E0–E3 source and results](docs/experiments/FLICKR30K_LOCAL_REPRODUCTION.md)
 
 ## Repository guide
 
