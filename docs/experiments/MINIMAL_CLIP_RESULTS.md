@@ -19,8 +19,8 @@ A minimal bidirectional image-text retrieval pipeline using:
 From the repository root:
 
 ```bash
-./scripts/setup_environment.sh
-./scripts/run_minimal.sh
+python3 scripts/setup_project.py
+.venv/bin/python -m clip_retrieval --config configs/minimal.yaml
 ```
 
 The sample image list and captions are defined in

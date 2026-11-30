@@ -4,18 +4,15 @@ The evaluator uses one command-line entry point for frozen CLIP-family models, b
 
 ## 1. Commands
 
-Run from the repository root.
+Run from the repository root with the project environment activated.
 
 ```bash
-# The course example expects its eight local images.
-./scripts/run_minimal.sh
-
 # Use an explicit configuration for retrieval or Winoground.
-./scripts/run_minimal.sh --config configs/evaluate.yaml --task retrieval
-./scripts/run_minimal.sh --config configs/evaluate.yaml --task winoground
+python -m clip_retrieval --config configs/evaluate.yaml --task retrieval
+python -m clip_retrieval --config configs/evaluate.yaml --task winoground
 
 # Share a model instance across both tasks.
-./scripts/run_minimal.sh --config configs/evaluate.yaml --task all
+python -m clip_retrieval --config configs/evaluate.yaml --task all
 ```
 
 The default retrieval paths in `configs/evaluate.yaml` point to the eight-image course example. Set `data.images_root` and `data.manifest` for a different gallery. With `--task all --output-dir output/my_run`, the evaluator writes `retrieval/` and `winoground/` subdirectories. Otherwise it uses the task-specific output paths in the configuration.
@@ -59,7 +56,7 @@ The official CLIC repository supplies the `clips` module. In Colab, place it on 
 ```bash
 git clone https://github.com/AmitPeleg/CLIC.git /content/CLIC
 export PYTHONPATH="/content/CLIC${PYTHONPATH:+:$PYTHONPATH}"
-./scripts/run_minimal.sh --config configs/clic_clips.yaml --task all --device cuda
+python -m clip_retrieval --config configs/clic_clips.yaml --task all --device cuda
 ```
 
 Import errors identify the missing module. The model uses the evaluation preprocessing returned by its loader. [Model card](https://huggingface.co/nmndeep/CLIC-CLIPS-ViT-L-14-224-PixPr-RedCaps#model-usage) · [CLIC model loader](https://github.com/AmitPeleg/CLIC/blob/master/models.py)

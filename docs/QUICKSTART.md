@@ -62,14 +62,14 @@ pairs:
 ```
 
 ```bash
-./scripts/run_minimal.sh \
+.venv/bin/python -m clip_retrieval --config configs/local.yaml \
   --images-root data/custom/images \
   --manifest data/custom/pairs.yaml \
   --output-dir output/custom \
   --query "a dog running on grass"
 ```
 
-With the environment activated, `python -m clip_retrieval` accepts the same arguments. The image and manifest overrides apply to retrieval. CPU supports basic retrieval. Use `--device cuda` on a machine with a compatible NVIDIA setup.
+On Windows, use `.venv/Scripts/python.exe` as the interpreter. The image and manifest overrides apply to retrieval. CPU supports basic retrieval. Use `--device cuda` on a machine with a compatible NVIDIA setup.
 
 ## 3. Colab or an existing lab environment
 

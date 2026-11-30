@@ -9,7 +9,7 @@ We use pretrained CLIP to embed images and captions in a shared space and rank m
 | Topic | Where to start |
 |---|---|
 | Installation and evaluation | [Quickstart](docs/QUICKSTART.md) · [Model configuration and evaluation commands](docs/EVALUATION.md) |
-| Course documents | [Project requirements](docs/course/COURSE_REQUIREMENTS.md) · [Rubric](docs/course/COURSE_RUBRIC.md) · [Project status](docs/project/PROJECT_STATUS.md) |
+| Course documents | [Project requirements](docs/course/COURSE_REQUIREMENTS.md) · [Rubric](docs/course/COURSE_RUBRIC.md) |
 | Experiments | [Results and figures](docs/experiments/) · [Winoground reproduction](docs/experiments/WINOGROUND_REPRODUCTION.md) |
 | Code | [Retrieval package](src/clip_retrieval/) · [Experiment scripts](scripts/) · [Configurations](configs/) · [Tests](tests/) · [Code submission ZIP](ProjectGroup_21_Code.zip) |
 | Pipeline example | [Eight-image run](docs/experiments/MINIMAL_CLIP_RESULTS.md) · [Sample outputs](output/minimal_clip/) |
@@ -66,7 +66,7 @@ The model weights download on the first evaluation. Use `--download-model` durin
   --query "a strawberry sundae with whipped cream in a glass"
 ```
 
-On Windows, use `.venv\Scripts\python.exe`. In Colab, use `!python -m clip_retrieval --config configs/local.yaml --task retrieval`. In Bash, the wrapper `./scripts/run_minimal.sh --config configs/local.yaml` accepts the same options. Set `model.device` in YAML or pass `--device cuda` to change the selected device.
+On Windows, use `.venv\Scripts\python.exe`. In Colab, use `!python -m clip_retrieval --config configs/local.yaml --task retrieval`. Set `model.device` in YAML or pass `--device cuda` to change the selected device.
 
 The retrieval manifest can assign several captions to the same image.
 
@@ -93,9 +93,9 @@ The local configuration writes to `output/local/retrieval/`. Use `--output-dir o
 ## Model and task configuration
 
 ```bash
-./scripts/run_minimal.sh --config configs/local.yaml --task retrieval
-./scripts/run_minimal.sh --config configs/local.yaml --task winoground
-./scripts/run_minimal.sh --config configs/local.yaml --task all
+.venv/bin/python -m clip_retrieval --config configs/local.yaml --task retrieval
+.venv/bin/python -m clip_retrieval --config configs/local.yaml --task winoground
+.venv/bin/python -m clip_retrieval --config configs/local.yaml --task all
 ```
 
 Winoground reads local images and a JSONL manifest. The `all` task shares a model instance and writes a separate run record for each evaluation. The evaluator supports OpenCLIP, Hugging Face models, and strictly loaded local checkpoints. CLIPS uses its official tokenizer. See the [evaluation guide](docs/EVALUATION.md) for configuration details and output formats.
