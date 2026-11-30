@@ -327,7 +327,7 @@ E1 is the choice for bidirectional Flickr30K search when the first result matter
 
 | Name | EID | Contribution | Share |
 | :---- | :---- | :---- | ----: |
-| Chen_Junjie |  | E3 method design, training, validation, and analysis |  |
+| Chen_Junjie | jchen3658 | Winoground task analysis, E3 method design, training, validation, and analysis |  |
 | Junyi LUO | junyiluo2 | CLIP-based retrieval implementation, full-data E1 reproduction, cross-validation, LoRA and feature analysis. |  |
 | **Total** |  |  |  |
 
